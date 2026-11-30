@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- © 2026 Esubu Tech · esubutech.online · page:/techsolutions/free-site-check/ -->
+<!--
+  FREE SITE CHECK
+  One page for every industry. Add ?for=<key> to the link to switch the
+  headline, the search mock-up and the wording, e.g.
+    /techsolutions/free-site-check/?for=clinics&ref=email
+    /techsolutions/free-site-check/?for=schools&ref=linkedin
+  To open a new industry, add one entry to INDUSTRIES in the script below.
+  ?ref=<source> (or utm_source) travels with each request so you see which
+  channel sent it: email, linkedin, facebook, reel, ads.
+
+  FORM
+  Requests go to FormSubmit, which emails them to NOTIFY_EMAIL. If sending
+  fails, the details open in WhatsApp so no lead is lost.
+-->
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Website Audit Kenya | 3-Point SEO Plan in 48 Hours | Esubu Tech</title>
+<meta name="description" content="Free website audit for Kenyan businesses. Send your link and get a 3-point plan within 48 hours: where customers slip away on Google, Maps and AI answers, and what to fix first.">
+<link rel="canonical" href="https://esubutech.online/techsolutions/free-site-check/">
+<meta name="theme-color" content="#0c1e33">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Esubu Tech">
+<meta property="og:title" content="Free website audit for Kenyan businesses">
+<meta property="og:description" content="Send your link. Get a 3-point plan within 48 hours: where customers slip away on Google, Maps and AI answers.">
+<meta property="og:url" content="https://esubutech.online/techsolutions/free-site-check/">
+<meta property="og:image" content="https://esubutech.online/techsolutions/free-site-check/reel-clinics-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/academy/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GHFDG299C1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GHFDG299C1');
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Service","name":"Free website audit (site check)","serviceType":"SEO audit","description":"A free check of your website, Google Business listing and AI-search visibility, delivered as a 3-point plan within 48 hours.","provider":{"@type":"Organization","name":"Esubu Tech","url":"https://esubutech.online/","telephone":"+254720811346","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"}},"areaServed":{"@type":"Country","name":"Kenya"},"offers":{"@type":"Offer","price":"0","priceCurrency":"KES"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is the website audit free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The check and the 3-point plan cost nothing. If you want Esubu Tech to make the fixes, the plan shows the price first."}},
+{"@type":"Question","name":"Do you need my website passwords?","acceptedAnswer":{"@type":"Answer","text":"No. The audit covers only what any visitor or search engine sees."}},
+{"@type":"Question","name":"How long does the audit take?","acceptedAnswer":{"@type":"Answer","text":"Your 3-point plan arrives within 48 hours, by email and WhatsApp."}},
+{"@type":"Question","name":"Someone else built my website. Is that a problem?","acceptedAnswer":{"@type":"Answer","text":"No. Hand the plan to your developer, or Esubu Tech works with them."}},
+{"@type":"Question","name":"I don't have a website yet. Can I still get a check?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send your Google Maps or Facebook link. The check covers what customers see today and what a site needs to win."}}
+]}]}
+</script>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("/academy/fonts/bricolage-grotesque-var.woff2") format("woff2");font-weight:200 800;font-display:swap}
+:root{
+  --ink:#0c1e33; --ink2:#132b47; --amber:#ffb020; --paper:#ffffff; --mist:#f3f5f8;
+  --slate:#566577; --rule:#dfe5ec; --link:#1a4fd6; --go:#1f9d55; --err:#c62828;
+  --head:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:750;margin-bottom:.6rem}
+.lead{color:var(--slate);max-width:60ch;font-size:1.05rem}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:.5rem .8rem;z-index:9}
+
+/* bar */
+.bar{background:var(--ink);color:#fff}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.mark{display:flex;align-items:center;gap:.5rem;font-family:var(--head);font-weight:700;font-size:1.15rem;text-decoration:none}
+.mark svg{flex:0 0 26px}
+.bar nav a{color:#b9c6d4;text-decoration:none;font-size:.92rem;margin-left:1.2rem}
+.bar nav a:hover{color:#fff}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:44px 0 80px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:start}
+.kicker{color:var(--amber);font-weight:600;margin-bottom:.9rem;font-size:1rem}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4rem);font-weight:780;margin-bottom:1.1rem}
+.hero .sub{color:#c3cfdb;font-size:1.13rem;max-width:52ch;margin-bottom:2rem}
+
+/* the search mock: the one loud thing on the page */
+.serp{background:var(--paper);color:var(--ink);border-radius:20px;padding:18px 18px 8px;max-width:560px;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.q{display:flex;align-items:center;gap:.7rem;border:1.5px solid var(--rule);border-radius:99px;padding:.62rem 1rem;font-size:.98rem}
+.q span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.res{list-style:none;margin-top:10px}
+.res li{display:grid;grid-template-columns:28px 1fr auto;gap:.15rem .7rem;align-items:center;padding:10px 4px;border-bottom:1px solid var(--rule)}
+.res li:last-child{border-bottom:0}
+.pin{grid-row:span 2;width:26px;height:26px;border-radius:50%;background:#e8edf3;color:var(--slate);font-size:.78rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.res b{color:var(--link);font-weight:600;font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.res small{color:var(--slate);font-size:.82rem;grid-column:2}
+.stars{color:#e0a100;font-size:.85rem;grid-row:span 2;text-align:right;white-space:nowrap}
+.stars em{font-style:normal;color:var(--slate);display:block;font-size:.76rem}
+.page2{display:flex;align-items:center;gap:.7rem;color:var(--slate);font-size:.8rem;padding:12px 4px 4px}
+.page2:before,.page2:after{content:"";flex:1;border-top:1.5px dashed var(--rule)}
+.you{border:2px solid var(--amber)!important;border-radius:12px;background:#fff8e8;margin:6px 0 10px;opacity:.55;transition:opacity .4s,transform .4s}
+.you.lit{opacity:1}
+.you b{color:var(--ink)}
+.you .pin{background:var(--amber);color:var(--ink)}
+.serp-cap{color:#9fb0c2;font-size:.86rem;margin-top:12px}
+
+/* form */
+.form-card{background:var(--paper);color:var(--ink);border-radius:20px;padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.4);scroll-margin-top:16px}
+.form-card h2{font-size:1.6rem;margin-bottom:.25rem}
+.form-card .note{color:var(--slate);font-size:.92rem;margin-bottom:1.1rem}
+.f{display:grid;gap:.9rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+label{display:block;font-weight:600;font-size:.88rem;margin-bottom:.3rem}
+label i{font-style:normal;font-weight:400;color:var(--slate)}
+input,select{width:100%;font:inherit;font-size:16px;padding:.75rem .85rem;border:1.5px solid #cfd8e2;border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(255,176,32,.45)}
+.err input,.err select{border-color:var(--err)}
+.msg{display:none;color:var(--err);font-size:.82rem;margin-top:.25rem}
+.err .msg{display:block}
+.hp{position:absolute;left:-9999px}
+.btn{display:inline-flex;justify-content:center;align-items:center;font-family:var(--head);font-weight:700;font-size:1.08rem;border:0;border-radius:12px;padding:1rem 1.5rem;cursor:pointer;text-decoration:none}
+.btn-main{background:var(--amber);color:var(--ink);width:100%}
+.btn-main:hover{background:#ffc04d}
+.btn-go{background:var(--go);color:#fff}
+.btn[disabled]{opacity:.6;cursor:wait}
+.fine{color:var(--slate);font-size:.82rem;text-align:center}
+.done{display:none;text-align:left}
+.done.on{display:block}
+.done p{color:var(--slate);margin:.5rem 0 1.3rem}
+
+/* findings: report vernacular, big evidence left */
+.sec{padding:84px 0}
+.mist{background:var(--mist)}
+.finds{list-style:none;margin-top:34px;border-top:2px solid var(--ink)}
+.finds li{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:28px;padding:22px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.fig{font-family:var(--head);font-weight:780;font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.05;letter-spacing:-.02em}
+.finds p{color:var(--slate);max-width:52ch}
+.finds p strong{color:var(--ink);font-weight:600}
+
+/* checks table */
+.checks{width:100%;border-collapse:collapse;margin-top:30px;font-size:1rem}
+.checks th,.checks td{text-align:left;padding:16px 14px 16px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.checks th{font-family:var(--head);font-size:1.12rem;font-weight:700;width:34%}
+.checks td{color:var(--slate)}
+.checks tr:first-child th,.checks tr:first-child td{border-top:2px solid var(--ink)}
+
+/* how it works: a real sequence, so it is numbered */
+.how{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.steps{list-style:none;counter-reset:s;margin-top:30px;display:grid;gap:26px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:16px}
+.steps li:before{content:counter(s);width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);font-family:var(--head);font-weight:750;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
+.steps h3{font-size:1.22rem;font-weight:700;margin:.2rem 0 .2rem}
+.steps p{color:var(--slate)}
+.reel-box{position:sticky;top:24px}
+.reel{width:100%;max-width:300px;margin:0 auto;border-radius:22px;background:var(--ink);box-shadow:0 20px 50px rgba(12,30,51,.25)}
+.reel-cap{text-align:center;color:var(--slate);font-size:.88rem;margin-top:.7rem}
+
+/* who + faq */
+.who{display:grid;grid-template-columns:120px 1fr;gap:26px;align-items:center;max-width:760px}
+.who img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+.faq{max-width:760px;margin-top:20px}
+.faq details{border-bottom:1px solid var(--rule);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-family:var(--head);font-size:1.5rem;line-height:1}
+.faq details[open] summary:after{content:"\2212"}
+.faq p{color:var(--slate);margin-top:.5rem;max-width:62ch}
+
+/* close */
+.close{background:var(--ink);color:#fff;padding:72px 0}
+.close .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.close h2{color:#fff;margin:0}
+.close p{color:#c3cfdb}
+.close .btn{width:auto}
+footer{background:#081626;color:#93a5b8;font-size:.88rem;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer strong{color:#fff}
+[hidden]{display:none!important}
+
+@media (max-width:900px){
+  .hero-grid,.how{grid-template-columns:1fr}
+  .hero{padding:30px 0 56px}
+  .two{grid-template-columns:1fr}
+  .sec{padding:60px 0}
+  .finds li{grid-template-columns:1fr;gap:6px}
+  .checks th{width:auto;display:block;border-bottom:0;padding-bottom:2px}
+  .checks td{display:block;padding-top:0}
+  .checks tr:first-child td{border-top:0}
+  .reel-box{position:static}
+  .who{grid-template-columns:1fr}
+  .bar nav a:not(:last-child){display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.you{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#form-card">Skip to the form</a>
+
+<div class="bar"><div class="wrap">
+  <a class="mark" href="/" aria-label="Esubu Tech home">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 19l6-6 4 4 9-9" fill="none" stroke="#ffb020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 7h6v6" fill="none" stroke="#ffb020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Esubu Tech
+  </a>
+  <nav aria-label="Site"><a href="/techsolutions/">Tech Solutions</a><a href="/datascience/">Data Science</a><a href="#form-card">Get the check</a></nav>
+</div></div>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker" id="kicker">Free site check for Kenyan businesses</p>
+      <h1 id="h1">Find out why customers pick the business down the road</h1>
+      <p class="sub" id="sub">Send us your link. Within 48 hours you get a 3-point plan showing where customers slip away on Google, Maps and AI answers, and which fix to do first. Free, and no passwords needed.</p>
+
+      <div class="serp" aria-label="Example of a Google search where your business sits on page 2">
+        <div class="q">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#566577" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span id="q">your service near me</span>
+        </div>
+        <ul class="res" id="res"></ul>
+        <div class="page2">Page 2</div>
+        <ul class="res"><li class="you" id="you"><span class="pin">14</span><b id="you-name">Your business</b><span class="stars">★ 4.8<em>35 reviews</em></span><small id="you-area">Your area</small></li></ul>
+      </div>
+      <p class="serp-cap" id="serp-cap">Fill in the form and watch your business take its place on this page.</p>
+    </div>
+
+    <div class="form-card" id="form-card">
+      <div id="form-wrap">
+        <h2>Get your free site check</h2>
+        <p class="note">About a minute. Your plan arrives within 48 hours.</p>
+        <form class="f" id="f" novalidate>
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="two">
+            <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required><p class="msg">Add your name.</p></div>
+            <div class="fld"><label for="f-biz">Business name</label><input id="f-biz" name="business" autocomplete="organization" required><p class="msg">Add the business name.</p></div>
+          </div>
+          <div class="fld"><label for="f-site">Website <i>or Google Maps / Facebook link</i></label><input id="f-site" name="website" inputmode="url" autocomplete="url" placeholder="yourbusiness.co.ke" required><p class="msg">Add a link we can open, e.g. yourbusiness.co.ke</p></div>
+          <div class="two">
+            <div class="fld"><label for="f-type">Type of business</label><select id="f-type" name="industry" required></select><p class="msg">Pick the closest match.</p></div>
+            <div class="fld"><label for="f-area">Town or area</label><input id="f-area" name="area" placeholder="e.g. Westlands" required><p class="msg">Add your town or area.</p></div>
+          </div>
+          <div class="two">
+            <div class="fld"><label for="f-wa">WhatsApp number</label><input id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="07XX XXX XXX" required><p class="msg">Add a number in the form 07XX XXX XXX.</p></div>
+            <div class="fld"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="msg">Add an email we can send the plan to.</p></div>
+          </div>
+          <div class="fld"><label for="f-goal">What matters most right now <i>(optional)</i></label>
+            <select id="f-goal" name="goal">
+              <option value="">Choose one</option>
+              <option>More calls and bookings</option>
+              <option>Rank higher on Google</option>
+              <option>A faster website</option>
+              <option>Show up in AI answers</option>
+              <option>More Google reviews</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <button class="btn btn-main" id="send" type="submit">Send my site for checking</button>
+          <p class="fine">We use your details to send your plan and nothing else.</p>
+        </form>
+      </div>
+      <div class="done" id="done" role="status" aria-live="polite" tabindex="-1">
+        <h2 id="done-h">Got it.</h2>
+        <p id="done-p">Your 3-point plan arrives within 48 hours by email and WhatsApp.</p>
+        <a class="btn btn-go js-wa" href="#" target="_blank" rel="noopener">Talk sooner on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>What recent site checks found</h2>
+    <p class="lead">Five findings from Kenyan clinic websites checked in November 2026. Each one was costing patients. Names left out.</p>
+    <ul class="finds">
+      <li><span class="fig">15.7 seconds</span><p><strong>A dental clinic's homepage load time on a phone.</strong> Most visitors leave long before the page appears.</p></li>
+      <li><span class="fig">35 vs 3,427</span><p><strong>Google reviews: a 4.8-star clinic against the rival listed above it.</strong> Same quality of care, buried by the count.</p></li>
+      <li><span class="fig">"v0 App"</span><p><strong>How Google listed a clinic with 70 reviews.</strong> The site builder's default title was never changed.</p></li>
+      <li><span class="fig">"1234 Medical Street"</span><p><strong>The address on a medical centre's live website.</strong> A template sample nobody replaced.</p></li>
+      <li><span class="fig">"Lorem ipsum"</span><p><strong>The text under a dental clinic's Services heading.</strong> Placeholder copy from the template, seen by every visitor.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec mist">
+  <div class="wrap">
+    <h2>What the free website audit checks</h2>
+    <p class="lead" id="checks-lead">The things customers, Google and AI tools look at before anyone calls you.</p>
+    <table class="checks">
+      <tr><th scope="row">Google Business listing</th><td id="chk-listing">Rating, review count and photos against the businesses near you.</td></tr>
+      <tr><th scope="row">Speed on a phone</th><td>Google's own PageSpeed test, mobile setting.</td></tr>
+      <tr><th scope="row">Search snippet</th><td>The title and grey description Google shows under your name.</td></tr>
+      <tr><th scope="row">Leftovers and errors</th><td>Placeholder text, sample addresses, broken links, an old copyright year.</td></tr>
+      <tr><th scope="row">AI answers</th><td>Whether ChatGPT, Gemini and Google's AI Overviews name you for your main service.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap how">
+    <div>
+      <h2>How the free site check works</h2>
+      <ol class="steps">
+        <li><div><h3>Send your link</h3><p>Your website, Google Maps listing or Facebook page. The form takes about a minute.</p></div></li>
+        <li><div><h3>We run the checks</h3><p>Google's tools, a look at your nearest rivals and a test of AI answers. Every result gets reviewed by hand.</p></div></li>
+        <li><div><h3>Your 3-point plan arrives</h3><p id="step3">Within 48 hours, by email and WhatsApp. Three fixes, ranked by how many customers each one costs you.</p></div></li>
+        <li><div><h3>Fix it your way</h3><p>Do it yourself, hand it to your developer or ask us. Our price sits at the end of the plan, with no obligation.</p></div></li>
+      </ol>
+    </div>
+    <div class="reel-box" id="reel-box" hidden>
+      <video class="reel" controls playsinline muted preload="none" poster="reel-clinics-poster.jpg" width="300" height="533" aria-label="48-second video: how patients choose a clinic on Google and in AI answers">
+        <source src="reel-clinics.mp4" type="video/mp4">
+      </video>
+      <p class="reel-cap">48 seconds: how patients choose a clinic now.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec mist">
+  <div class="wrap">
+    <div class="who">
+      <img src="/sammy-subu.jpg" alt="Sammy Mutuku, founder of Esubu Tech" width="120" height="120" loading="lazy" decoding="async">
+      <div>
+        <h2 style="font-size:1.6rem">Who checks your site</h2>
+        <p class="lead">Sammy Mutuku, founder of Esubu Tech. BSc Data Science from KCA University, MSc Artificial Intelligence in progress at the Open University of Kenya. He reviews every plan before it reaches you.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:60px">Questions before you send</h2>
+    <div class="faq">
+      <details><summary>Is the website audit free?</summary><p>Yes. The check and the 3-point plan cost nothing. If you want us to make the fixes, the plan shows our price first.</p></details>
+      <details><summary>Do you need my passwords?</summary><p>No. We look only at what any visitor or search engine sees.</p></details>
+      <details><summary>How long does it take?</summary><p>Your plan arrives within 48 hours, by email and WhatsApp.</p></details>
+      <details><summary>Someone else built my website. Is that a problem?</summary><p>No. Hand the plan to your developer, or we work with them.</p></details>
+      <details><summary>I don't have a website yet.</summary><p>Send your Google Maps or Facebook link instead. We check what customers see today and tell you what a site needs to win.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div>
+      <h2>Get your 3-point plan this week</h2>
+      <p>Send your link now. Prefer WhatsApp? Text 0720 811 346.</p>
+    </div>
+    <a class="btn btn-main" href="#form-card" id="close-btn">Get my free site check</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span><strong>Esubu Tech</strong>, Rising, Always.</span>
+  <span>Text or WhatsApp 0720 811 346</span>
+  <span>Esubu Media, Nairobi, Kenya</span>
+</div></footer>
+
+<script>
+(function () {
+  'use strict';
+
+  // Every request is emailed here. Change this one line to move it.
+  var NOTIFY_EMAIL = 'sammy@esubutech.online';
+  var WHATSAPP = '254720811346';
+  var ENDPOINT = 'https://formsubmit.co/ajax/' + NOTIFY_EMAIL;
+
+  // One entry per industry.
+  //   label: "Free site check for ___"     who: the customer word
+  //   place: "pick the ___ down the road"   near: "against the ___ near you"
+  //   rival: name used in the search mock    query: what the customer types
+  var INDUSTRIES = {
+    'default':     { label: 'Kenyan businesses', who: 'customers', place: 'business', near: 'businesses', rival: 'Business', query: 'your service near me' },
+    'clinics':     { label: 'clinics', who: 'patients', place: 'clinic', near: 'clinics', rival: 'Clinic', query: 'private clinic near me', video: true },
+    'dental':      { label: 'dental clinics', who: 'patients', place: 'dental clinic', near: 'dental clinics', rival: 'Dental Centre', query: 'dentist near me', video: true },
+    'schools':     { label: 'schools', who: 'parents', place: 'school', near: 'schools', rival: 'Academy', query: 'best private school near me' },
+    'law-firms':   { label: 'law firms', who: 'clients', place: 'law firm', near: 'law firms', rival: 'Advocates', query: 'lawyer in Nairobi' },
+    'hotels':      { label: 'hotels', who: 'guests', place: 'hotel', near: 'hotels', rival: 'Hotel', query: 'hotel in Nairobi' },
+    'restaurants': { label: 'restaurants', who: 'diners', place: 'restaurant', near: 'restaurants', rival: 'Restaurant', query: 'restaurant near me' },
+    'real-estate': { label: 'real estate agencies', who: 'buyers', place: 'agency', near: 'agencies', rival: 'Realty', query: 'apartments for sale Nairobi' },
+    'retail':      { label: 'shops', who: 'shoppers', place: 'shop', near: 'shops', rival: 'Store', query: 'shop near me' }
+  };
+  var NAMES = { 'clinics': 'Clinic or medical centre', 'dental': 'Dental clinic', 'schools': 'School',
+    'law-firms': 'Law firm', 'hotels': 'Hotel', 'restaurants': 'Restaurant', 'real-estate': 'Real estate',
+    'retail': 'Shop or retail', 'other': 'Other' };
+
+  function param(k) {
+    var m = location.search.match(new RegExp('[?&]' + k + '=([^&#]{1,80})'));
+    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')).toLowerCase() : '';
+  }
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var key = param('for');
+  if (!INDUSTRIES[key]) key = 'default';
+  var source = param('ref') || param('utm_source') || (document.referrer ? 'referral' : 'direct');
+  var I;
+
+  function paint(k) {
+    I = INDUSTRIES[k] || INDUSTRIES['default'];
+    $('kicker').textContent = 'Free site check for ' + I.label;
+    $('h1').textContent = 'Find out why ' + I.who + ' pick the ' + I.place + ' down the road';
+    $('sub').textContent = 'Send us your link. Within 48 hours you get a 3-point plan showing where ' + I.who +
+      ' slip away on Google, Maps and AI answers, and which fix to do first. Free, and no passwords needed.';
+    $('q').textContent = I.query;
+    $('chk-listing').textContent = 'Rating, review count and photos against the ' + I.near + ' near you.';
+    $('checks-lead').textContent = 'The things ' + I.who + ', Google and AI tools look at before anyone calls you.';
+    $('step3').textContent = 'Within 48 hours, by email and WhatsApp. Three fixes, ranked by how many ' + I.who + ' each one costs you.';
+    $('reel-box').hidden = !I.video;
+    var rivals = [['A', '4.9', '3,427'], ['B', '4.7', '1,206'], ['C', '4.6', '688'], ['D', '4.8', '412']];
+    $('res').innerHTML = rivals.map(function (r, i) {
+      return '<li><span class="pin">' + (i + 1) + '</span><b>' + esc(I.rival) + ' ' + r[0] + '</b>' +
+        '<span class="stars">★ ' + r[1] + '<em>' + r[2] + ' reviews</em></span><small>Open now, 2 km away</small></li>';
+    }).join('');
+    mock();
+  }
+  if (key !== 'default') document.title = 'Free Website Audit for ' + INDUSTRIES[key].label.replace(/^./, function (c) { return c.toUpperCase(); }) + ' in Kenya | Esubu Tech';
+
+  // Industry dropdown, preselected from ?for=
+  var sel = $('f-type');
+  sel.innerHTML = '<option value="">Choose one</option>' + Object.keys(NAMES).map(function (k) {
+    return '<option value="' + k + '"' + (k === key ? ' selected' : '') + '>' + NAMES[k] + '</option>';
+  }).join('');
+
+  // Live mock: the business name and area drop into the page-2 slot as they type
+  function mock() {
+    var n = $('f-biz').value.trim(), a = $('f-area').value.trim();
+    $('you-name').textContent = n || ('Your ' + I.place);
+    $('you-area').textContent = a ? a + ', page 2 of results' : 'Page 2 of results';
+    $('you').classList.toggle('lit', !!n);
+    if (n) $('serp-cap').textContent = 'This is where ' + n + ' sits for many ' + I.who + ' today. The plan shows how to climb.';
+  }
+  ['f-biz', 'f-area'].forEach(function (id) { $(id).addEventListener('input', mock); });
+  sel.addEventListener('change', function () { if (INDUSTRIES[sel.value]) paint(sel.value); });
+  paint(key);
+
+  function track(ev, p) { if (window.gtag) window.gtag('event', ev, p || {}); }
+  var waBase = 'https://wa.me/' + WHATSAPP + '?text=';
+  document.querySelectorAll('.js-wa').forEach(function (a) {
+    a.href = waBase + encodeURIComponent('Hello Sammy, I sent my site for the free check. ');
+    a.addEventListener('click', function () { track('whatsapp_click', { location: 'success', industry: key }); });
+  });
+  $('close-btn').addEventListener('click', function () { setTimeout(function () { $('f-name').focus({ preventScroll: true }); }, 450); });
+
+  function normSite(v) {
+    v = v.trim();
+    if (!v) return '';
+    if (!/^https?:\/\//i.test(v)) v = 'https://' + v;
+    try { var u = new URL(v); return /\.[a-z]{2,}$/i.test(u.hostname) ? u.href : ''; } catch (e) { return ''; }
+  }
+  function normPhone(v) {
+    var d = v.replace(/[^\d+]/g, '');
+    if (/^0[17]\d{8}$/.test(d)) return '+254' + d.slice(1);
+    if (/^254[17]\d{8}$/.test(d)) return '+' + d;
+    if (/^\+\d{9,15}$/.test(d)) return d;
+    return '';
+  }
+
+  var form = $('f');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (form._honey.value) return;
+    var ok = true;
+    function check(id, good) {
+      $(id).closest('.fld').classList.toggle('err', !good);
+      $(id).setAttribute('aria-invalid', good ? 'false' : 'true');
+      if (!good && ok) { $(id).focus(); ok = false; }
+    }
+    var site = normSite($('f-site').value);
+    var phone = normPhone($('f-wa').value);
+    check('f-name', $('f-name').value.trim().length > 1);
+    check('f-biz', $('f-biz').value.trim().length > 1);
+    check('f-site', !!site);
+    check('f-type', !!sel.value);
+    check('f-area', $('f-area').value.trim().length > 1);
+    check('f-wa', !!phone);
+    check('f-email', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('f-email').value.trim()));
+    if (!ok) return;
+
+    var d = {
+      name: $('f-name').value.trim(), business: $('f-biz').value.trim(), website: site,
+      industry: NAMES[sel.value], area: $('f-area').value.trim(), whatsapp: phone,
+      email: $('f-email').value.trim(), goal: $('f-goal').value || 'Not given'
+    };
+    var fd = new FormData();
+    Object.keys(d).forEach(function (k) { fd.append(k, d[k]); });
+    fd.append('page_version', key);
+    fd.append('source', source);
+    fd.append('_subject', 'Site check request: ' + d.business + ' (' + d.industry + ', ' + source + ')');
+    fd.append('_template', 'table');
+    fd.append('_captcha', 'false');
+    fd.append('_replyto', d.email);
+
+    var btn = $('send');
+    btn.disabled = true; btn.textContent = 'Sending your site...';
+
+    fetch(ENDPOINT, { method: 'POST', body: fd, mode: 'cors', headers: { Accept: 'application/json' } })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.text().then(function (t) {
+          var j = null; try { j = JSON.parse(t); } catch (x) {}
+          if (j && (j.success === false || j.success === 'false')) throw new Error(j.message || 'rejected');
+        });
+      })
+      .then(function () {
+        track('generate_lead', { form: 'site_check', industry: sel.value, source: source });
+        $('form-wrap').hidden = true;
+        $('done-h').textContent = 'Got it, ' + d.name.split(' ')[0] + '.';
+        $('done-p').textContent = 'Your 3-point plan for ' + d.business + ' arrives within 48 hours by email and WhatsApp.';
+        $('done').classList.add('on');
+        $('done').focus();
+      })
+      .catch(function () {
+        // Sending failed: hand the details to WhatsApp so the lead is not lost.
+        track('site_check_fallback', { industry: sel.value });
+        var txt = 'Hello Sammy, please check my site.\nName: ' + d.name + '\nBusiness: ' + d.business +
+          '\nWebsite: ' + d.website + '\nType: ' + d.industry + '\nArea: ' + d.area + '\nEmail: ' + d.email;
+        window.open(waBase + encodeURIComponent(txt), '_blank');
+        btn.disabled = false; btn.textContent = 'Send my site for checking';
+      });
+  });
+})();
+</script>
+</body>
+</html>

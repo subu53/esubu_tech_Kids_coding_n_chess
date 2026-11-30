@@ -1,7 +1,7 @@
 # SEO work log — Esubu Tech Academy
 
 For any tool or person picking this up. Records **what changed, why, and what is still open**.
-Last updated: 12 November 2026.
+Last updated: 30 November 2026.
 
 ---
 
@@ -170,3 +170,16 @@ The strategy came from a teardown of `heyvisibly.com` and a 2026 evidence brief 
 - **Price pages are the most repeated traffic winner** across every case study that company publishes — and almost no Nairobi provider has one. That is why `/academy/fees/` came first.
 - **Schema does not measurably increase AI citations.** The best causal test (Ahrefs, matched difference-in-differences, 1,885 pages vs 4,000 controls) found no uplift. Schema was added for entity clarity and rich-result eligibility, not as a growth lever. Do not sell it as one.
 - **Do not build:** `llms.txt`, word-count targets, FAQ/HowTo schema for rich results (both rich results are dead), bulk "chunking" rewrites.
+
+
+---
+
+## 30 Nov 2026: free site check page
+
+- New page `/techsolutions/free-site-check/` (self-contained HTML, inline CSS, local Bricolage font, no Google Fonts call).
+- Target terms: "free website audit Kenya", "free SEO audit Nairobi", plus per-industry variants. Service + FAQPage schema in the head.
+- One page serves every industry: `?for=clinics|dental|schools|law-firms|hotels|restaurants|real-estate|retail`. Canonical always points to the base URL, so variants don't compete in search. Add industries in the `INDUSTRIES` object.
+- `?ref=` (or `utm_source`) is sent with each request to show the channel.
+- Form posts to FormSubmit, emailed to `sammy@esubutech.online` (first request triggers a FormSubmit "confirm" email there; click it once). WhatsApp fallback if sending fails. GA4 event `generate_lead` with `form: site_check`.
+- Linked from the Tech Solutions nav (desktop + mobile) and added to `sitemap.xml`.
+- Open: request indexing in Search Console after merge.
