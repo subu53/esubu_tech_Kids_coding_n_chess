@@ -23,13 +23,16 @@
 <title>Free Website Audit Kenya | Get Found First on Google, Maps & AI | Esubu Tech</title>
 <meta name="description" content="Most customers compare three businesses or fewer before they choose. Get a free website audit and a 3-point plan within 48 hours to put your business on that shortlist on Google, Maps and AI answers.">
 <link rel="canonical" href="https://esubutech.online/techsolutions/free-site-check/">
-<meta name="theme-color" content="#0b1d33">
+<meta name="theme-color" content="#0d2010">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Esubu Tech">
 <meta property="og:title" content="Be the business customers find first">
 <meta property="og:description" content="Free website audit for Kenyan businesses. Your 3-point plan arrives within 48 hours.">
 <meta property="og:url" content="https://esubutech.online/techsolutions/free-site-check/">
-<meta property="og:image" content="https://esubutech.online/techsolutions/free-site-check/reel-clinics-poster.jpg">
+<meta property="og:image" content="https://esubutech.online/techsolutions/free-site-check/og-audit.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Esubu Tech: be the business customers find first. Free website audit for Kenyan businesses.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://formsubmit.co">
@@ -57,10 +60,11 @@
 <style>
 @font-face{font-family:"Bricolage Grotesque";src:url("/academy/fonts/bricolage-grotesque-var.woff2") format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
 :root{
-  --ink:#0b1d33;--ink-2:#14304f;--ink-3:#1d4066;
-  --amber:#ffb020;--amber-soft:#fff4dc;
-  --paper:#ffffff;--mist:#eef2f6;--rule:#dbe2ea;--slate:#55657a;
-  --map:#1a56db;--go:#12a150;--err:#c62828;
+  --ink:#0d2010;--ink-2:#143a1a;--ink-3:#1b5e20;
+  --mint:#69f0ae;--green:#2e7d32;--green-900:#1b5e20;--green-50:#f1f8f1;--green-100:#e8f5e9;
+  --red:#c62828;--red-900:#b71c1c;--red-50:#fff5f5;
+  --paper:#ffffff;--mist:#f0f7f0;--rule:#dde7dd;--slate:#4b5563;
+  --map:#1a56db;--go:#2e7d32;--err:#c62828;
   --head:"Bricolage Grotesque",system-ui,sans-serif;
   --body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --step:clamp(4.5rem,9vw,7.5rem);
@@ -72,7 +76,7 @@ img,video{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit}
 .btn,.chip,.toggle button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 h1,h2,h3{font-family:var(--head);line-height:1.04;letter-spacing:-.025em;text-wrap:balance}
 h2{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:760;margin-bottom:.9rem}
@@ -86,35 +90,39 @@ main > section{padding:var(--step) 0}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .mark{display:flex;align-items:center;gap:.55rem;font-family:var(--head);font-weight:720;font-size:1.18rem;text-decoration:none}
 .bar nav{display:flex;gap:1.4rem;align-items:center}
-.bar nav a{color:#b7c5d4;text-decoration:none;font-size:.93rem}
+.bar nav a{color:#bccbbf;text-decoration:none;font-size:.93rem}
 .bar nav a:hover{color:#fff}
-.bar nav a.pill{color:var(--ink);background:var(--amber);padding:.45rem .95rem;border-radius:99px;font-weight:600}
+.bar nav a.pill{color:#fff;background:var(--red);padding:.45rem .95rem;border-radius:99px;font-weight:600}
 
 /* hero */
 main > section.hero{background:radial-gradient(1200px 600px at 78% -10%,var(--ink-3),transparent 60%),var(--ink);color:#fff;padding:52px 0 0;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
-.hero h1 .k{display:block;font-family:var(--body);font-size:1rem;font-weight:600;letter-spacing:0;line-height:1.4;color:var(--amber);margin-bottom:1rem;font-stretch:100%}
+.hero h1 .k{display:block;font-family:var(--body);font-size:1rem;font-weight:600;letter-spacing:0;line-height:1.4;color:var(--mint);margin-bottom:1rem;font-stretch:100%}
 .hero h1 .big{display:block}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ex{position:absolute;top:-11px;right:18px;background:var(--ink);color:#fff;border:1.5px solid #2c4a30;font-size:.72rem;font-weight:600;padding:.18rem .6rem;border-radius:99px}
+.hero-wa{display:none}
 .alt{margin-top:14px;text-align:center;font-size:.92rem;color:var(--slate)}
-.alt a{color:var(--go);font-weight:600}
-.answer{border-left:4px solid var(--amber);padding:4px 0 4px 20px;max-width:70ch;margin-top:28px;color:var(--slate)}
+.alt a{color:var(--green);font-weight:600}
+.answer{border-left:4px solid var(--green);padding:4px 0 4px 20px;max-width:70ch;margin-top:28px;color:var(--slate)}
 .answer b{color:var(--ink)}
 .hero h1{font-size:clamp(2.7rem,6.4vw,5.2rem);font-weight:790;letter-spacing:-.035em;margin-bottom:1.3rem;font-stretch:88%}
-.hero .sub{color:#c2cedb;font-size:1.16rem;max-width:50ch;margin-bottom:2rem}
+.hero .sub{color:#c9d8cb;font-size:1.16rem;max-width:50ch;margin-bottom:2rem}
 .hero .sub b{color:#fff;font-weight:600}
 
 /* industry chips */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
-.chips span{color:#8fa3b8;font-size:.9rem;align-self:center;margin-right:4px}
-.chip{border:1.5px solid #2b4a6c;background:transparent;color:#d5dfe9;border-radius:99px;padding:.38rem .9rem;font-size:.9rem;cursor:pointer}
-.chip:hover{border-color:#5d7c9e}
+.chips span{color:#93a897;font-size:.9rem;align-self:center;margin-right:4px}
+.chip{border:1.5px solid #2c4a30;background:transparent;color:#d6e3d8;border-radius:99px;padding:.38rem .9rem;font-size:.9rem;cursor:pointer}
+.chip:hover{border-color:#4f7a55}
 .chip[aria-pressed="true"]{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}
 
 /* the device: before/after search, the page's one loud element */
 .device{position:relative;max-width:600px}
-.toggle{display:inline-flex;background:#0a1828;border:1.5px solid #2b4a6c;border-radius:99px;padding:4px;margin-bottom:14px}
-.toggle button{border:0;background:transparent;color:#a9bacb;border-radius:99px;padding:.45rem 1.1rem;font-weight:600;font-size:.92rem;cursor:pointer}
-.toggle button[aria-pressed="true"]{background:var(--amber);color:var(--ink)}
+.toggle{display:inline-flex;background:#081408;border:1.5px solid #2c4a30;border-radius:99px;padding:4px;margin-bottom:14px}
+.toggle button{border:0;background:transparent;color:#a9bdac;border-radius:99px;padding:.45rem 1.1rem;font-weight:600;font-size:.92rem;cursor:pointer}
+#tg-before[aria-pressed="true"]{background:var(--red);color:#fff}
+#tg-after[aria-pressed="true"]{background:var(--green);color:#fff}
 .screen{background:var(--paper);color:var(--ink);border-radius:22px 22px 0 0;padding:18px 18px 22px;box-shadow:0 40px 90px rgba(0,0,0,.45);min-height:480px;position:relative}
 .q{display:flex;align-items:center;gap:.7rem;border:1.5px solid var(--rule);border-radius:99px;padding:.62rem 1rem;font-size:.98rem;margin-bottom:12px}
 .q span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -131,9 +139,11 @@ main > section.hero{background:radial-gradient(1200px 600px at 78% -10%,var(--in
 .stars em{display:block;font-style:normal;color:var(--slate);font-size:.76rem}
 .page2{display:flex;align-items:center;gap:.7rem;color:var(--slate);font-size:.8rem;padding:10px 4px 6px}
 .page2:before,.page2:after{content:"";flex:1;border-top:1.5px dashed var(--rule)}
-.me{border:2px solid var(--amber)!important;border-radius:14px;background:var(--amber-soft)}
+.me{border:2px solid var(--red)!important;border-radius:14px;background:var(--red-50)}
 .me b{color:var(--ink)}
-.me .pin{background:var(--amber);color:var(--ink)}
+.me .pin{background:var(--red);color:#fff}
+.after .me{border-color:var(--green)!important;background:var(--green-50)}
+.after .me .pin{background:var(--green)}
 .acts{grid-column:1/-1;display:none;gap:8px;margin-top:8px}
 .acts span{flex:1;text-align:center;font-size:.8rem;font-weight:600;border:1.5px solid #c9d6e4;border-radius:99px;padding:.38rem 0;color:var(--map);background:#fff}
 .acts span.wa{background:var(--go);border-color:var(--go);color:#fff}
@@ -146,7 +156,7 @@ main > section.hero{background:radial-gradient(1200px 600px at 78% -10%,var(--in
 .t1{bottom:96px}.t2{bottom:28px;right:28px}
 .after .toast{opacity:1;transform:none}
 .after .t2{transition-delay:.5s}
-.cap{color:#8fa3b8;font-size:.82rem;padding:14px 0 30px}
+.cap{color:#93a897;font-size:.82rem;padding:14px 0 30px}
 
 /* form */
 .form-card{background:var(--paper);color:var(--ink);border-radius:22px;padding:30px;box-shadow:0 40px 90px rgba(0,0,0,.45);position:sticky;top:20px;scroll-margin-top:16px;margin-bottom:56px}
@@ -158,19 +168,19 @@ main > section.hero{background:radial-gradient(1200px 600px at 78% -10%,var(--in
 label{display:block;font-weight:600;font-size:.88rem;margin-bottom:.3rem}
 label i{font-style:normal;font-weight:400;color:var(--slate)}
 input,select{width:100%;font:inherit;font-size:16px;padding:.78rem .9rem;border:1.5px solid #cbd5e1;border-radius:12px;background:#fff;color:var(--ink)}
-input:focus,select:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(255,176,32,.5)}
+input:focus,select:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(46,125,50,.28)}
 .err input,.err select{border-color:var(--err)}
 .msg{display:none;color:var(--err);font-size:.82rem;margin-top:.25rem}
 .err .msg{display:block}
 .hp{position:absolute;left:-9999px}
 .btn{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;font-family:var(--head);font-weight:720;font-size:1.1rem;border:0;border-radius:14px;padding:1.02rem 1.6rem;cursor:pointer;text-decoration:none;transition:background .15s,transform .15s}
 .btn:active{transform:translateY(1px)}
-.btn-main{background:var(--amber);color:var(--ink);width:100%}
-.btn-main:hover{background:#ffc146}
+.btn-main{background:var(--red);color:#fff;width:100%}
+.btn-main:hover{background:var(--red-900)}
 .btn-go{background:var(--go);color:#fff}
 .btn[disabled]{opacity:.6;cursor:wait}
 .promise{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--slate);font-size:.83rem;justify-content:center}
-.promise span:before{content:"✓ ";color:var(--go);font-weight:700}
+.promise span:before{content:"✓ ";color:var(--green);font-weight:700}
 .done{display:none}
 .done.on{display:block}
 .done p{color:var(--slate);margin:.6rem 0 1.4rem}
@@ -181,23 +191,25 @@ input:focus,select:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3
 .journey:before{content:"";position:absolute;left:0;right:0;top:27px;border-top:2px solid var(--ink)}
 .journey li{position:relative;padding:0 22px 0 0}
 .journey .dot{position:relative;display:flex;width:56px;height:56px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);align-items:center;justify-content:center;margin-bottom:22px}
-.journey li:last-child .dot{background:var(--amber);border-color:var(--amber)}
+.journey li:last-child .dot{background:var(--mint);border-color:var(--green)}
 .journey .n{font-family:var(--head);font-weight:780;font-size:clamp(2.4rem,4.6vw,3.6rem);letter-spacing:-.03em;line-height:1;display:block;margin-bottom:.4rem}
 .journey h3{font-size:1.18rem;font-weight:700;margin-bottom:.35rem;letter-spacing:-.01em}
 .journey p{color:var(--slate);font-size:.97rem}
+.hero .sub sup a{color:var(--mint);text-decoration:none;font-weight:700}
 .journey sup a,.changes sup a{color:inherit;text-decoration:none;font-weight:700}
 .punch{margin-top:64px;font-family:var(--head);font-size:clamp(1.5rem,3vw,2.3rem);font-weight:700;letter-spacing:-.02em;line-height:1.2;max-width:30ch}
-.punch em{font-style:normal;background:linear-gradient(transparent 62%,var(--amber) 62%)}
+.punch em{font-style:normal;background:linear-gradient(transparent 60%,rgba(198,40,40,.22) 60%)}
 
 /* what changes */
 main > section.dark{background:var(--ink);color:#fff}
-.dark .lead{color:#b9c7d5}
-.changes{margin-top:44px;border-top:1px solid #29496c}
-.changes > div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;padding:34px 0;border-bottom:1px solid #29496c}
+.dark .lead{color:#bccbbf}
+.changes{margin-top:44px;border-top:1px solid #24452a}
+.changes > div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;padding:34px 0;border-bottom:1px solid #24452a}
 .changes h3{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:740}
-.changes p{color:#b9c7d5;max-width:54ch}
+.changes p{color:#bccbbf;max-width:54ch}
 .changes p b{color:#fff;font-weight:600}
-.changes sup a{color:var(--amber)}
+.changes sup a{color:var(--mint)}
+.changes h3{color:#fff}
 
 /* calculator */
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
@@ -206,10 +218,10 @@ main > section.dark{background:var(--ink);color:#fff}
 .calc-box .row{margin-bottom:22px}
 .range{display:flex;align-items:center;gap:14px}
 .range output{font-family:var(--head);font-weight:760;font-size:1.5rem;min-width:2.2ch;text-align:right}
-input[type=range]{padding:0;border:0;accent-color:var(--ink);height:32px;background:transparent;box-shadow:none}
-.sum{border-top:2px solid var(--ink);padding-top:20px;margin-top:6px}
+input[type=range]{padding:0;border:0;accent-color:var(--green);height:32px;background:transparent;box-shadow:none}
+.sum{border-top:2px solid var(--green);padding-top:20px;margin-top:6px}
 .sum small{color:var(--slate);display:block}
-.sum strong{font-family:var(--head);font-weight:790;font-size:clamp(2.4rem,5vw,3.6rem);letter-spacing:-.03em;line-height:1.05;display:block;margin:.2rem 0}
+.sum strong{color:var(--green-900);font-family:var(--head);font-weight:790;font-size:clamp(2.4rem,5vw,3.6rem);letter-spacing:-.03em;line-height:1.05;display:block;margin:.2rem 0}
 .sum p{color:var(--slate);font-size:.95rem}
 
 /* plan */
@@ -219,11 +231,11 @@ main > section.mist{background:var(--mist)}
 .checks li{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:17px 0;border-bottom:1px solid var(--rule)}
 .checks b{font-family:var(--head);font-weight:700;font-size:1.08rem}
 .checks span{color:var(--slate)}
-.get{background:var(--amber-soft);border-radius:22px;padding:34px}
+.get{background:var(--green-50);border:1.5px solid var(--green-100);border-radius:22px;padding:34px}
 .get h3{font-size:1.6rem;font-weight:760;margin-bottom:1rem}
 .get ol{list-style:none;counter-reset:g;display:grid;gap:18px}
 .get li{counter-increment:g;display:grid;grid-template-columns:40px 1fr;gap:14px}
-.get li:before{content:counter(g);width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--amber);display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:760}
+.get li:before{content:counter(g);width:40px;height:40px;border-radius:50%;background:var(--green-900);color:var(--mint);display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:760}
 .get li p{color:var(--slate);font-size:.97rem}
 .get li b{display:block}
 .reel-wrap{display:flex;gap:22px;align-items:center;margin-top:26px}
@@ -238,7 +250,7 @@ main > section.mist{background:var(--mist)}
 .who span{color:var(--slate);font-size:.95rem}
 .record{list-style:none;display:grid;gap:12px;color:var(--slate)}
 .record li{padding-left:22px;position:relative}
-.record li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--amber)}
+.record li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--green)}
 .record b{color:var(--ink);font-weight:600}
 .faq details{border-bottom:1px solid var(--rule);padding:19px 0}
 .faq details:first-child{border-top:2px solid var(--ink)}
@@ -249,16 +261,18 @@ main > section.mist{background:var(--mist)}
 .faq p{color:var(--slate);margin-top:.55rem;max-width:60ch}
 
 /* close */
-main > section.close{background:var(--amber);padding:80px 0}
+main > section.close{background:var(--red-900);color:#fff;padding:80px 0}
+.close h2{color:#fff}
+.close a{color:#fff}
 .close .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:32px;align-items:center}
 .close h2{margin:0 0 .5rem}
 .close p{font-size:1.1rem}
-.close .btn{background:var(--ink);color:#fff;width:auto}
-.close .btn:hover{background:var(--ink-2)}
+.close .btn{background:#fff;color:var(--red-900);width:auto}
+.close .btn:hover{background:var(--red-50)}
 .notes{background:var(--mist);color:var(--slate);font-size:.8rem;padding:26px 0}
 .notes ol{padding-left:1.2rem;display:grid;gap:4px}
 .notes a{color:var(--slate)}
-footer{background:#07152a;color:#93a5b8;font-size:.88rem;padding:26px 0}
+footer{background:#050d05;color:#93a897;font-size:.88rem;padding:26px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 footer strong{color:#fff}
 [hidden]{display:none!important}
@@ -270,7 +284,9 @@ footer strong{color:#fff}
   .journey:before{display:none}
   .changes > div{gap:10px}
   .form-card{margin-bottom:48px;position:relative;top:auto}
-  .btn.hero-cta{display:flex;width:100%;margin:-.6rem 0 1.8rem}
+  .btn.hero-cta{display:flex;width:100%;margin:-.6rem 0 .8rem}
+  .hero-wa{display:block;text-align:center;color:#c9d8cb;font-size:.95rem;margin-bottom:1.8rem}
+  .hero-wa a{color:var(--mint);font-weight:600}
   .toast{right:8px}
 }
 @media (max-width:640px){
@@ -293,7 +309,7 @@ footer strong{color:#fff}
 
 <div class="bar"><div class="wrap">
   <a class="mark" href="/" aria-label="Esubu Tech home">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 19l6-6 4 4 9-9" fill="none" stroke="#ffb020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 7h6v6" fill="none" stroke="#ffb020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 19l6-6 4 4 9-9" fill="none" stroke="#69f0ae" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 7h6v6" fill="none" stroke="#69f0ae" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     Esubu Tech
   </a>
   <nav aria-label="Site"><a href="/techsolutions/">Tech Solutions</a><a href="/datascience/">Data Science</a><a class="pill" href="#form-card">Free audit</a></nav>
@@ -303,10 +319,11 @@ footer strong{color:#fff}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1><span class="k" id="kicker">Free website audit for Kenyan businesses</span><span class="big" id="h1">Be the business customers find first</span></h1>
-      <p class="sub" id="sub">Most people compare <b>three businesses or fewer</b> before they choose, and most decide within half an hour. Send your link. Within 48 hours you get a free 3-point plan to put your business on that shortlist, on Google, Maps and AI answers.</p>
+      <h1><span class="k" id="kicker">Free website audit for Kenyan businesses</span><span class="vh">: </span><span class="big" id="h1">Be the business customers find first</span></h1>
+      <p class="sub" id="sub">Most people compare <b>three businesses or fewer</b> before they choose, and most decide within half an hour.<sup><a href="#n1">1</a></sup> Send your link. Within 48 hours you get a free 3-point plan to put your business on that shortlist, on Google, Maps and AI answers.</p>
 
       <a class="btn btn-main hero-cta" href="#form-card">Get my free audit</a>
+      <p class="hero-wa">or <a class="js-wa-start" href="https://wa.me/254720811346?text=Hello%20Sammy%2C%20please%20do%20a%20free%20website%20audit%20for%20my%20business.%20My%20link%3A%20" target="_blank" rel="noopener">send your link on WhatsApp</a></p>
 
       <div class="chips" role="group" aria-label="Show this page for your industry">
         <span>For:</span>
@@ -325,7 +342,8 @@ footer strong{color:#fff}
           <button id="tg-before" aria-pressed="true">Today</button>
           <button id="tg-after" aria-pressed="false">After the work</button>
         </div>
-        <div class="screen" id="screen" role="region" aria-label="Example search results, today and after the work" aria-live="polite">
+        <div class="screen" id="screen" role="region" aria-label="Example search results, today and after the work">
+          <span class="ex">Example</span>
           <div class="q">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#55657a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
             <span id="q">your service near me</span>
@@ -337,7 +355,7 @@ footer strong{color:#fff}
           <div class="toast t1"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20 3.9A10.6 10.6 0 003.4 16.6L2 22l5.5-1.4A10.6 10.6 0 1020 3.9zM12.1 20a8.6 8.6 0 01-4.4-1.2l-.3-.2-3.3.9.9-3.2-.2-.3A8.6 8.6 0 1112.1 20z"/></svg></i><div><small>WhatsApp, new message</small><span id="t1"></span></div></div>
           <div class="toast t2"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></i><div><small>Google Maps, call</small><span id="t2"></span></div></div>
         </div>
-        <p class="cap">An example search, not a diagnosis of your business. Type your name in the form to see it in both pictures.</p>
+        <p class="cap" aria-live="polite">An example in both pictures: not a diagnosis of your business today, and not a promised result. Type your name in the form to see it placed.</p>
       </div>
     </div>
 
@@ -504,10 +522,11 @@ footer strong{color:#fff}
 <aside class="notes" aria-label="Sources">
   <div class="wrap">
     <ol>
-      <li id="n1">BrightLocal, Consumer Search Behavior 2026, via <a href="https://brightlocal.com/reports/local-seo-statistics/" rel="noopener">BrightLocal local SEO statistics</a>.</li>
-      <li id="n2">BrightLocal, Local Consumer Review Survey 2026, via <a href="https://www.brightlocal.com/learn/local-seo-statistics/" rel="noopener">BrightLocal local SEO statistics</a>.</li>
-      <li id="n3">Google, <a href="https://thinkwithgoogle.com/data/mobile-near-me-searches" rel="noopener">Think with Google</a>.</li>
-      <li id="n4">SOCi, via <a href="https://www.semrush.com/blog/local-seo-statistics/" rel="noopener">Semrush local SEO statistics</a>.</li>
+      <li id="n1">BrightLocal, Consumer Search Behavior 2026, survey of 1,227 US consumers: <a href="https://www.brightlocal.com/research/consumer-search-behavior-speed/" rel="noopener">decision speed and shortlists</a> (75% decide in under 30 minutes, 72% look at three or fewer) and <a href="https://www.brightlocal.com/research/consumer-search-behavior-channels/" rel="noopener">search channels and devices</a>.</li>
+      <li id="n2">BrightLocal, <a href="https://www.brightlocal.com/learn/local-consumer-review-survey/" rel="noopener">Local Consumer Review Survey 2026</a>, US consumers.</li>
+      <li id="n3">Google, <a href="https://thinkwithgoogle.com/data/mobile-near-me-searches" rel="noopener">Think with Google, mobile "near me" searches</a>.</li>
+      <li id="n4">SOCi, <a href="https://www.soci.ai/insights/top-ranking-and-conversion-factors-for-local-search/" rel="noopener">Top Ranking and Conversion Factors for Local Search</a>, study of Google listings for multi-location brands.</li>
+      <li>These studies measure US consumers and brands. Kenyan figures are not published yet. Your audit uses live data from your own area.</li>
     </ol>
   </div>
 </aside>
@@ -531,6 +550,7 @@ footer strong{color:#fff}
   //   label: "Free site check for ___"   who: customer word (plural)   one: singular
   //   place: the business, singular       rival: name in the mock       query: what customers type
   //   msg / call: what arrives in the "after" picture    spend: calculator start (KES)
+  var AFTER = { 'default': ['4.8', '126'], 'clinics': ['4.8', '94'], 'dental': ['4.9', '71'], 'schools': ['4.7', '58'], 'law-firms': ['4.8', '43'], 'hotels': ['4.6', '210'], 'restaurants': ['4.5', '340'], 'real-estate': ['4.7', '37'], 'retail': ['4.6', '152'] };
   var INDUSTRIES = {
     'default':     { label: 'Kenyan businesses', who: 'customers', one: 'customer', place: 'business', rival: 'Business', query: 'your service near me', msg: 'Hi, are you open today? I found you on Google.', call: 'Incoming call from a new customer', spend: 5000 },
     'clinics':     { label: 'clinics', who: 'patients', one: 'patient', place: 'clinic', rival: 'Clinic', query: 'private clinic near me', msg: 'Hello, do you have a slot this afternoon?', call: 'New patient calling to book', spend: 3500, video: true },
@@ -577,14 +597,15 @@ footer strong{color:#fff}
       return '<li><span class="pin">' + (i + 1) + '</span><b>' + esc(I.rival) + ' ' + r[0] + '</b>' +
         '<span class="stars">★ ' + r[1] + '<em>' + r[2] + ' reviews</em></span><small>Open now, 2 km away</small></li>';
     });
+    var A = AFTER[key] || AFTER['default'];
     if (after) {
       rows = rows.slice(0, 2).map(function (r, i) { return r.replace('class="pin">' + (i + 1), 'class="pin">' + (i + 2)); });
-      rows.unshift('<li class="me"><span class="pin">1</span><b>' + esc(me) + '</b><span class="stars">★ 4.9<em>312 reviews</em></span>' +
+      rows.unshift('<li class="me"><span class="pin">1</span><b>' + esc(me) + '</b><span class="stars">★ ' + A[0] + '<em>' + A[1] + ' reviews</em></span>' +
         '<small>' + esc(where) + ', open now</small><div class="acts"><span>Call</span><span class="wa">WhatsApp</span><span>Directions</span></div></li>');
     }
     $('top').innerHTML = rows.join('');
     $('ai-text').innerHTML = 'For a ' + esc(I.place) + ' in ' + esc(where) + ', <b>' + esc(me) +
-      '</b> stands out: rated 4.9 from 312 reviews, open today and quick to reply on WhatsApp.';
+      '</b> stands out: rated ' + A[0] + ' from ' + A[1] + ' reviews, open today and quick to reply on WhatsApp.';
     $$('.js-name').forEach(function (n) { n.textContent = me; });
     $$('.js-area').forEach(function (n) { n.textContent = (area() ? area() + ', ' : '') + 'page 2 of results'; });
   }
@@ -604,7 +625,7 @@ footer strong{color:#fff}
     I = INDUSTRIES[key];
     $('kicker').textContent = 'Free website audit for ' + I.label;
     $('h1').textContent = 'Be the ' + I.place + ' ' + I.who + ' find first';
-    $('sub').innerHTML = 'Most people compare <b>three businesses or fewer</b> before they choose, and most decide within half an hour. Send your link. Within 48 hours you get a free 3-point plan to put your ' + esc(I.place) + ' on that shortlist, on Google, Maps and AI answers.';
+    $('sub').innerHTML = 'Most people compare <b>three businesses or fewer</b> before they choose, and most decide within half an hour.<sup><a href="#n1">1</a></sup> Send your link. Within 48 hours you get a free 3-point plan to put your ' + esc(I.place) + ' on that shortlist, on Google, Maps and AI answers.';
     $('q').textContent = I.query;
     $('t1').textContent = I.msg;
     $('t2').textContent = I.call;
