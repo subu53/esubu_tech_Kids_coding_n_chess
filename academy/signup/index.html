@@ -47,7 +47,7 @@
 <meta property="og:image" content="https://esubutech.online/esubu-logo.jpg">
 <meta property="og:site_name" content="Esubu Tech Academy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#173A2A">
+<meta name="theme-color" content="#11241A">
 
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -82,13 +82,13 @@
   --paper:#FBFCFA;
   --white:#FFFFFF;
   --board:#EAF1E7;
-  --ink:#173A2A;
+  --ink:#11241A;
   --text:#2B3A31;
   --mute:#56665C;
-  --green:#1B5E20;
-  --green-2:#144A18;
-  --red:#C8102E;
-  --brand-red:#D32F2F;
+  --green:#1E7A4F;
+  --green-2:#0F3D27;
+  --red:#A6362B;
+  --brand-red:#B23A2E;
   --rule:#E1EAF2;
   --line:#DCE4DB;
   --field:#C3CFC5;
@@ -176,7 +176,7 @@ html[data-season="term"] .s-holiday{display:none !important}
   background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(2rem - 1px),var(--rule) calc(2rem - 1px),var(--rule) 2rem);
 }
 @media (min-width:76rem){
-  .hero::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 600px);width:2px;background:rgba(200,16,46,.26)}
+  .hero::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 600px);width:2px;background:rgba(166,54,43,.26)}
 }
 .hero__grid{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;align-items:center}
 @media (min-width:60rem){.hero__grid{grid-template-columns:1.08fr .92fr;gap:3.5rem}}
@@ -196,7 +196,7 @@ html[data-season="term"] .s-holiday{display:none !important}
 
 /* timetable card */
 .tt{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
-  box-shadow:0 1px 0 rgba(23,58,42,.05),0 26px 50px -30px rgba(23,58,42,.5)}
+  box-shadow:0 1px 0 rgba(17,36,26,.05),0 26px 50px -30px rgba(17,36,26,.5)}
 .tt__hd{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.25rem 1rem;padding:.95rem 1.15rem;background:var(--ink);color:#fff}
 .tt__hd b{font-weight:700;font-size:1.02rem}
 .tt__hd span{font-size:.84rem;color:#B7CBBE}
@@ -205,7 +205,7 @@ html[data-season="term"] .s-holiday{display:none !important}
 .tt thead th{font-size:.82rem;font-weight:700;color:var(--mute);background:#F6F9F5}
 .tt thead th span{display:inline-flex;align-items:center;gap:.35rem}
 .tt thead svg{width:1rem;height:1rem;color:var(--green)}
-.tt tbody th{width:3.7rem;font-weight:700;color:var(--ink);border-right:2px solid rgba(200,16,46,.3)}
+.tt tbody th{width:3.7rem;font-weight:700;color:var(--ink);border-right:2px solid rgba(166,54,43,.3)}
 .tt td{color:#34453B}
 .tt__note{display:flex;align-items:center;gap:.45rem;padding:.75rem 1.15rem 1rem;font:600 1.5rem/1.1 var(--hand);color:var(--red)}
 .tt__note span{display:inline-block;transform:rotate(-1.5deg)}
@@ -302,7 +302,7 @@ html[data-season="term"] .s-holiday{display:none !important}
   background-repeat:no-repeat;background-position:right .85rem center;
 }
 .f input::placeholder,.f textarea::placeholder{color:#8A988F}
-.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(27,94,32,.2)}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(30,122,79,.2)}
 .f [aria-invalid="true"]{border-color:var(--red) !important}
 
 .kid{display:grid;gap:.75rem;padding:1rem;border:1.5px dashed var(--field);border-radius:12px;background:#FAFCF9}
@@ -358,7 +358,7 @@ html[data-season="term"] .s-holiday{display:none !important}
   font-size:1.9rem;container-type:inline-size;
 }
 .pc{display:grid;place-items:center;line-height:1;font-size:1.9rem;font-size:10.5cqi;font-family:"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2","DejaVu Sans",serif;user-select:none}
-.pc--w{color:#fff;text-shadow:0 0 1px #173A2A,0 0 1px #173A2A,0 1px 1px #173A2A,0 0 2px #173A2A}
+.pc--w{color:#fff;text-shadow:0 0 1px #11241A,0 0 1px #11241A,0 1px 1px #11241A,0 0 2px #11241A}
 .pc--b{color:#101A14}
 .board svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .puz h3{font-size:1.3rem;font-weight:700;margin-bottom:.5rem}
@@ -775,9 +775,9 @@ html[data-season="term"] .s-holiday{display:none !important}
         <span class="pc pc--w" style="grid-area:2/3" aria-hidden="true">&#9822;&#xFE0E;</span>
         <span class="pc pc--w" style="grid-area:8/7" aria-hidden="true">&#9818;&#xFE0E;</span>
         <svg viewBox="0 0 8 8" aria-hidden="true">
-          <defs><marker id="ah" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#C8102E"/></marker></defs>
-          <path d="M2.82 1.34 4.16 .68" stroke="#C8102E" stroke-width=".09" stroke-linecap="round" marker-end="url(#ah)"/>
-          <path d="M2.18 1.34 .84 .68" stroke="#C8102E" stroke-width=".09" stroke-linecap="round" marker-end="url(#ah)"/>
+          <defs><marker id="ah" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#A6362B"/></marker></defs>
+          <path d="M2.82 1.34 4.16 .68" stroke="#A6362B" stroke-width=".09" stroke-linecap="round" marker-end="url(#ah)"/>
+          <path d="M2.18 1.34 .84 .68" stroke="#A6362B" stroke-width=".09" stroke-linecap="round" marker-end="url(#ah)"/>
         </svg>
       </div>
       <div>

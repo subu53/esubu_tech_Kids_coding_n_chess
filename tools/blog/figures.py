@@ -42,16 +42,16 @@ CSS = """
 @font-face{font-family:C;src:url(data:font/woff2;base64,%(c)s) format("woff2");font-weight:600}
 *{box-sizing:border-box}
 html,body{margin:0;width:1200px;height:675px;overflow:hidden}
-body{position:relative;background:#FBFCFA;font-family:B;color:#173A2A;
+body{position:relative;background:#FBFCFA;font-family:B;color:#11241A;
   background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 41px,#DCE6EE 41px,#DCE6EE 42px)}
-.m{position:absolute;left:150px;top:0;bottom:0;width:3px;background:rgba(200,16,46,.45)}
-.tag{position:absolute;right:1066px;top:40px;max-width:140px;text-align:right;font-family:C;color:#C8102E;font-size:40px;line-height:1;transform:rotate(-5deg);transform-origin:right}
+.m{position:absolute;left:150px;top:0;bottom:0;width:3px;background:rgba(166,54,43,.45)}
+.tag{position:absolute;right:1066px;top:40px;max-width:140px;text-align:right;font-family:C;color:#A6362B;font-size:40px;line-height:1;transform:rotate(-5deg);transform-origin:right}
 .wrap{position:absolute;left:190px;right:60px;top:40px;bottom:76px;display:flex;flex-direction:column}
 h1{margin:0 0 24px;font-size:50px;line-height:1.04;font-weight:770;letter-spacing:-.025em;max-width:950px;text-wrap:balance}
 .src{position:absolute;left:190px;right:330px;bottom:22px;font-size:22px;line-height:1.2;color:#56665C}
-.src b{color:#173A2A;font-weight:700}
+.src b{color:#11241A;font-weight:700}
 .brand{position:absolute;right:60px;bottom:20px;font-weight:800;font-size:26px;letter-spacing:-.02em}
-.brand span{color:#D32F2F}
+.brand span{color:#B23A2E}
 /* bars */
 .bars{display:grid;gap:16px;flex:1;align-content:center}
 .bar{display:grid;grid-template-columns:330px 1fr 150px;align-items:center;gap:20px;font-size:30px}
@@ -59,31 +59,31 @@ h1{margin:0 0 24px;font-size:50px;line-height:1.04;font-weight:770;letter-spacin
 .bar .t{height:48px;position:relative}
 .bar .f{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(100deg,rgba(255,224,102,.55),rgba(255,224,102,.95))}
 .bar .v{font-weight:780;font-size:38px}
-.bar.hi .f{background:linear-gradient(100deg,#E0566B,#C8102E)}
-.bar.hi .v,.bar.hi .l{color:#C8102E}
+.bar.hi .f{background:linear-gradient(100deg,#E0566B,#A6362B)}
+.bar.hi .v,.bar.hi .l{color:#A6362B}
 /* stats */
 .stats{display:grid;gap:40px;flex:1;align-items:center}
 .st b{display:block;font-size:96px;line-height:.95;font-weight:790;letter-spacing:-.04em}
 .st span{display:block;margin-top:14px;font-size:30px;line-height:1.22;color:#2B3A31;max-width:360px}
-.st:first-child b{color:#C8102E}
+.st:first-child b{color:#A6362B}
 /* list and steps */
 .list{margin:0;padding:0;list-style:none;display:grid;gap:16px;flex:1;align-content:center}
 .list li{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:baseline;font-size:35px;line-height:1.18;font-weight:600}
-.list .n{font-family:C;color:#C8102E;font-size:48px;line-height:1;text-align:right}
-.list svg{width:40px;height:40px;color:#C8102E;transform:translateY(7px)}
+.list .n{font-family:C;color:#A6362B;font-size:48px;line-height:1;text-align:right}
+.list svg{width:40px;height:40px;color:#A6362B;transform:translateY(7px)}
 .steps{display:grid;gap:18px;margin:auto 0;align-items:stretch}
-.sp{border:3px solid #173A2A;border-radius:12px;background:#fff;padding:18px 18px 22px;display:flex;flex-direction:column}
-.sp b{font-family:C;color:#C8102E;font-size:46px;line-height:.95}
+.sp{border:3px solid #11241A;border-radius:12px;background:#fff;padding:18px 18px 22px;display:flex;flex-direction:column}
+.sp b{font-family:C;color:#A6362B;font-size:46px;line-height:.95}
 .sp span{margin-top:12px;font-size:30px;line-height:1.16;font-weight:600}
 /* compare */
 .cmp{display:grid;gap:22px;flex:1;align-items:start}
-.col{border:3px solid #173A2A;border-radius:12px;background:#fff;padding:18px 20px 22px}
+.col{border:3px solid #11241A;border-radius:12px;background:#fff;padding:18px 20px 22px}
 .col h2{margin:0 0 12px;font-size:36px;line-height:1.05;font-weight:770}
 .col ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
 .col li{display:grid;grid-template-columns:34px 1fr;gap:8px;font-size:29px;line-height:1.16;font-weight:560}
 .col li i{font-style:normal;font-weight:800}
-.col li.g i{color:#1B5E20}
-.col li.x i{color:#C8102E}
+.col li.g i{color:#1E7A4F}
+.col li.x i{color:#A6362B}
 """
 
 TICK = ('<svg viewBox="0 0 24 24"><path d="M3.2 13.6c2.1 1.2 3.9 3.1 5.2 5.4C11 12.6 15.5 7.3 21.2 3.6" '
