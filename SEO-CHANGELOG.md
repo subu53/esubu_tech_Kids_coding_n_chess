@@ -180,6 +180,6 @@ The strategy came from a teardown of `heyvisibly.com` and a 2026 evidence brief 
 - Target terms: "free website audit Kenya", "free SEO audit Nairobi", plus per-industry variants. Service + FAQPage schema in the head.
 - One page serves every industry: `?for=clinics|dental|schools|law-firms|hotels|restaurants|real-estate|retail`. Canonical always points to the base URL, so variants don't compete in search. Add industries in the `INDUSTRIES` object.
 - `?ref=` (or `utm_source`) is sent with each request to show the channel.
-- Form posts to FormSubmit, emailed to `esubumedia@gmail.com` (same route as the academy signup). WhatsApp fallback if sending fails. GA4 event `generate_lead` with `form: site_check`.
+- Form posts to FormSubmit, emailed to `sammy@esubutech.online` (first request triggers a FormSubmit "confirm" email there; click it once). WhatsApp fallback if sending fails. GA4 event `generate_lead` with `form: site_check`.
 - Linked from the Tech Solutions nav (desktop + mobile) and added to `sitemap.xml`.
 - Open: request indexing in Search Console after merge.
