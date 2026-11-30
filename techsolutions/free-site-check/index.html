@@ -95,7 +95,7 @@ main > section{padding:var(--step) 0}
 .bar nav a.pill{color:#fff;background:var(--green);padding:.45rem .95rem;border-radius:99px;font-weight:600}
 
 /* hero */
-main > section.hero{background:var(--ink);color:#fff;padding:52px 0 0;overflow:hidden}
+main > section.hero{background:var(--ink);color:#fff;padding:52px 0 0;overflow:hidden;overflow:clip}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
 .hero h1 .k{display:block;font-family:var(--head);font-size:1.05rem;font-weight:600;letter-spacing:.02em;line-height:1.4;color:var(--bone);margin-bottom:1rem;font-stretch:100%}
 .hero h1 .big{display:block}
@@ -527,7 +527,7 @@ footer strong{color:#fff}
     <ol>
       <li id="n1">BrightLocal, Consumer Search Behavior 2026, survey of 1,227 US consumers: <a href="https://www.brightlocal.com/research/consumer-search-behavior-speed/" rel="noopener">decision speed and shortlists</a> (75% decide in under 30 minutes, 72% look at three or fewer) and <a href="https://www.brightlocal.com/research/consumer-search-behavior-channels/" rel="noopener">search channels and devices</a>.</li>
       <li id="n2">BrightLocal, <a href="https://www.brightlocal.com/learn/local-consumer-review-survey/" rel="noopener">Local Consumer Review Survey 2026</a>, US consumers.</li>
-      <li id="n3">Google, <a href="https://thinkwithgoogle.com/data/mobile-near-me-searches" rel="noopener">Think with Google, mobile "near me" searches</a>.</li>
+      <li id="n3">Google and Purchased, "How Consumers Solve Their Needs in the Moment" (2016), a diary study of 1,000 US smartphone users, reported by <a href="https://www.localogy.com/2016/09/data-92-purchase-within-a-day-of-conducting-mobile-research/" rel="noopener">Localogy</a>. The oldest figure on this page.</li>
       <li id="n4">SOCi, <a href="https://www.soci.ai/insights/top-ranking-and-conversion-factors-for-local-search/" rel="noopener">Top Ranking and Conversion Factors for Local Search</a>, study of Google listings for multi-location brands.</li>
       <li>These studies measure US consumers and brands. Kenyan figures are not published yet. Your audit uses live data from your own area.</li>
     </ol>
@@ -553,6 +553,7 @@ footer strong{color:#fff}
   //   label: "Free site check for ___"   who: customer word (plural)   one: singular
   //   place: the business, singular       rival: name in the mock       query: what customers type
   //   msg / call: what arrives in the "after" picture    spend: calculator start (KES)
+  var PLURAL = { 'default': 'businesses', 'real-estate': 'agencies' };
   var AFTER = { 'default': ['4.8', '126'], 'clinics': ['4.8', '94'], 'dental': ['4.9', '71'], 'schools': ['4.7', '58'], 'law-firms': ['4.8', '43'], 'hotels': ['4.6', '210'], 'restaurants': ['4.5', '340'], 'real-estate': ['4.7', '37'], 'retail': ['4.6', '152'] };
   var INDUSTRIES = {
     'default':     { label: 'Kenyan businesses', who: 'customers', one: 'customer', place: 'business', rival: 'Business', query: 'your service near me', msg: 'Hi, are you open today? I found you on Google.', call: 'Incoming call from a new customer', spend: 5000 },
@@ -620,8 +621,8 @@ footer strong{color:#fff}
     drawSearch();
     if (user) track('compare_toggle', { view: after ? 'after' : 'today' });
   }
-  $('tg-before').addEventListener('click', function () { stopAuto(); setView(false, true); });
-  $('tg-after').addEventListener('click', function () { stopAuto(); setView(true, true); });
+  $('tg-before').addEventListener('click', function () { manual = true; stopAuto(); setView(false, true); });
+  $('tg-after').addEventListener('click', function () { manual = true; stopAuto(); setView(true, true); });
 
   function paint(k, fromUser) {
     key = INDUSTRIES[k] ? k : 'default';
@@ -640,7 +641,7 @@ footer strong{color:#fff}
     $('c-val-l').textContent = 'Average spend per ' + I.one + ' (KES)';
     $('c-n-l').textContent = 'Extra ' + I.who + ' a week';
     if (!spendTouched) $('c-val').value = I.spend;
-    $('chk-gbp').textContent = 'Category, photos, rating and review count against the ' + (key === 'default' ? 'businesses' : I.place + 's') + ' ranked above you.';
+    $('chk-gbp').textContent = 'Category, photos, rating and review count against the ' + (PLURAL[key] || I.place + 's') + ' ranked above you.';
     $('get-1').textContent = 'Ranked by how many ' + I.who + ' each one brings to you, with proof from Google\'s own tools.';
     $('reel-wrap').hidden = !I.video;
     $('close-h').textContent = key === 'default' ? 'Take your place on the shortlist' : 'Put your ' + I.place + ' on the shortlist';
@@ -651,7 +652,7 @@ footer strong{color:#fff}
       var k2 = c.getAttribute('data-k');
       c.setAttribute('aria-pressed', k2 === key || (key === 'dental' && k2 === 'clinics'));
     });
-    if (NAMES[key] && (!sel.value || fromUser)) sel.value = key;
+    if (!sel.value || fromUser) sel.value = NAMES[key] ? key : '';
     calc();
     drawSearch();
     if (fromUser) track('industry_switch', { industry: key });
@@ -679,13 +680,17 @@ footer strong{color:#fff}
 
   // One orchestrated moment: the search flips to "after" once it is on screen.
   var auto = null;
-  function stopAuto() { if (auto) { clearTimeout(auto); auto = null; } }
+  var manual = false;
+  var io = null;
+  function stopAuto() { if (auto) { clearTimeout(auto); auto = null; } if (io) io.disconnect(); }
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   paint(key, false);
   setView(false, false);
   if (!reduce && 'IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      if (es[0].isIntersecting) { auto = setTimeout(function () { setView(true, false); }, 2200); io.disconnect(); }
+    io = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return;
+      io.disconnect();
+      if (!manual) auto = setTimeout(function () { if (!manual) setView(true, false); }, 2200);
     }, { threshold: .3 });
     io.observe($('screen'));
   }
@@ -767,7 +772,8 @@ footer strong{color:#fff}
       .catch(function () {
         track('site_check_fallback', { industry: sel.value });
         var txt = 'Hello Sammy, please check my site.\nName: ' + d.name + '\nBusiness: ' + d.business +
-          '\nWebsite: ' + d.website + '\nType: ' + d.industry + '\nArea: ' + d.area;
+          '\nWebsite: ' + d.website + '\nType: ' + d.industry + '\nArea: ' + d.area +
+          '\nSpend per customer: KES ' + d.value_per_customer + '\nExtra customers a week: ' + d.extra_per_week;
         window.open(waBase + encodeURIComponent(txt), '_blank');
         btn.disabled = false; btn.textContent = 'Get my free audit';
       });
