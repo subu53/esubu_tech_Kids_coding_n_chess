@@ -341,7 +341,7 @@ def head(title, desc, url, image, og_type, jsonld, css_v, extra_meta=""):
 <meta property="og:site_name" content="Esubu Tech Academy">
 <meta property="og:locale" content="en_KE">
 {extra_meta}<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#173A2A">
+<meta name="theme-color" content="#11241A">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="alternate" type="application/rss+xml" title="Esubu Tech Academy blog" href="/academy/blog/feed.xml">
@@ -663,18 +663,18 @@ COVER_HTML = """<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{{margin:0;width:1200px;height:630px;overflow:hidden}}
 body{{position:relative;background:#FBFCFA;font-family:B;
   background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 41px,#DCE6EE 41px,#DCE6EE 42px)}}
-.m{{position:absolute;left:196px;top:0;bottom:0;width:3px;background:rgba(200,16,46,.45)}}
-.cat{{position:absolute;right:1030px;top:112px;max-width:160px;text-align:right;font-family:C;font-weight:600;color:#C8102E;font-size:{catsize}px;transform:rotate(-5deg);transform-origin:right;white-space:nowrap}}
+.m{{position:absolute;left:196px;top:0;bottom:0;width:3px;background:rgba(166,54,43,.45)}}
+.cat{{position:absolute;right:1030px;top:112px;max-width:160px;text-align:right;font-family:C;font-weight:600;color:#A6362B;font-size:{catsize}px;transform:rotate(-5deg);transform-origin:right;white-space:nowrap}}
 .t{{position:absolute;left:240px;right:{right}px;top:96px;bottom:120px;display:flex;align-items:center}}
-.t h1{{margin:0;font-weight:770;font-size:{size}px;line-height:1.02;letter-spacing:-.03em;color:#173A2A;text-wrap:balance}}
-.bar{{position:absolute;left:0;right:0;bottom:0;height:88px;background:#173A2A;display:flex;align-items:center;justify-content:space-between;padding:0 56px 0 240px;color:#B4C8BA;font-size:26px}}
+.t h1{{margin:0;font-weight:770;font-size:{size}px;line-height:1.02;letter-spacing:-.03em;color:#11241A;text-wrap:balance}}
+.bar{{position:absolute;left:0;right:0;bottom:0;height:88px;background:#11241A;display:flex;align-items:center;justify-content:space-between;padding:0 56px 0 240px;color:#B4C8BA;font-size:26px}}
 .bar b{{color:#fff;font-weight:800;letter-spacing:-.02em;font-size:32px}} .bar b span{{color:#FF6B6B}}
 .motif{{position:absolute;right:56px;top:72px}}
-.sq{{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(3,52px);border:3px solid #173A2A;border-radius:6px;overflow:hidden;transform:rotate(6deg)}}
+.sq{{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(3,52px);border:3px solid #11241A;border-radius:6px;overflow:hidden;transform:rotate(6deg)}}
 .sq i{{background:#E8EFE4;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:40px;color:#14201A}}
 .sq i.d{{background:#7A9E7C}}
 .bl span{{display:block;width:max-content;padding:12px 18px;margin-bottom:4px;border-radius:8px;font-weight:650;font-size:22px;color:#fff}}
-.tick svg{{width:150px;height:150px;color:#C8102E}}
+.tick svg{{width:150px;height:150px;color:#A6362B}}
 </style></head><body><div class="m"></div><div class="cat">{cat}</div>
 <div class="t"><h1>{title}</h1></div><div class="motif">{motif}</div>
 <div class="bar"><b>&#9889;&nbsp;Esubu<span>Tech</span> Academy</b><span>esubutech.online/academy/blog</span></div></body></html>"""
