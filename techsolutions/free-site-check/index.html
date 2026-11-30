@@ -14,8 +14,10 @@
   facebook, reel, ads.
 
   FORM
-  Requests go to FormSubmit, which emails them to NOTIFY_EMAIL. If sending
-  fails, the details open in WhatsApp so no lead is lost.
+  Requests go to a Google Apps Script web app owned by esubumedia@gmail.com
+  (project "Esubu Tech site-check form"). It adds a row to the "Leads" tab of
+  the "Esubu Tech site-check leads" Google Sheet and emails sammy@esubutech.online.
+  If sending fails, the details open in WhatsApp so no lead is lost.
 -->
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -35,7 +37,7 @@
 <meta property="og:image:alt" content="Esubu Tech: be the business customers find first. Free website audit for Kenyan businesses.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="preconnect" href="https://formsubmit.co">
+<link rel="preconnect" href="https://script.google.com">
 <link rel="preload" href="/academy/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHFDG299C1"></script>
 <script>
@@ -366,9 +368,8 @@ footer strong{color:#fff}
       <div id="form-wrap">
         <h2>Get your free website audit</h2>
         <p class="note">Under two minutes. Your 3-point plan within 48 hours.</p>
-        <form class="f" id="f" action="https://formsubmit.co/sammy@esubutech.online" method="POST" novalidate>
-          <input type="hidden" name="_subject" value="Website audit request (no-JS form)">
-          <input type="hidden" name="_template" value="table">
+        <form class="f" id="f" action="https://script.google.com/macros/s/AKfycbxPqH9w7rY9_3aJm-9UwbxMb-DME_fMpqk3Q0wsZQdu2qr3QL5rT7_NGlMOWVsD7NR9/exec" method="POST" novalidate>
+          <input type="hidden" name="source" value="no-js">
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="two">
             <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required><p class="msg">Add your name.</p></div>
@@ -545,9 +546,9 @@ footer strong{color:#fff}
   'use strict';
 
   // Every request is emailed here. Change this one line to move it.
-  var NOTIFY_EMAIL = 'sammy@esubutech.online';
+  // Google Apps Script web app (esubumedia@gmail.com). Change this one line to move it.
   var WHATSAPP = '254720811346';
-  var ENDPOINT = 'https://formsubmit.co/ajax/' + NOTIFY_EMAIL;
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxPqH9w7rY9_3aJm-9UwbxMb-DME_fMpqk3Q0wsZQdu2qr3QL5rT7_NGlMOWVsD7NR9/exec';
 
   // One entry per industry. To add one, copy a block and change the words.
   //   label: "Free site check for ___"   who: customer word (plural)   one: singular
@@ -738,22 +739,18 @@ footer strong{color:#fff}
 
     var d = {
       name: $('f-name').value.trim(), business: bizName(), website: site, industry: NAMES[sel.value] || 'Not given',
-      area: area() || 'Not given', whatsapp: phone, email: mail || 'Not given',
+      area: area() || 'Not given', whatsapp: phone.replace(/^\+(\d{3})(\d{3})(\d{3})(\d+)$/, '+$1 $2 $3 $4'), email: mail || 'Not given',
       value_per_customer: $('c-val').value, extra_per_week: $('c-n').value
     };
-    var fd = new FormData();
-    Object.keys(d).forEach(function (k) { fd.append(k, d[k]); });
+    var fd = new URLSearchParams(d);
     fd.append('page_version', key);
     fd.append('source', source);
-    fd.append('_subject', 'Site check request: ' + d.business + ' (' + d.industry + ', ' + source + ')');
-    fd.append('_template', 'table');
-    fd.append('_captcha', 'false');
-    if (mail) fd.append('_replyto', mail);
+    fd.append('_ajax', '1');
 
     var btn = $('send');
     btn.disabled = true; btn.textContent = 'Sending...';
 
-    fetch(ENDPOINT, { method: 'POST', body: fd, mode: 'cors', headers: { Accept: 'application/json' } })
+    fetch(ENDPOINT, { method: 'POST', body: fd })
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.text().then(function (t) {
