@@ -183,3 +183,6 @@ The strategy came from a teardown of `heyvisibly.com` and a 2026 evidence brief 
 - Form posts to FormSubmit, emailed to `sammy@esubutech.online` (first request triggers a FormSubmit "confirm" email there; click it once). WhatsApp fallback if sending fails. GA4 event `generate_lead` with `form: site_check`.
 - Linked from the Tech Solutions nav (desktop + mobile) and added to `sitemap.xml`.
 - Open: request indexing in Search Console after merge.
+- v2 (30 Nov 2026): rebuilt around the buyer shortlist. Keyword "free website audit" now in the H1 (kicker span), answer-first "What is a free website audit?" block for AI search, WebPage + BreadcrumbList + Person + Service + FAQPage schema, cities and industries named in static HTML. Static industry options and a no-JS FormSubmit action, 3-second time gate on the AJAX path, WhatsApp start link beside the form and tappable numbers in the close and footer. Only name, business, link and WhatsApp are required.
+- Site-wide: favicon.png cut from 279 KB to a 180 px palette PNG. Added /llms.txt describing the site for AI crawlers.
+- Open: after the first FormSubmit confirmation, swap NOTIFY_EMAIL and the form action for the random alias FormSubmit emails you, so the address leaves the page source.

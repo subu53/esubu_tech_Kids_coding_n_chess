@@ -31,6 +31,8 @@
 <meta property="og:url" content="https://esubutech.online/techsolutions/free-site-check/">
 <meta property="og:image" content="https://esubutech.online/techsolutions/free-site-check/reel-clinics-poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://formsubmit.co">
 <link rel="preload" href="/academy/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHFDG299C1"></script>
 <script>
@@ -41,7 +43,9 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Service","name":"Free website audit (site check)","serviceType":"SEO audit","description":"A free check of your website, Google Business Profile and AI-search visibility, delivered as a 3-point plan within 48 hours.","provider":{"@type":"Organization","name":"Esubu Tech","url":"https://esubutech.online/","telephone":"+254720811346","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"}},"areaServed":{"@type":"Country","name":"Kenya"},"offers":{"@type":"Offer","price":"0","priceCurrency":"KES"}},
+{"@type":"WebPage","@id":"https://esubutech.online/techsolutions/free-site-check/#page","url":"https://esubutech.online/techsolutions/free-site-check/","name":"Free website audit for Kenyan businesses","inLanguage":"en-KE","dateModified":"2026-11-30","about":{"@id":"https://esubutech.online/techsolutions/free-site-check/#service"},"author":{"@id":"https://esubutech.online/#sammy"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Esubu Tech","item":"https://esubutech.online/"},{"@type":"ListItem","position":2,"name":"Tech Solutions","item":"https://esubutech.online/techsolutions/"},{"@type":"ListItem","position":3,"name":"Free website audit","item":"https://esubutech.online/techsolutions/free-site-check/"}]}},
+{"@type":"Person","@id":"https://esubutech.online/#sammy","name":"Sammy Mutuku","jobTitle":"Founder, Esubu Tech","worksFor":{"@type":"Organization","name":"Esubu Tech"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"KCA University"}],"sameAs":["https://www.linkedin.com/in/samsubu"]},
+{"@type":"Service","@id":"https://esubutech.online/techsolutions/free-site-check/#service","name":"Free website audit (site check)","serviceType":"SEO audit","description":"A free check of your website, Google Business Profile and AI-search visibility, delivered as a 3-point plan within 48 hours.","provider":{"@type":"Organization","name":"Esubu Tech","url":"https://esubutech.online/","telephone":"+254720811346","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"}},"areaServed":[{"@type":"Country","name":"Kenya"},{"@type":"City","name":"Nairobi"},{"@type":"City","name":"Mombasa"},{"@type":"City","name":"Kisumu"},{"@type":"City","name":"Nakuru"},{"@type":"City","name":"Eldoret"}],"audience":{"@type":"BusinessAudience","name":"Clinics, schools, law firms, hotels, restaurants, real estate agencies and shops"},"offers":{"@type":"Offer","price":"0","priceCurrency":"KES"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Is the website audit free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The check and the 3-point plan cost nothing, and the plan is yours to keep. If you want Esubu Tech to do the work, the price comes after you have seen the findings."}},
 {"@type":"Question","name":"I have paid for marketing before and saw nothing. Why is this different?","acceptedAnswer":{"@type":"Answer","text":"You see the findings before any money changes hands. If you hire Esubu Tech, every month you get plain numbers from Google: calls, WhatsApp clicks, direction requests and rankings."}},
@@ -67,6 +71,7 @@ body{font-family:var(--body);color:var(--ink);background:var(--paper);font-size:
 img,video{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit}
+.btn,.chip,.toggle button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 h1,h2,h3{font-family:var(--head);line-height:1.04;letter-spacing:-.025em;text-wrap:balance}
@@ -88,7 +93,12 @@ main > section{padding:var(--step) 0}
 /* hero */
 main > section.hero{background:radial-gradient(1200px 600px at 78% -10%,var(--ink-3),transparent 60%),var(--ink);color:#fff;padding:52px 0 0;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
-.kicker{color:var(--amber);font-weight:600;margin-bottom:1rem}
+.hero h1 .k{display:block;font-family:var(--body);font-size:1rem;font-weight:600;letter-spacing:0;line-height:1.4;color:var(--amber);margin-bottom:1rem;font-stretch:100%}
+.hero h1 .big{display:block}
+.alt{margin-top:14px;text-align:center;font-size:.92rem;color:var(--slate)}
+.alt a{color:var(--go);font-weight:600}
+.answer{border-left:4px solid var(--amber);padding:4px 0 4px 20px;max-width:70ch;margin-top:28px;color:var(--slate)}
+.answer b{color:var(--ink)}
 .hero h1{font-size:clamp(2.7rem,6.4vw,5.2rem);font-weight:790;letter-spacing:-.035em;margin-bottom:1.3rem;font-stretch:88%}
 .hero .sub{color:#c2cedb;font-size:1.16rem;max-width:50ch;margin-bottom:2rem}
 .hero .sub b{color:#fff;font-weight:600}
@@ -286,18 +296,17 @@ footer strong{color:#fff}
     <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 19l6-6 4 4 9-9" fill="none" stroke="#ffb020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 7h6v6" fill="none" stroke="#ffb020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     Esubu Tech
   </a>
-  <nav aria-label="Site"><a href="/techsolutions/">Tech Solutions</a><a href="/datascience/">Data Science</a><a class="pill" href="#form-card">Free site check</a></nav>
+  <nav aria-label="Site"><a href="/techsolutions/">Tech Solutions</a><a href="/datascience/">Data Science</a><a class="pill" href="#form-card">Free audit</a></nav>
 </div></div>
 
 <main>
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="kicker" id="kicker">Free site check for Kenyan businesses</p>
-      <h1 id="h1">Be the business customers find first</h1>
+      <h1><span class="k" id="kicker">Free website audit for Kenyan businesses</span><span class="big" id="h1">Be the business customers find first</span></h1>
       <p class="sub" id="sub">Most people compare <b>three businesses or fewer</b> before they choose, and most decide within half an hour. Send your link. Within 48 hours you get a free 3-point plan to put your business on that shortlist, on Google, Maps and AI answers.</p>
 
-      <a class="btn btn-main hero-cta" href="#form-card">Get my free site check</a>
+      <a class="btn btn-main hero-cta" href="#form-card">Get my free audit</a>
 
       <div class="chips" role="group" aria-label="Show this page for your industry">
         <span>For:</span>
@@ -316,7 +325,7 @@ footer strong{color:#fff}
           <button id="tg-before" aria-pressed="true">Today</button>
           <button id="tg-after" aria-pressed="false">After the work</button>
         </div>
-        <div class="screen" id="screen" aria-live="polite">
+        <div class="screen" id="screen" role="region" aria-label="Example search results, today and after the work" aria-live="polite">
           <div class="q">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#55657a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
             <span id="q">your service near me</span>
@@ -328,32 +337,36 @@ footer strong{color:#fff}
           <div class="toast t1"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20 3.9A10.6 10.6 0 003.4 16.6L2 22l5.5-1.4A10.6 10.6 0 1020 3.9zM12.1 20a8.6 8.6 0 01-4.4-1.2l-.3-.2-3.3.9.9-3.2-.2-.3A8.6 8.6 0 1112.1 20z"/></svg></i><div><small>WhatsApp, new message</small><span id="t1"></span></div></div>
           <div class="toast t2"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></i><div><small>Google Maps, call</small><span id="t2"></span></div></div>
         </div>
-        <p class="cap">Type your business name in the form and see it in both pictures. An illustration of the goal, not a promise of results.</p>
+        <p class="cap">An example search, not a diagnosis of your business. Type your name in the form to see it in both pictures.</p>
       </div>
     </div>
 
     <div class="form-card" id="form-card">
       <div id="form-wrap">
-        <h2>Get your free site check</h2>
-        <p class="note">One minute now. Your 3-point plan within 48 hours.</p>
-        <form class="f" id="f" novalidate>
+        <h2>Get your free website audit</h2>
+        <p class="note">Under two minutes. Your 3-point plan within 48 hours.</p>
+        <form class="f" id="f" action="https://formsubmit.co/sammy@esubutech.online" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Website audit request (no-JS form)">
+          <input type="hidden" name="_template" value="table">
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="two">
             <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required><p class="msg">Add your name.</p></div>
             <div class="fld"><label for="f-biz">Business name</label><input id="f-biz" name="business" autocomplete="organization" required><p class="msg">Add the business name.</p></div>
           </div>
-          <div class="fld"><label for="f-site">Website <i>or Google Maps / Facebook link</i></label><input id="f-site" name="website" inputmode="url" autocomplete="url" placeholder="yourbusiness.co.ke" required><p class="msg">Add a link we can open, e.g. yourbusiness.co.ke</p></div>
+          <div class="fld"><label for="f-site">Website <i>or Google Maps / Facebook link</i></label><input id="f-site" name="website" type="url" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourbusiness.co.ke" required><p class="msg">Add a link we can open, e.g. yourbusiness.co.ke</p></div>
           <div class="two">
-            <div class="fld"><label for="f-type">Type of business</label><select id="f-type" name="industry" required></select><p class="msg">Pick the closest match.</p></div>
-            <div class="fld"><label for="f-area">Town or area</label><input id="f-area" name="area" placeholder="e.g. Westlands" required><p class="msg">Add your town or area.</p></div>
+            <div class="fld"><label for="f-type">Type of business <i>(optional)</i></label><select id="f-type" name="industry"><option value="">Choose one</option><option value="clinics">Clinic or medical centre</option><option value="dental">Dental clinic</option><option value="schools">School</option><option value="law-firms">Law firm</option><option value="hotels">Hotel</option><option value="restaurants">Restaurant</option><option value="real-estate">Real estate</option><option value="retail">Shop or retail</option><option value="other">Other</option></select></div>
+            <div class="fld"><label for="f-area">Town or area <i>(optional)</i></label><input id="f-area" name="area" placeholder="e.g. Westlands"></div>
           </div>
           <div class="two">
             <div class="fld"><label for="f-wa">WhatsApp number</label><input id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="07XX XXX XXX" required><p class="msg">Use the form 07XX XXX XXX.</p></div>
-            <div class="fld"><label for="f-email">Email <i>(optional)</i></label><input id="f-email" name="email" type="email" autocomplete="email"><p class="msg">Check the email address.</p></div>
+            <div class="fld"><label for="f-email">Email <i>(optional)</i></label><input id="f-email" name="email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false"><p class="msg">Check the email address.</p></div>
           </div>
-          <button class="btn btn-main" id="send" type="submit">Send my free site check</button>
+          <button class="btn btn-main" id="send" type="submit">Get my free audit</button>
           <div class="promise"><span>Free</span><span>No passwords</span><span>The plan is yours to keep</span></div>
         </form>
+        <p class="alt">Rather use WhatsApp? <a class="js-wa-start" href="https://wa.me/254720811346?text=Hello%20Sammy%2C%20please%20do%20a%20free%20website%20audit%20for%20my%20business.%20My%20link%3A%20" target="_blank" rel="noopener">Send your link there</a></p>
+        <noscript><p class="alt">This form needs JavaScript for the live preview. It still sends, or WhatsApp your link to 0720 811 346.</p></noscript>
       </div>
       <div class="done" id="done" role="status" aria-live="polite" tabindex="-1">
         <h2 id="done-h">Got it.</h2>
@@ -377,6 +390,9 @@ footer strong{color:#fff}
       <li><span class="dot" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b1d33" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="n">76%</span><h3>Show up within a day</h3><p>of people who search for something nearby on a phone visit a related business within a day.<sup><a href="#n3">3</a></sup></p></li>
     </ol>
     <p class="punch" id="punch">If your business is not among the first three names, <em>the customer never knew you existed.</em></p>
+    <div class="answer">
+      <p><b>What is a free website audit?</b> A free website audit from Esubu Tech checks how your business shows up when people in Kenya search for what you sell: your Google Business Profile, where you rank in Google Search and Maps, whether AI tools such as ChatGPT, Gemini and Google AI Overviews name you, your website's speed on a phone, and how easily a visitor reaches you by call or WhatsApp. Within 48 hours you get a 3-point plan of the fixes worth the most. It serves clinics, schools, law firms, hotels, restaurants, real estate agencies and shops in Nairobi, Mombasa, Kisumu, Nakuru, Eldoret and across Kenya.</p>
+    </div>
   </div>
 </section>
 
@@ -478,9 +494,9 @@ footer strong{color:#fff}
   <div class="wrap">
     <div>
       <h2 id="close-h">Take your place on the shortlist</h2>
-      <p>Send your link now. Prefer WhatsApp? Text 0720 811 346.</p>
+      <p>Send your link now. Prefer WhatsApp? <a href="https://wa.me/254720811346?text=Hello%20Sammy%2C%20please%20do%20a%20free%20website%20audit%20for%20my%20business.%20My%20link%3A%20" target="_blank" rel="noopener"><b>Text 0720 811 346</b></a>.</p>
     </div>
-    <a class="btn" href="#form-card" id="close-btn">Get my free site check</a>
+    <a class="btn" href="#form-card" id="close-btn">Get my free audit</a>
   </div>
 </section>
 </main>
@@ -498,7 +514,7 @@ footer strong{color:#fff}
 
 <footer><div class="wrap">
   <span><strong>Esubu Tech</strong>, Rising, Always.</span>
-  <span>Text or WhatsApp 0720 811 346</span>
+  <span><a href="https://wa.me/254720811346?text=Hello%20Sammy%2C%20please%20do%20a%20free%20website%20audit%20for%20my%20business.%20My%20link%3A%20" target="_blank" rel="noopener">Text or WhatsApp 0720 811 346</a></span>
   <span>Esubu Media, Nairobi, Kenya</span>
 </div></footer>
 
@@ -543,6 +559,7 @@ footer strong{color:#fff}
   var source = param('ref') || param('utm_source') || (document.referrer ? 'referral' : 'direct');
   var I = INDUSTRIES[key];
   var spendTouched = false;
+  var T0 = Date.now();
   var sel = $('f-type');
   sel.innerHTML = '<option value="">Choose one</option>' + Object.keys(NAMES).map(function (k) {
     return '<option value="' + k + '">' + NAMES[k] + '</option>';
@@ -585,7 +602,7 @@ footer strong{color:#fff}
   function paint(k, fromUser) {
     key = INDUSTRIES[k] ? k : 'default';
     I = INDUSTRIES[key];
-    $('kicker').textContent = 'Free site check for ' + I.label;
+    $('kicker').textContent = 'Free website audit for ' + I.label;
     $('h1').textContent = 'Be the ' + I.place + ' ' + I.who + ' find first';
     $('sub').innerHTML = 'Most people compare <b>three businesses or fewer</b> before they choose, and most decide within half an hour. Send your link. Within 48 hours you get a free 3-point plan to put your ' + esc(I.place) + ' on that shortlist, on Google, Maps and AI answers.';
     $('q').textContent = I.query;
@@ -673,7 +690,7 @@ footer strong{color:#fff}
   var form = $('f');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (form._honey.value) return;
+    if (form._honey.value || Date.now() - T0 < 3000) return;
     var ok = true;
     function check(id, good) {
       $(id).closest('.fld').classList.toggle('err', !good);
@@ -686,15 +703,13 @@ footer strong{color:#fff}
     check('f-name', $('f-name').value.trim().length > 1);
     check('f-biz', bizName().length > 1);
     check('f-site', !!site);
-    check('f-type', !!sel.value);
-    check('f-area', area().length > 1);
     check('f-wa', !!phone);
     check('f-email', !mail || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail));
     if (!ok) return;
 
     var d = {
-      name: $('f-name').value.trim(), business: bizName(), website: site, industry: NAMES[sel.value],
-      area: area(), whatsapp: phone, email: mail || 'Not given',
+      name: $('f-name').value.trim(), business: bizName(), website: site, industry: NAMES[sel.value] || 'Not given',
+      area: area() || 'Not given', whatsapp: phone, email: mail || 'Not given',
       value_per_customer: $('c-val').value, extra_per_week: $('c-n').value
     };
     var fd = new FormData();
@@ -730,7 +745,7 @@ footer strong{color:#fff}
         var txt = 'Hello Sammy, please check my site.\nName: ' + d.name + '\nBusiness: ' + d.business +
           '\nWebsite: ' + d.website + '\nType: ' + d.industry + '\nArea: ' + d.area;
         window.open(waBase + encodeURIComponent(txt), '_blank');
-        btn.disabled = false; btn.textContent = 'Send my free site check';
+        btn.disabled = false; btn.textContent = 'Get my free audit';
       });
   });
 })();

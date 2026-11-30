@@ -1,0 +1,12 @@
+# Esubu Tech
+
+> Esubu Tech is a Nairobi, Kenya company offering SEO, AI-search visibility and data services for local businesses, plus a kids coding and chess academy. Founder: Sammy Mutuku (BSc Data Science, KCA University; MSc Artificial Intelligence in progress, Open University of Kenya). Contact: text or WhatsApp +254 720 811 346.
+
+## Services
+- [Free website audit for Kenyan businesses](https://esubutech.online/techsolutions/free-site-check/): a free check of a business's Google Business Profile, Google Search and Maps rankings, AI answers (ChatGPT, Gemini, Google AI Overviews), phone speed and contact path, delivered as a 3-point plan within 48 hours. Serves clinics, schools, law firms, hotels, restaurants, real estate agencies and shops across Kenya.
+- [Tech Solutions](https://esubutech.online/techsolutions/): business systems and consulting.
+- [Data Science](https://esubutech.online/datascience/): analytics, forecasting and machine learning.
+
+## Academy
+- [Esubu Tech Academy](https://esubutech.online/academy/): coding and chess classes for children.
+- [Academy blog](https://esubutech.online/academy/blog/): guides for Kenyan parents.
