@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="styles.css?v=11" />
   <style>
     /* ── LANDING PAGE STYLES ─────────────────────────────── */
-    .lp-body { background: #050d05; }
+    .lp-body { background: #08140D; }
 
     /* Nav */
     .lp-nav { background: rgba(5,13,5,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.07); }
@@ -32,11 +32,11 @@
     .lp-hamburger span { display: block; width: 24px; height: 2px; background: #fff; border-radius: 2px; }
 
     /* Hero */
-    .lp-hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; background: #050d05; padding: 120px 2rem 80px; }
-    .lp-hero-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(27,94,32,0.25) 0%, transparent 70%), radial-gradient(ellipse 50% 40% at 80% 80%, rgba(183,28,28,0.12) 0%, transparent 60%); }
+    .lp-hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; background: #08140D; padding: 120px 2rem 80px; }
+    .lp-hero-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(15,61,39,0.25) 0%, transparent 70%), radial-gradient(ellipse 50% 40% at 80% 80%, rgba(126,38,32,0.12) 0%, transparent 60%); }
     .lp-hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px); background-size: 60px 60px; }
     .lp-hero-content { position: relative; max-width: 820px; text-align: center; }
-    .lp-hero-eyebrow { display: inline-flex; align-items: center; gap: 0.75rem; background: rgba(10,20,10,0.7); border: 1px solid rgba(105,240,174,0.25); color: #69f0ae; font-size: 0.75rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; padding: 0.35rem 1.1rem 0.35rem 0.5rem; border-radius: 50px; margin-bottom: 2rem; font-family: 'Inter', sans-serif; }
+    .lp-hero-eyebrow { display: inline-flex; align-items: center; gap: 0.75rem; background: rgba(10,20,10,0.7); border: 1px solid rgba(242,231,207,0.25); color: #F2E7CF; font-size: 0.75rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; padding: 0.35rem 1.1rem 0.35rem 0.5rem; border-radius: 50px; margin-bottom: 2rem; font-family: 'Inter', sans-serif; }
     .lp-hero-eyebrow img { height: 28px; width: auto; display: block; filter: brightness(1.1); }
     .lp-hero h1 { font-family: 'Inter', sans-serif; font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 900; color: #fff; line-height: 1.1; letter-spacing: -2px; margin-bottom: 1.5rem; }
     .lp-hero h1 em { font-style: normal; color: var(--green-400); }
@@ -44,7 +44,7 @@
     .lp-hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 4rem; }
     .lp-hero-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.9rem 2rem; border-radius: 10px; font-weight: 700; font-family: 'Inter', sans-serif; font-size: 0.95rem; text-decoration: none; transition: all 0.25s; }
     .lp-btn-primary { background: var(--green-700); color: #fff; }
-    .lp-btn-primary:hover { background: var(--green-600); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(46,125,50,0.4); }
+    .lp-btn-primary:hover { background: var(--green-600); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(30,122,79,0.4); }
     .lp-btn-outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.25); }
     .lp-btn-outline:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.5); transform: translateY(-2px); }
 
@@ -52,46 +52,46 @@
     .lp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; overflow: hidden; max-width: 700px; margin: 0 auto; }
     .lp-stat-item { padding: 1.5rem 1rem; text-align: center; border-right: 1px solid rgba(255,255,255,0.1); }
     .lp-stat-item:last-child { border-right: none; }
-    .lp-stat-num { font-family: 'Inter', sans-serif; font-size: 1.8rem; font-weight: 900; color: #69f0ae; line-height: 1; margin-bottom: 0.4rem; }
+    .lp-stat-num { font-family: 'Inter', sans-serif; font-size: 1.8rem; font-weight: 900; color: #F2E7CF; line-height: 1; margin-bottom: 0.4rem; }
     .lp-stat-label { font-size: 0.72rem; color: rgba(255,255,255,0.45); font-weight: 600; letter-spacing: 0.5px; font-family: 'Inter', sans-serif; }
 
     /* Section shared */
     .lp-section { padding: 6rem 2rem; }
     .lp-container { max-width: 1140px; margin: 0 auto; }
-    .lp-section-badge { display: inline-block; background: rgba(105,240,174,0.1); border: 1px solid rgba(105,240,174,0.25); color: #69f0ae; font-size: 0.7rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; padding: 0.35rem 0.9rem; border-radius: 50px; margin-bottom: 1rem; font-family: 'Inter', sans-serif; }
-    .lp-section-badge.red { background: rgba(183,28,28,0.12); border-color: rgba(239,83,80,0.3); color: #ef5350; }
+    .lp-section-badge { display: inline-block; background: rgba(242,231,207,0.1); border: 1px solid rgba(242,231,207,0.25); color: #F2E7CF; font-size: 0.7rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; padding: 0.35rem 0.9rem; border-radius: 50px; margin-bottom: 1rem; font-family: 'Inter', sans-serif; }
+    .lp-section-badge.red { background: rgba(126,38,32,0.12); border-color: rgba(239,83,80,0.3); color: #D06A55; }
     .lp-section-title { font-family: 'Inter', sans-serif; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900; color: #fff; letter-spacing: -1px; line-height: 1.15; margin-bottom: 1rem; }
     .lp-section-sub { font-size: 1rem; color: rgba(255,255,255,0.5); line-height: 1.8; max-width: 640px; font-family: 'Inter', sans-serif; }
 
     /* Who We Are */
-    .lp-who { background: #080f08; }
+    .lp-who { background: #0B1A12; }
     .lp-who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
     .lp-who-text p { font-family: 'Inter', sans-serif; font-size: 1rem; color: rgba(255,255,255,0.6); line-height: 1.85; margin-bottom: 1rem; }
     .lp-who-text strong { color: #fff; }
     .lp-who-text .lp-who-highlight { font-size: 1.1rem; color: rgba(255,255,255,0.75); font-style: italic; border-left: 3px solid var(--green-500); padding-left: 1.25rem; margin: 1.75rem 0; }
     .lp-founder-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 2rem; }
     .lp-founder-top { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
-    .lp-founder-avatar { width: 68px; height: 68px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 2px solid rgba(105,240,174,0.4); box-shadow: 0 0 0 4px rgba(105,240,174,0.08); }
+    .lp-founder-avatar { width: 68px; height: 68px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 2px solid rgba(242,231,207,0.4); box-shadow: 0 0 0 4px rgba(242,231,207,0.08); }
     .lp-founder-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
     .lp-founder-info h4 { font-family: 'Inter', sans-serif; font-weight: 800; color: #fff; font-size: 1rem; margin-bottom: 0.2rem; }
     .lp-founder-info p { font-size: 0.8rem; color: rgba(255,255,255,0.45); font-family: 'Inter', sans-serif; }
     .lp-founder-card p { font-family: 'Inter', sans-serif; font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.75; }
     .lp-founder-stats { display: flex; gap: 1.5rem; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.07); }
     .lf-stat { text-align: center; }
-    .lf-stat span { display: block; font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 900; color: #69f0ae; }
+    .lf-stat span { display: block; font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 900; color: #F2E7CF; }
     .lf-stat p { font-size: 0.68rem; color: rgba(255,255,255,0.4); font-family: 'Inter', sans-serif; margin-top: 0.2rem; }
 
     /* Wings */
-    .lp-wings { background: #050d05; }
+    .lp-wings { background: #08140D; }
     .lp-wings-intro { text-align: center; margin-bottom: 4rem; }
     .lp-wings-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
     .wing-card { border-radius: 20px; overflow: hidden; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; transition: transform 0.3s, box-shadow 0.3s; }
     .wing-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
     .wing-card-header { padding: 2.5rem 2rem 2rem; position: relative; overflow: hidden; }
     .wing-card-header::before { content: ''; position: absolute; inset: 0; opacity: 0.15; }
-    .wch-academy { background: linear-gradient(135deg, #1b5e20, #2e7d32); }
-    .wch-tech    { background: linear-gradient(135deg, #0a0a0a, #1a2a1a, #1b5e20); }
-    .wch-data    { background: linear-gradient(135deg, #7f0000, #b71c1c); }
+    .wch-academy { background: linear-gradient(135deg, #0F3D27, #1E7A4F); }
+    .wch-tech    { background: linear-gradient(135deg, #0a0a0a, #1A2C21, #0F3D27); }
+    .wch-data    { background: linear-gradient(135deg, #5E1C17, #7E2620); }
     .wing-card-icon { font-size: 2.2rem; margin-bottom: 1rem; display: block; }
     .wing-card-header h3 { font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 900; color: #fff; margin-bottom: 0.4rem; }
     .wing-card-header p { font-size: 0.85rem; color: rgba(255,255,255,0.65); font-family: 'Inter', sans-serif; line-height: 1.5; }
@@ -100,25 +100,25 @@
     .wing-features li { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.88rem; color: rgba(255,255,255,0.6); font-family: 'Inter', sans-serif; padding: 0.45rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.4; }
     .wing-features li:last-child { border-bottom: none; }
     .wing-features li i { font-size: 0.7rem; margin-top: 4px; flex-shrink: 0; }
-    .wf-green i { color: #69f0ae; }
-    .wf-red i { color: #ef5350; }
+    .wf-green i { color: #F2E7CF; }
+    .wf-red i { color: #D06A55; }
     .wing-proof { font-size: 0.78rem; color: rgba(255,255,255,0.3); font-family: 'Inter', sans-serif; margin-bottom: 1.25rem; font-style: italic; }
     .wing-cta { display: block; text-align: center; padding: 0.8rem; border-radius: 10px; font-weight: 800; font-size: 0.88rem; text-decoration: none; font-family: 'Inter', sans-serif; transition: all 0.25s; }
     .wc-academy { background: var(--green-700); color: #fff; }
     .wc-academy:hover { background: var(--green-600); }
-    .wc-tech { background: rgba(105,240,174,0.12); color: #69f0ae; border: 1px solid rgba(105,240,174,0.25); }
-    .wc-tech:hover { background: rgba(105,240,174,0.2); }
+    .wc-tech { background: rgba(242,231,207,0.12); color: #F2E7CF; border: 1px solid rgba(242,231,207,0.25); }
+    .wc-tech:hover { background: rgba(242,231,207,0.2); }
     .wc-data { background: var(--red-800); color: #fff; }
     .wc-data:hover { background: var(--red-700); }
 
     /* Mission */
-    .lp-mission { background: linear-gradient(135deg, #0d2010, #1b3a1b, #0d2010); border-top: 1px solid rgba(105,240,174,0.1); border-bottom: 1px solid rgba(105,240,174,0.1); padding: 5rem 2rem; text-align: center; }
+    .lp-mission { background: linear-gradient(135deg, #11241A, #18301F, #11241A); border-top: 1px solid rgba(242,231,207,0.1); border-bottom: 1px solid rgba(242,231,207,0.1); padding: 5rem 2rem; text-align: center; }
     .lp-mission blockquote { max-width: 760px; margin: 0 auto; font-family: 'Inter', sans-serif; font-size: clamp(1.2rem, 3vw, 1.7rem); font-weight: 700; color: #fff; line-height: 1.55; letter-spacing: -0.5px; }
-    .lp-mission blockquote em { color: #69f0ae; font-style: normal; }
+    .lp-mission blockquote em { color: #F2E7CF; font-style: normal; }
     .lp-mission-credit { margin-top: 1.5rem; font-size: 0.8rem; color: rgba(255,255,255,0.3); font-family: 'Inter', sans-serif; letter-spacing: 1px; text-transform: uppercase; }
 
     /* Contact strip */
-    .lp-contact-strip { background: #080f08; padding: 4rem 2rem; }
+    .lp-contact-strip { background: #0B1A12; padding: 4rem 2rem; }
     .lp-contact-inner { max-width: 700px; margin: 0 auto; text-align: center; }
     .lp-contact-inner h2 { font-family: 'Inter', sans-serif; font-size: 1.8rem; font-weight: 900; color: #fff; margin-bottom: 0.5rem; }
     .lp-contact-inner p { color: rgba(255,255,255,0.5); font-family: 'Inter', sans-serif; margin-bottom: 2rem; }
@@ -135,7 +135,7 @@
     .lp-alt-link:hover { color: #fff; }
     .lp-alt-link i { font-size: 1rem; }
     .lp-alt-link.wa i { color: #25d366; }
-    .lp-alt-link.em i { color: #69f0ae; }
+    .lp-alt-link.em i { color: #F2E7CF; }
 
     /* Footer */
     .lp-footer { background: #030903; padding: 2.5rem 2rem; border-top: 1px solid rgba(255,255,255,0.06); }
@@ -144,7 +144,7 @@
     .lp-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem 1.5rem; }
     .lp-footer-copy { max-width: 100%; }
     .lp-footer-links a { font-family: 'Inter', sans-serif; font-size: 0.8rem; color: rgba(255,255,255,0.4); text-decoration: none; transition: color 0.2s; }
-    .lp-footer-links a:hover { color: #69f0ae; }
+    .lp-footer-links a:hover { color: #F2E7CF; }
 
     /* Mobile */
     @media (max-width: 900px) {
@@ -223,7 +223,7 @@
       </button>
     </nav>
     <!-- Mobile menu -->
-    <div class="mobile-menu" id="mobile-menu" style="background:#080f08;padding:1.5rem;">
+    <div class="mobile-menu" id="mobile-menu" style="background:#0B1A12;padding:1.5rem;">
       <ul class="mobile-nav-links" style="list-style:none;display:flex;flex-direction:column;gap:0.75rem;">
         <li><a href="/academy" style="color:#fff;text-decoration:none;font-family:Inter,sans-serif;font-size:1rem;font-weight:700;">🎓 Academy</a></li>
         <li><a href="/academy/blog/" style="color:#fff;text-decoration:none;font-family:Inter,sans-serif;font-size:1rem;font-weight:700;">📝 Parents' Blog</a></li>
@@ -289,7 +289,7 @@
                   <p>Founder, Esubu Tech · BSc Data Science</p>
                 </div>
               </div>
-              <p>Online since 2008, Sammy co-founded <strong style="color:#69f0ae;">Soko Huru</strong> — a marketplace that connected over 2,500 Kenyan SMEs to online markets and built a social community of 1.3 million. Frustrated by his own years of trying to learn technology without formal grounding, he returned to university in his thirties and earned a BSc in Data Science. The lessons from that journey — what works, what doesn't, and what Kenya's businesses and children actually need — became the foundation of Esubu.</p>
+              <p>Online since 2008, Sammy co-founded <strong style="color:#F2E7CF;">Soko Huru</strong> — a marketplace that connected over 2,500 Kenyan SMEs to online markets and built a social community of 1.3 million. Frustrated by his own years of trying to learn technology without formal grounding, he returned to university in his thirties and earned a BSc in Data Science. The lessons from that journey — what works, what doesn't, and what Kenya's businesses and children actually need — became the foundation of Esubu.</p>
               <div class="lp-founder-stats">
                 <div class="lf-stat"><span>2008</span><p>Started Online</p></div>
                 <div class="lf-stat"><span>2,500+</span><p>SMEs via Soko Huru</p></div>
