@@ -6,6 +6,7 @@
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#0F3D27">
   <link rel="canonical" href="https://esubutech.online/ai/">
   <title>Esubu Tech AI | Tell Us the AI or Data Problem Your Team Is Stuck On</title>
   <meta name="description" content="AI engineering and data science for B2B teams worldwide. Share the problem your team is stuck on. We study it, tell you plainly whether AI is the right fix, then build what works.">
@@ -37,46 +38,51 @@
   }
   </script>
   <style>
-    .ai{--pine:#0F3D27;--pine2:#164F33;--ox:#7E2620;--ox2:#5E1C17;--bone:#F2E7CF;--ink:#14211A;--muted:#4F5B54;--line:#E4DCCB;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+    .ai{--pine:#1E7A4F;--deep:#0F3D27;--ink:#11241A;--ox:#A6362B;--ox2:#7E2620;--bone:#F2E7CF;--paper:#FBFCF9;--mist:#EEF2EA;--muted:#4A5A50;--line:#DCE3D6;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
     .ai .wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
     .ai section{padding:4.5rem 0}
-    .ai h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;margin:0 0 .6rem;font-weight:800;color:var(--ink)}
+    .ai h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;margin:0 0 .6rem;font-weight:800;color:var(--ink);text-wrap:balance}
+    .ai h1,.ai h3,.ai-prob q{text-wrap:balance}
+    .ai p,.ai dd,.ai li{text-wrap:pretty}
     .ai .sub{color:var(--muted);font-size:1.05rem;max-width:640px;margin:0 0 2.2rem;line-height:1.6}
-    .ai .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ox);margin-bottom:.6rem}
+    .ai .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pine);margin-bottom:.6rem}
+    .ai .eyebrow.problem{color:var(--ox)}
     .ai-btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s,background .15s}
     .ai-btn:hover{transform:translateY(-1px)}
-    .ai-btn.primary{background:var(--bone);color:var(--pine)}
+    .ai-btn.primary{background:var(--bone);color:var(--deep)}
     .ai-btn.ghost{border-color:rgba(242,231,207,.6);color:var(--bone);background:transparent}
     .ai-btn.dark{background:var(--pine);color:#fff}
+    .ai-btn.dark:hover{background:var(--deep)}
     /* hero */
-    .ai-hero{background:linear-gradient(135deg,#0F3D27 0%,#123828 55%,#5E1C17 100%);color:var(--bone);padding:7.5rem 0 4.5rem !important}
+    .ai-hero{background:linear-gradient(135deg,#0F3D27 0%,#11241A 55%,#7E2620 100%);color:var(--bone);padding:7.5rem 0 4.5rem !important}
     .ai-hero .badge{display:inline-block;border:1px solid rgba(242,231,207,.35);border-radius:999px;padding:.35rem .9rem;font-size:.85rem;margin-bottom:1.3rem}
     .ai-hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 1.2rem;max-width:820px;color:#fff;font-weight:900}
     .ai-hero p.lead{font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.6;max-width:640px;margin:0 0 2rem;color:rgba(242,231,207,.92)}
     .ai-hero .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
     .ai-hero .small{font-size:.9rem;color:rgba(242,231,207,.75)}
     /* problems */
-    .ai-problems{background:#FBF8F1}
+    .ai-problems{background:var(--mist)}
     .ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem}
-    .ai-prob{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.4rem 1.2rem;display:flex;flex-direction:column;gap:.7rem}
+    .ai-prob{background:#fff;border:1px solid var(--line);border-left:4px solid var(--ox);border-radius:14px;padding:1.4rem 1.4rem 1.2rem;display:flex;flex-direction:column;gap:.7rem}
     .ai-prob q{font-size:1.12rem;font-weight:700;line-height:1.35;quotes:"\201C" "\201D"}
     .ai-prob p{color:var(--muted);margin:0;line-height:1.55;font-size:.96rem;flex:1}
-    .ai-prob button{align-self:flex-start;background:none;border:0;padding:0;color:var(--ox);font-weight:700;cursor:pointer;font-family:inherit;font-size:.95rem}
+    .ai-prob button{align-self:flex-start;background:none;border:0;padding:0;color:var(--pine);font-weight:700;cursor:pointer;font-family:inherit;font-size:.95rem}
     .ai-prob button:hover{text-decoration:underline}
     /* steps */
     .ai-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:s}
     .ai-step{border-top:3px solid var(--pine);padding-top:1rem}
     .ai-step h3{margin:0 0 .4rem;font-size:1.1rem}
-    .ai-step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--ox)}
+    .ai-step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--pine)}
     .ai-step p{margin:0;color:var(--muted);line-height:1.6}
-    .ai-honest{margin-top:2.2rem;background:var(--pine);color:var(--bone);border-radius:14px;padding:1.4rem 1.6rem;font-size:1.08rem;line-height:1.6}
+    .ai-honest{margin-top:2.2rem;background:var(--deep);color:var(--bone);border-radius:14px;padding:1.4rem 1.6rem;font-size:1.08rem;line-height:1.6}
     .ai-honest strong{color:#fff}
     /* work */
-    .ai-work{background:#FBF8F1}
+    .ai-work{background:var(--mist)}
     .ai-case{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.5rem}
     .ai-case h3{margin:0 0 .9rem;font-size:1.15rem}
     .ai-case dl{margin:0;display:grid;gap:.75rem}
-    .ai-case dt{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ox)}
+    .ai-case dt{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--pine)}
+    .ai-case dl>div:first-child dt{color:var(--ox)}
     .ai-case dd{margin:.15rem 0 0;color:var(--muted);line-height:1.55}
     .ai-case a{color:var(--pine);font-weight:700}
     /* founder */
@@ -84,10 +90,10 @@
     .ai-founder img{width:180px;height:180px;border-radius:16px;object-fit:cover}
     .ai-founder p{line-height:1.7;color:var(--muted);margin:0 0 1rem}
     .ai-trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin-top:2rem}
-    .ai-trust div{background:#FBF8F1;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;font-weight:600;line-height:1.45}
+    .ai-trust div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;font-weight:600;line-height:1.45}
     .ai-trust i{color:var(--pine);margin-right:.45rem}
     /* form */
-    .ai-share{background:linear-gradient(160deg,#0F3D27 0%,#5E1C17 100%);color:var(--bone)}
+    .ai-share{background:linear-gradient(160deg,#0F3D27 0%,#11241A 50%,#7E2620 100%);color:var(--bone)}
     .ai-share h2{color:#fff}
     .ai-share .sub{color:rgba(242,231,207,.88)}
     .ai-formgrid{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start}
@@ -99,7 +105,13 @@
     .ai-form input,.ai-form select,.ai-form textarea{width:100%;box-sizing:border-box;border:1px solid #CFC6B3;border-radius:9px;padding:.7rem .8rem;font:inherit;font-size:.97rem;background:#fff}
     .ai-form textarea{resize:vertical;min-height:84px}
     .ai-form input:focus,.ai-form select:focus,.ai-form textarea:focus{outline:2px solid var(--pine);border-color:var(--pine)}
-    .ai-form .err{border-color:var(--ox)}
+    .ai-form input:user-invalid,.ai-form textarea:user-invalid,.ai-form [aria-invalid="true"]{border-color:var(--ox);background:#FDF4F2}
+    .ai-form .msg{display:none;color:var(--ox);font-size:.86rem;font-weight:600;margin:.35rem 0 0}
+    .ai-form [aria-invalid="true"]~.msg{display:block}
+    .ai-form .msg::before{content:"\26A0\FE0E  "}
+    .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    form:tool-form-active{outline:3px solid var(--bone);outline-offset:6px}
+    button:tool-submit-active{outline:3px solid var(--ox);outline-offset:3px}
     .ai-form .hp{position:absolute;left:-9999px}
     .ai-form .note{font-size:.85rem;color:var(--muted);margin:.8rem 0 0}
     .ai-side h3{color:#fff;margin:0 0 .8rem}
@@ -167,7 +179,7 @@
 
     <section class="ai-problems" id="problems">
       <div class="wrap">
-        <span class="eyebrow">Problems teams bring us</span>
+        <span class="eyebrow problem">Problems teams bring us</span>
         <h2>Does one of these sound like your team?</h2>
         <p class="sub">Pick the one closest to yours, or tell us about something different. Most problems start as a sentence someone says in a meeting.</p>
         <div class="ai-grid">
@@ -289,16 +301,16 @@
 
     <section class="ai-share" id="share">
       <div class="wrap">
-        <span class="eyebrow" style="color:#F2E7CF">Share your problem</span>
+        <span class="eyebrow" style="color:var(--bone)">Share your problem</span>
         <h2>What is your team stuck on?</h2>
         <p class="sub">Two questions about your problem, plus how to reach you. Everything else is optional. Within 48 hours you get a written first read: what we see, the likely cause, and one question back.</p>
         <div class="ai-formgrid">
           <div>
-            <form class="ai-form" id="ai-form" novalidate>
-              <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <form class="ai-form" id="ai-form" novalidate toolname="share-ai-problem" tooldescription="Send Esubu Tech a description of an AI or data problem a team is stuck on. An engineer replies by email within 48 hours with a written first read. Use when someone wants help diagnosing or building an AI, machine learning or data solution.">
+              <input type="text" name="_honey" toolparamdescription="Leave empty" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="fld">
                 <label for="p-type">Closest problem <i>(optional)</i></label>
-                <select id="p-type">
+                <select id="p-type" name="problem_type">
                   <option value="">Choose one</option>
                   <option>AI costs growing faster than revenue</option>
                   <option>Chatbot or agent giving wrong answers</option>
@@ -310,24 +322,24 @@
               </div>
               <div class="fld">
                 <label for="p-goal">What are you trying to do?</label>
-                <textarea id="p-goal" rows="3" required placeholder="e.g. Answer customer questions on WhatsApp without hiring three more people"></textarea>
+                <textarea id="p-goal" name="goal" rows="3" required data-error="p-goal-msg" toolparamdescription="The outcome the team wants, in one or two sentences" placeholder="e.g. Answer customer questions on WhatsApp without hiring three more people"></textarea><p class="msg" id="p-goal-msg">Tell us in a sentence what you want to get done.</p>
               </div>
               <div class="fld">
                 <label for="p-block">What's in the way?</label>
-                <textarea id="p-block" rows="3" required placeholder="e.g. Our current bot invents prices and customers complain"></textarea>
+                <textarea id="p-block" name="blocker" rows="3" required data-error="p-block-msg" toolparamdescription="What currently stops the team from getting there" placeholder="e.g. Our current bot invents prices and customers complain"></textarea><p class="msg" id="p-block-msg">Tell us what stops it, even roughly.</p>
               </div>
               <div class="fld">
                 <label for="p-tried">What have you tried so far? <i>(optional)</i></label>
-                <textarea id="p-tried" rows="2"></textarea>
+                <textarea id="p-tried" name="tried" rows="2"></textarea>
               </div>
               <div class="fld">
                 <label for="p-data">What data do you have? <i>(optional)</i></label>
-                <input id="p-data" placeholder="e.g. Two years of orders in Postgres, support chats, a few spreadsheets">
+                <input id="p-data" name="data" placeholder="e.g. Two years of orders in Postgres, support chats, a few spreadsheets">
               </div>
               <div class="two">
                 <div class="fld">
                   <label for="p-worth">What would solving it be worth? <i>(optional)</i></label>
-                  <select id="p-worth">
+                  <select id="p-worth" name="worth">
                     <option value="">Choose one</option>
                     <option>Under $2,000</option>
                     <option>$2,000 to $10,000</option>
@@ -338,7 +350,7 @@
                 </div>
                 <div class="fld">
                   <label for="p-when">When do you need it? <i>(optional)</i></label>
-                  <select id="p-when">
+                  <select id="p-when" name="timeline">
                     <option value="">Choose one</option>
                     <option>This month</option>
                     <option>In 1 to 3 months</option>
@@ -348,16 +360,16 @@
                 </div>
               </div>
               <div class="two">
-                <div class="fld"><label for="p-name">Your name</label><input id="p-name" autocomplete="name" required></div>
-                <div class="fld"><label for="p-email">Work email</label><input id="p-email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" required></div>
+                <div class="fld"><label for="p-name">Your name</label><input id="p-name" name="name" autocomplete="name" required data-error="p-name-msg"><p class="msg" id="p-name-msg">Add your name so we know who to reply to.</p></div>
+                <div class="fld"><label for="p-email">Work email</label><input id="p-email" name="email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" required data-error="p-email-msg"><p class="msg" id="p-email-msg">Add a work email we reply to, like you@company.com.</p></div>
               </div>
               <div class="two">
-                <div class="fld"><label for="p-company">Company</label><input id="p-company" autocomplete="organization" required></div>
-                <div class="fld"><label for="p-site">Company website <i>(optional)</i></label><input id="p-site" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourcompany.com"></div>
+                <div class="fld"><label for="p-company">Company</label><input id="p-company" name="company" autocomplete="organization" required data-error="p-company-msg"><p class="msg" id="p-company-msg">Add your company name.</p></div>
+                <div class="fld"><label for="p-site">Company website <i>(optional)</i></label><input id="p-site" name="website" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourcompany.com"></div>
               </div>
               <div class="two">
-                <div class="fld"><label for="p-country">Country <i>(optional)</i></label><input id="p-country" autocomplete="country-name"></div>
-                <div class="fld"><label for="p-wa">WhatsApp <i>(optional)</i></label><input id="p-wa" type="tel" autocomplete="tel" placeholder="+1 555 010 0000"></div>
+                <div class="fld"><label for="p-country">Country <i>(optional)</i></label><input id="p-country" name="country" autocomplete="country-name"></div>
+                <div class="fld"><label for="p-wa">WhatsApp <i>(optional)</i></label><input id="p-wa" name="whatsapp" type="tel" autocomplete="tel" placeholder="+1 555 010 0000"></div>
               </div>
               <button type="submit" class="ai-btn dark" id="p-send">Send my problem <i class="fas fa-paper-plane"></i></button>
               <p class="note">We read every message ourselves. No newsletter, no mailing list.</p>
@@ -449,18 +461,51 @@
       a.addEventListener('click', function () { track('cta_click', { where: a.getAttribute('data-cta') }); });
     });
 
-    $('ai-form').addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (this._honey && this._honey.value) return;
-      var ok = true;
-      ['p-goal', 'p-block', 'p-name', 'p-company'].forEach(function (id) {
-        var bad = $(id).value.trim().length < 2; $(id).classList.toggle('err', bad); if (bad) ok = false;
-      });
-      var mail = $('p-email').value.trim();
-      var badMail = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail);
-      $('p-email').classList.toggle('err', badMail); if (badMail) ok = false;
-      if (!ok) { var f = document.querySelector('.ai-form .err'); if (f) f.focus(); return; }
+    /* Field errors: shown only after a visitor touches a field or tries to send,
+       kept in sync with aria-invalid and announced once through a polite live region. */
+    var form = $('ai-form');
+    var req = Array.prototype.slice.call(form.querySelectorAll('[data-error]'));
+    var live = document.createElement('div');
+    live.setAttribute('aria-live', 'polite'); live.className = 'vh'; document.body.appendChild(live);
+    var liveTimer;
+    function link(el, shown) {
+      var ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter(function (x) { return x && x !== el.dataset.error; });
+      if (shown) ids.push(el.dataset.error);
+      if (ids.length) el.setAttribute('aria-describedby', ids.join(' ')); else el.removeAttribute('aria-describedby');
+    }
+    function sync(el, announce) {
+      var touched = el.dataset.touched === '1';
+      var userInvalid = false; try { userInvalid = el.matches(':user-invalid'); } catch (x) {}
+      var bad = !el.checkValidity() && (touched || userInvalid);
+      var was = el.getAttribute('aria-invalid') === 'true';
+      el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      link(el, bad);
+      if (bad && !was && announce) {
+        clearTimeout(liveTimer);
+        liveTimer = setTimeout(function () { live.textContent = $(el.dataset.error).textContent; }, 400);
+      }
+      return !bad;
+    }
+    req.forEach(function (el) {
+      el.setAttribute('aria-invalid', 'false');
+      el.addEventListener('blur', function () { if (el.value.trim() || el.dataset.touched) { el.dataset.touched = '1'; } sync(el, true); });
+      el.addEventListener('input', function () { if (el.getAttribute('aria-invalid') === 'true') sync(el, false); });
+      el.addEventListener('change', function () { el.dataset.touched = '1'; sync(el, true); });
+    });
 
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var agent = !!e.agentInvoked;
+      function toAgent(promise) { if (agent && e.respondWith) e.respondWith(promise); }
+      if (this._honey && this._honey.value) { toAgent(Promise.resolve('Not sent.')); return; }
+      req.forEach(function (el) { if (!el.value.trim()) el.value = ''; el.dataset.touched = '1'; });
+      var invalid = req.filter(function (el) { return !sync(el, false); });
+      if (invalid.length) {
+        invalid[0].focus();
+        toAgent(Promise.resolve('Validation failed: ' + invalid.map(function (el) { return el.name + ' (' + $(el.dataset.error).textContent + ')'; }).join(', ')));
+        return;
+      }
+      var mail = $('p-email').value.trim();
       var v = function (id) { return $(id).value.trim() || 'Not given'; };
       var d = {
         form: 'ai_problem',
@@ -474,7 +519,7 @@
         page_version: 'ai-v1', source: src, _ajax: '1'
       };
       var btn = $('p-send'); btn.disabled = true; btn.textContent = 'Sending...';
-      fetch(ENDPOINT, { method: 'POST', body: new URLSearchParams(d) })
+      var sent = fetch(ENDPOINT, { method: 'POST', body: new URLSearchParams(d) })
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.text().then(function (t) { var j = null; try { j = JSON.parse(t); } catch (x) {} if (j && (j.success === false || j.success === 'false')) throw new Error('rejected'); });
@@ -485,6 +530,7 @@
           $('ai-done-h').textContent = 'Got it, ' + d.name.split(' ')[0] + '.';
           $('ai-done-p').textContent = 'Your written first read on ' + d.business + "'s problem arrives within 48 hours at " + mail + '.';
           $('ai-done').classList.add('on'); $('ai-done').focus();
+          return 'Sent. Esubu Tech replies to ' + mail + ' within 48 hours with a written first read.';
         })
         .catch(function () {
           track('ai_problem_fallback', {});
@@ -494,7 +540,9 @@
             '\nCountry: ' + d.country + '\nWhatsApp: ' + d.whatsapp + '\n\n' + d.name;
           location.href = 'mailto:sammy@esubutech.online?subject=' + encodeURIComponent('AI or data problem: ' + d.business) + '&body=' + encodeURIComponent(body);
           btn.disabled = false; btn.innerHTML = 'Send my problem <i class="fas fa-paper-plane"></i>';
+          return 'The form backend did not answer. An email draft to sammy@esubutech.online was opened instead.';
         });
+      toAgent(sent);
     });
   })();
   </script>
