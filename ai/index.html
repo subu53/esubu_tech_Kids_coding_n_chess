@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+<!-- © 2025 Esubu Tech · esubutech.online · proof-of-origin ESB-2F7C91A4 · page:/ai/ -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://esubutech.online/ai/">
+  <title>Esubu Tech AI | Tell Us the AI or Data Problem Your Team Is Stuck On</title>
+  <meta name="description" content="AI engineering and data science for B2B teams worldwide. Share the problem your team is stuck on. We study it, tell you plainly whether AI is the right fix, then build what works.">
+  <meta property="og:title" content="Tell us the AI or data problem your team is stuck on">
+  <meta property="og:description" content="We study it, tell you plainly whether AI is the right fix, then build what works. Remote, for B2B teams anywhere.">
+  <meta property="og:url" content="https://esubutech.online/ai/">
+  <meta property="og:type" content="website">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../styles.css?v=11" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHFDG299C1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GHFDG299C1');
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Esubu Tech AI & Data Science",
+    "url": "https://esubutech.online/ai/",
+    "description": "AI engineering and data science for B2B teams. AI agents on company data, LLM cost and quality work, and explainable machine learning models.",
+    "areaServed": "Worldwide",
+    "address": { "@type": "PostalAddress", "addressLocality": "Nairobi", "addressCountry": "KE" },
+    "email": "sammy@esubutech.online",
+    "founder": { "@type": "Person", "name": "Sammy Mutuku", "sameAs": "https://www.linkedin.com/in/samsubu" }
+  }
+  </script>
+  <style>
+    .ai{--pine:#0F3D27;--pine2:#164F33;--ox:#7E2620;--ox2:#5E1C17;--bone:#F2E7CF;--ink:#14211A;--muted:#4F5B54;--line:#E4DCCB;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+    .ai .wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+    .ai section{padding:4.5rem 0}
+    .ai h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;margin:0 0 .6rem;font-weight:800;color:var(--ink)}
+    .ai .sub{color:var(--muted);font-size:1.05rem;max-width:640px;margin:0 0 2.2rem;line-height:1.6}
+    .ai .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ox);margin-bottom:.6rem}
+    .ai-btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s,background .15s}
+    .ai-btn:hover{transform:translateY(-1px)}
+    .ai-btn.primary{background:var(--bone);color:var(--pine)}
+    .ai-btn.ghost{border-color:rgba(242,231,207,.6);color:var(--bone);background:transparent}
+    .ai-btn.dark{background:var(--pine);color:#fff}
+    /* hero */
+    .ai-hero{background:linear-gradient(135deg,#0F3D27 0%,#123828 55%,#5E1C17 100%);color:var(--bone);padding:7.5rem 0 4.5rem !important}
+    .ai-hero .badge{display:inline-block;border:1px solid rgba(242,231,207,.35);border-radius:999px;padding:.35rem .9rem;font-size:.85rem;margin-bottom:1.3rem}
+    .ai-hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 1.2rem;max-width:820px;color:#fff;font-weight:900}
+    .ai-hero p.lead{font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.6;max-width:640px;margin:0 0 2rem;color:rgba(242,231,207,.92)}
+    .ai-hero .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+    .ai-hero .small{font-size:.9rem;color:rgba(242,231,207,.75)}
+    /* problems */
+    .ai-problems{background:#FBF8F1}
+    .ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem}
+    .ai-prob{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.4rem 1.2rem;display:flex;flex-direction:column;gap:.7rem}
+    .ai-prob q{font-size:1.12rem;font-weight:700;line-height:1.35;quotes:"\201C" "\201D"}
+    .ai-prob p{color:var(--muted);margin:0;line-height:1.55;font-size:.96rem;flex:1}
+    .ai-prob button{align-self:flex-start;background:none;border:0;padding:0;color:var(--ox);font-weight:700;cursor:pointer;font-family:inherit;font-size:.95rem}
+    .ai-prob button:hover{text-decoration:underline}
+    /* steps */
+    .ai-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:s}
+    .ai-step{border-top:3px solid var(--pine);padding-top:1rem}
+    .ai-step h3{margin:0 0 .4rem;font-size:1.1rem}
+    .ai-step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--ox)}
+    .ai-step p{margin:0;color:var(--muted);line-height:1.6}
+    .ai-honest{margin-top:2.2rem;background:var(--pine);color:var(--bone);border-radius:14px;padding:1.4rem 1.6rem;font-size:1.08rem;line-height:1.6}
+    .ai-honest strong{color:#fff}
+    /* work */
+    .ai-work{background:#FBF8F1}
+    .ai-case{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+    .ai-case h3{margin:0 0 .9rem;font-size:1.15rem}
+    .ai-case dl{margin:0;display:grid;gap:.75rem}
+    .ai-case dt{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ox)}
+    .ai-case dd{margin:.15rem 0 0;color:var(--muted);line-height:1.55}
+    .ai-case a{color:var(--pine);font-weight:700}
+    /* founder */
+    .ai-founder{display:grid;grid-template-columns:180px 1fr;gap:2rem;align-items:start}
+    .ai-founder img{width:180px;height:180px;border-radius:16px;object-fit:cover}
+    .ai-founder p{line-height:1.7;color:var(--muted);margin:0 0 1rem}
+    .ai-trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin-top:2rem}
+    .ai-trust div{background:#FBF8F1;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;font-weight:600;line-height:1.45}
+    .ai-trust i{color:var(--pine);margin-right:.45rem}
+    /* form */
+    .ai-share{background:linear-gradient(160deg,#0F3D27 0%,#5E1C17 100%);color:var(--bone)}
+    .ai-share h2{color:#fff}
+    .ai-share .sub{color:rgba(242,231,207,.88)}
+    .ai-formgrid{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start}
+    .ai-form{background:#fff;color:var(--ink);border-radius:16px;padding:1.6rem}
+    .ai-form .two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .ai-form .fld{margin-bottom:1rem}
+    .ai-form label{display:block;font-weight:700;font-size:.92rem;margin-bottom:.35rem}
+    .ai-form label i{font-weight:400;color:var(--muted);font-style:normal}
+    .ai-form input,.ai-form select,.ai-form textarea{width:100%;box-sizing:border-box;border:1px solid #CFC6B3;border-radius:9px;padding:.7rem .8rem;font:inherit;font-size:.97rem;background:#fff}
+    .ai-form textarea{resize:vertical;min-height:84px}
+    .ai-form input:focus,.ai-form select:focus,.ai-form textarea:focus{outline:2px solid var(--pine);border-color:var(--pine)}
+    .ai-form .err{border-color:var(--ox)}
+    .ai-form .hp{position:absolute;left:-9999px}
+    .ai-form .note{font-size:.85rem;color:var(--muted);margin:.8rem 0 0}
+    .ai-side h3{color:#fff;margin:0 0 .8rem}
+    .ai-side a{display:flex;gap:.7rem;align-items:center;color:var(--bone);text-decoration:none;padding:.8rem 0;border-bottom:1px solid rgba(242,231,207,.2)}
+    .ai-side a i{font-size:1.2rem;width:1.4rem}
+    .ai-side p{line-height:1.6;color:rgba(242,231,207,.85)}
+    .ai-done{display:none;background:#fff;color:var(--ink);border-radius:16px;padding:2rem}
+    .ai-done.on{display:block}
+    .ai-done h3{margin:0 0 .5rem;font-size:1.4rem}
+    @media (max-width:820px){
+      .ai-formgrid,.ai-founder{grid-template-columns:1fr}
+      .ai-form .two{grid-template-columns:1fr}
+      .ai section{padding:3.2rem 0}
+    }
+  </style>
+</head>
+<body>
+
+  <header id="main-header" style="background: linear-gradient(135deg, #0F3D27 0%, #5E1C17 50%, #7E2620 100%);">
+    <nav>
+      <div class="logo">
+        <a href="/" style="display: flex; align-items: center; gap: 0.4rem;">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">Esubu<span class="logo-accent">Tech</span></span>
+        </a>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#problems" class="nav-link">Problems</a></li>
+        <li><a href="#how" class="nav-link">How We Work</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="/academy" class="nav-link">Academy</a></li>
+        <li><a href="/techsolutions" class="nav-link">Tech Solutions</a></li>
+        <li><a href="#share" class="nav-link active-link" style="background: rgba(255,255,255,0.18); font-weight:700;">Share Your Problem</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" style="background: #5E1C17;">
+      <ul class="mobile-nav-links" id="mobile-nav-links">
+        <li><a href="#problems" onclick="closeMobile()">Problems</a></li>
+        <li><a href="#how" onclick="closeMobile()">How We Work</a></li>
+        <li><a href="#work" onclick="closeMobile()">Work</a></li>
+        <li><a href="/academy">🎓 Academy</a></li>
+        <li><a href="/techsolutions">💼 Tech Solutions</a></li>
+        <li><a href="#share" onclick="closeMobile()">✉️ Share Your Problem</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="ai">
+
+    <section class="ai-hero" id="top">
+      <div class="wrap">
+        <span class="badge">Esubu Tech · AI &amp; Data Science</span>
+        <h1>Tell us the AI or data problem your team is stuck on.</h1>
+        <p class="lead">We study it, tell you plainly whether AI is the right fix, then build what works. Remote, for B2B teams anywhere in the world.</p>
+        <div class="actions">
+          <a href="#share" class="ai-btn primary" data-cta="hero">Share your problem <i class="fas fa-arrow-right"></i></a>
+          <a href="#work" class="ai-btn ghost">See how we think</a>
+        </div>
+        <p class="small">A written first read within 48 hours. No sales script.</p>
+      </div>
+    </section>
+
+    <section class="ai-problems" id="problems">
+      <div class="wrap">
+        <span class="eyebrow">Problems teams bring us</span>
+        <h2>Does one of these sound like your team?</h2>
+        <p class="sub">Pick the one closest to yours, or tell us about something different. Most problems start as a sentence someone says in a meeting.</p>
+        <div class="ai-grid">
+          <article class="ai-prob">
+            <q>Our AI bill grows faster than our revenue.</q>
+            <p>Every request goes to the strongest model, prompts keep growing, and nobody sees the cost per feature.</p>
+            <button type="button" data-problem="AI costs growing faster than revenue">This is us <i class="fas fa-arrow-right"></i></button>
+          </article>
+          <article class="ai-prob">
+            <q>Our chatbot gives wrong answers about our own products.</q>
+            <p>It sounds confident, misses half the catalogue, and your team spends the afternoon cleaning up after it.</p>
+            <button type="button" data-problem="Chatbot or agent giving wrong answers">This is us <i class="fas fa-arrow-right"></i></button>
+          </article>
+          <article class="ai-prob">
+            <q>Our data sits in five tools and nobody trusts the numbers.</q>
+            <p>Every meeting opens with an argument about whose spreadsheet is right, and decisions wait.</p>
+            <button type="button" data-problem="Scattered data nobody trusts">This is us <i class="fas fa-arrow-right"></i></button>
+          </article>
+          <article class="ai-prob">
+            <q>The model worked in testing and fails with real users.</q>
+            <p>Real data is messier than the sample: typos, gaps and human errors nobody captured.</p>
+            <button type="button" data-problem="Model fails on real-world data">This is us <i class="fas fa-arrow-right"></i></button>
+          </article>
+          <article class="ai-prob">
+            <q>Nobody knows why the model made this call.</q>
+            <p>Your managers won't act on a score they don't understand. Neither will your auditors or your customers.</p>
+            <button type="button" data-problem="Model decisions nobody understands">This is us <i class="fas fa-arrow-right"></i></button>
+          </article>
+          <article class="ai-prob">
+            <q>It's something else.</q>
+            <p>A process eating hours every week, a forecast nobody believes, or an AI idea you want tested before you spend on it.</p>
+            <button type="button" data-problem="Something else">Tell us <i class="fas fa-arrow-right"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <span class="eyebrow">How we work</span>
+        <h2>Problem first. Tools second.</h2>
+        <p class="sub">Every engagement follows four steps, and you see a written brief before you pay for a build.</p>
+        <div class="ai-steps">
+          <div class="ai-step">
+            <h3>Listen</h3>
+            <p>You describe the problem in your own words. We ask questions until we see what sits behind it.</p>
+          </div>
+          <div class="ai-step">
+            <h3>Diagnose</h3>
+            <p>You get a written brief: what's wrong, what fixes it, what it takes, and whether AI belongs in the answer at all. The diagnostic is a paid step, and its fee counts toward the build.</p>
+          </div>
+          <div class="ai-step">
+            <h3>Build</h3>
+            <p>We build the smallest version proving the fix on your real data, then grow it with you.</p>
+          </div>
+          <div class="ai-step">
+            <h3>Hand over</h3>
+            <p>Your team gets the code, the documentation and a walkthrough. You own all of it.</p>
+          </div>
+        </div>
+        <div class="ai-honest"><strong>Sometimes our answer is: you don't need AI for this.</strong> A clean data pipeline or a simple rule beats a model more often than most vendors admit. We'd rather tell you early than bill you for something you won't use.</div>
+      </div>
+    </section>
+
+    <section class="ai-work" id="work">
+      <div class="wrap">
+        <span class="eyebrow">How we think</span>
+        <h2>Three problems, and how we approached them</h2>
+        <p class="sub">Every build starts with the same questions: what does the business lose today, what does the data say, and how will we know the fix worked?</p>
+        <div class="ai-grid">
+          <article class="ai-case">
+            <h3>AI costs at scale</h3>
+            <dl>
+              <div><dt>The problem</dt><dd>AI features get expensive when every request goes to the strongest model, even the easy ones.</dd></div>
+              <div><dt>Our approach</dt><dd>A routing layer built on LiteLLM. Simple requests go to cheaper models, hard ones go to strong models, and a fixed test set scores answer quality after every change.</dd></div>
+              <div><dt>What it shows</dt><dd>Cost and quality measured side by side, so savings never hide a drop in quality. <a href="https://github.com/subu53/litellm-routing-lab" target="_blank" rel="noopener">See the code</a></dd></div>
+            </dl>
+          </article>
+          <article class="ai-case">
+            <h3>Sales questions on WhatsApp</h3>
+            <dl>
+              <div><dt>The problem</dt><dd>A retailer's sales team answered the same product questions all day on WhatsApp, and leads went cold in the queue.</dd></div>
+              <div><dt>Our approach</dt><dd>An AI sales agent answering from the retailer's own catalogue and website, handing the chat to a person when a buyer is ready or a question goes off-script.</dd></div>
+              <div><dt>What it shows</dt><dd>AI grounded in a company's own data, with people kept in the loop where it counts.</dd></div>
+            </dl>
+          </article>
+          <article class="ai-case">
+            <h3>Decisions people act on</h3>
+            <dl>
+              <div><dt>The problem</dt><dd>A screening score is useless to a clinician unless it comes with a reason.</dd></div>
+              <div><dt>Our approach</dt><dd>A lung cancer diagnostic model, built as a research project, with explanations showing which inputs drove each prediction.</dd></div>
+              <div><dt>What it shows</dt><dd>Explainable models earn trust from the people who have to act on them, in health, finance or operations.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="who">
+      <div class="wrap">
+        <span class="eyebrow">Who does the work</span>
+        <div class="ai-founder">
+          <img src="../sammy-subu.jpg" alt="Sammy Mutuku, founder of Esubu Tech" loading="lazy">
+          <div>
+            <h2>You talk to the person who builds it</h2>
+            <p>Sammy Mutuku leads every project. He holds a BSc in Data Science from KCA University and is doing an MSc in Artificial Intelligence at the Open University of Kenya, with a focus on responsible and explainable AI. He trained in applied data science at WorldQuant University, interned as a research consultant at WorldQuant BRAIN, and serves as an AMLD Africa brand ambassador.</p>
+            <p>Before data science he co-founded Soko Huru, a marketplace for over 2,500 Kenyan businesses. Running a business for six years taught him to judge every model by one test: does it make or save money for the people paying for it?</p>
+            <a class="ai-btn dark" href="https://www.linkedin.com/in/samsubu" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> Sammy on LinkedIn</a>
+          </div>
+        </div>
+        <div class="ai-trust">
+          <div><i class="fas fa-lock"></i>Your data stays yours. It never trains anything outside your project.</div>
+          <div><i class="fas fa-pen-nib"></i>A written reply within 48 hours, from the person doing the work.</div>
+          <div><i class="fas fa-code-branch"></i>Code, documentation and a walkthrough handed over at the end.</div>
+          <div><i class="fas fa-globe"></i>Remote, across time zones, invoiced in USD.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-share" id="share">
+      <div class="wrap">
+        <span class="eyebrow" style="color:#F2E7CF">Share your problem</span>
+        <h2>What is your team stuck on?</h2>
+        <p class="sub">Only the first two questions are required. Write as much or as little as you like. Within 48 hours you get a written first read: what we see, the likely cause, and one question back.</p>
+        <div class="ai-formgrid">
+          <div>
+            <form class="ai-form" id="ai-form" novalidate>
+              <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="fld">
+                <label for="p-type">Closest problem <i>(optional)</i></label>
+                <select id="p-type">
+                  <option value="">Choose one</option>
+                  <option>AI costs growing faster than revenue</option>
+                  <option>Chatbot or agent giving wrong answers</option>
+                  <option>Scattered data nobody trusts</option>
+                  <option>Model fails on real-world data</option>
+                  <option>Model decisions nobody understands</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="fld">
+                <label for="p-goal">What are you trying to do?</label>
+                <textarea id="p-goal" rows="3" required placeholder="e.g. Answer customer questions on WhatsApp without hiring three more people"></textarea>
+              </div>
+              <div class="fld">
+                <label for="p-block">What's in the way?</label>
+                <textarea id="p-block" rows="3" required placeholder="e.g. Our current bot invents prices and customers complain"></textarea>
+              </div>
+              <div class="fld">
+                <label for="p-tried">What have you tried so far? <i>(optional)</i></label>
+                <textarea id="p-tried" rows="2"></textarea>
+              </div>
+              <div class="fld">
+                <label for="p-data">What data do you have? <i>(optional)</i></label>
+                <input id="p-data" placeholder="e.g. Two years of orders in Postgres, support chats, a few spreadsheets">
+              </div>
+              <div class="two">
+                <div class="fld">
+                  <label for="p-worth">What would solving it be worth? <i>(optional)</i></label>
+                  <select id="p-worth">
+                    <option value="">Choose one</option>
+                    <option>Under $2,000</option>
+                    <option>$2,000 to $10,000</option>
+                    <option>$10,000 to $50,000</option>
+                    <option>Over $50,000</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </div>
+                <div class="fld">
+                  <label for="p-when">When do you need it? <i>(optional)</i></label>
+                  <select id="p-when">
+                    <option value="">Choose one</option>
+                    <option>This month</option>
+                    <option>In 1 to 3 months</option>
+                    <option>Later this year</option>
+                    <option>Exploring for now</option>
+                  </select>
+                </div>
+              </div>
+              <div class="two">
+                <div class="fld"><label for="p-name">Your name</label><input id="p-name" autocomplete="name" required></div>
+                <div class="fld"><label for="p-email">Work email</label><input id="p-email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" required></div>
+              </div>
+              <div class="two">
+                <div class="fld"><label for="p-company">Company</label><input id="p-company" autocomplete="organization" required></div>
+                <div class="fld"><label for="p-site">Company website <i>(optional)</i></label><input id="p-site" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourcompany.com"></div>
+              </div>
+              <div class="two">
+                <div class="fld"><label for="p-country">Country <i>(optional)</i></label><input id="p-country" autocomplete="country-name"></div>
+                <div class="fld"><label for="p-wa">WhatsApp <i>(optional)</i></label><input id="p-wa" type="tel" autocomplete="tel" placeholder="+1 555 010 0000"></div>
+              </div>
+              <button type="submit" class="ai-btn dark" id="p-send">Send my problem <i class="fas fa-paper-plane"></i></button>
+              <p class="note">We read every message ourselves. No newsletter, no mailing list.</p>
+            </form>
+            <div class="ai-done" id="ai-done" tabindex="-1">
+              <h3 id="ai-done-h">Got it.</h3>
+              <p id="ai-done-p">Your written first read arrives within 48 hours.</p>
+            </div>
+          </div>
+          <aside class="ai-side">
+            <h3>Prefer to write directly?</h3>
+            <a href="mailto:sammy@esubutech.online?subject=AI%20or%20data%20problem"><i class="fas fa-envelope"></i><span>sammy@esubutech.online</span></a>
+            <a href="https://wa.me/254720811346" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i><span>WhatsApp +254 720 811 346</span></a>
+            <a href="https://www.linkedin.com/in/samsubu" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i><span>linkedin.com/in/samsubu</span></a>
+            <p>Based in Nairobi (UTC+3). Replies go out within 48 hours, Monday to Saturday.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">⚡ Esubu<span>Tech</span></div>
+          <p>AI engineering and data science for teams anywhere, built from Nairobi.</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/samsubu" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>🤖 AI &amp; Data Science</h4>
+          <ul>
+            <li><a href="#problems">Problems We Solve</a></li>
+            <li><a href="#how">How We Work</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#share">Share Your Problem</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>💼 Tech Solutions</h4>
+          <ul>
+            <li><a href="/techsolutions/free-site-check/?ref=footer">Free Website Audit</a></li>
+            <li><a href="/techsolutions#tech-home">Overview</a></li>
+            <li><a href="/techsolutions#tech-consulting">Consulting</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>🎓 Academy</h4>
+          <ul>
+            <li><a href="/academy#academy-home">Home</a></li>
+            <li><a href="/academy#programs">Programs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> sammy@esubutech.online</li>
+            <li><i class="fab fa-whatsapp"></i> +254 720 811 346</li>
+            <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Esubu Tech. All rights reserved. | <a href="https://esubutech.online">esubutech.online</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script>
+  (function () {
+    var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxPqH9w7rY9_3aJm-9UwbxMb-DME_fMpqk3Q0wsZQdu2qr3QL5rT7_NGlMOWVsD7NR9/exec';
+    var $ = function (id) { return document.getElementById(id); };
+    var src = new URLSearchParams(location.search).get('ref') || document.referrer.replace(/^https?:\/\//, '').split('/')[0] || 'direct';
+    function track(n, p) { try { gtag('event', n, p || {}); } catch (x) {} }
+
+    document.querySelectorAll('[data-problem]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        $('p-type').value = b.getAttribute('data-problem');
+        track('problem_card_click', { problem: b.getAttribute('data-problem') });
+        $('share').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(function () { $('p-goal').focus(); }, 600);
+      });
+    });
+    document.querySelectorAll('[data-cta]').forEach(function (a) {
+      a.addEventListener('click', function () { track('cta_click', { where: a.getAttribute('data-cta') }); });
+    });
+
+    $('ai-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (this._honey && this._honey.value) return;
+      var ok = true;
+      ['p-goal', 'p-block', 'p-name', 'p-company'].forEach(function (id) {
+        var bad = $(id).value.trim().length < 2; $(id).classList.toggle('err', bad); if (bad) ok = false;
+      });
+      var mail = $('p-email').value.trim();
+      var badMail = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail);
+      $('p-email').classList.toggle('err', badMail); if (badMail) ok = false;
+      if (!ok) { var f = document.querySelector('.ai-form .err'); if (f) f.focus(); return; }
+
+      var v = function (id) { return $(id).value.trim() || 'Not given'; };
+      var d = {
+        form: 'ai_problem',
+        name: v('p-name'), business: v('p-company'), website: v('p-site'), email: mail,
+        problem_type: v('p-type'), goal: v('p-goal'), blocker: v('p-block'), tried: v('p-tried'),
+        data: v('p-data'), worth: v('p-worth'), timeline: v('p-when'), country: v('p-country'), whatsapp: v('p-wa'),
+        /* fields the current site-check backend keeps, so nothing is lost before the backend update */
+        industry: 'AI: ' + v('p-type') + ' | worth ' + v('p-worth') + ' | ' + v('p-when'),
+        area: ('GOAL: ' + v('p-goal') + ' || BLOCKER: ' + v('p-block')).slice(0, 300),
+        value_per_customer: v('p-data').slice(0, 150), extra_per_week: v('p-country'),
+        page_version: 'ai-v1', source: src, _ajax: '1'
+      };
+      var btn = $('p-send'); btn.disabled = true; btn.textContent = 'Sending...';
+      fetch(ENDPOINT, { method: 'POST', body: new URLSearchParams(d) })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.text().then(function (t) { var j = null; try { j = JSON.parse(t); } catch (x) {} if (j && (j.success === false || j.success === 'false')) throw new Error('rejected'); });
+        })
+        .then(function () {
+          track('generate_lead', { form: 'ai_problem', problem: d.problem_type, worth: d.worth, source: src });
+          $('ai-form').style.display = 'none';
+          $('ai-done-h').textContent = 'Got it, ' + d.name.split(' ')[0] + '.';
+          $('ai-done-p').textContent = 'Your written first read on ' + d.business + "'s problem arrives within 48 hours at " + mail + '.';
+          $('ai-done').classList.add('on'); $('ai-done').focus();
+        })
+        .catch(function () {
+          track('ai_problem_fallback', {});
+          var body = 'Company: ' + d.business + '\nWebsite: ' + d.website + '\nProblem type: ' + d.problem_type +
+            '\n\nWhat we are trying to do:\n' + d.goal + '\n\nWhat is in the way:\n' + d.blocker +
+            '\n\nTried so far: ' + d.tried + '\nData: ' + d.data + '\nWorth: ' + d.worth + '\nTimeline: ' + d.timeline +
+            '\nCountry: ' + d.country + '\nWhatsApp: ' + d.whatsapp + '\n\n' + d.name;
+          location.href = 'mailto:sammy@esubutech.online?subject=' + encodeURIComponent('AI or data problem: ' + d.business) + '&body=' + encodeURIComponent(body);
+          btn.disabled = false; btn.innerHTML = 'Send my problem <i class="fas fa-paper-plane"></i>';
+        });
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -5,7 +5,7 @@
 ## Services
 - [Free website audit for Kenyan businesses](https://esubutech.online/techsolutions/free-site-check/): a free check of a business's Google Business Profile, Google Search and Maps rankings, AI answers (ChatGPT, Gemini, Google AI Overviews), phone speed and contact path, delivered as a 3-point plan within 48 hours. Serves clinics, schools, law firms, hotels, restaurants, real estate agencies and shops across Kenya.
 - [Tech Solutions](https://esubutech.online/techsolutions/): business systems and consulting.
-- [Data Science](https://esubutech.online/datascience/): analytics, forecasting and machine learning.
+- [AI & Data Science](https://esubutech.online/ai/): AI engineering and data science for B2B teams worldwide; share an AI or data problem and get a written first read within 48 hours.
 
 ## Academy
 - [Esubu Tech Academy](https://esubutech.online/academy/): coding and chess classes for children.

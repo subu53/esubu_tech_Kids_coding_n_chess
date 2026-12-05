@@ -5,9 +5,13 @@ var NOTIFY = 'sammy@esubutech.online';
 var SHEET_ID = '1uC8NO4rE5BmHHLHuBeVNEyMfwYtuXmZy_cmT0KlFiFk';
 var COLS = ['received', 'name', 'business', 'website', 'industry', 'area', 'whatsapp', 'email', 'value_per_customer', 'extra_per_week', 'page_version', 'source'];
 
+// AI & Data Science page (/ai/) problem form.
+var AI_COLS = ['received', 'name', 'business', 'website', 'email', 'problem_type', 'goal', 'blocker', 'tried', 'data', 'worth', 'timeline', 'country', 'whatsapp', 'page_version', 'source'];
+
 function doPost(e) {
   var p = (e && e.parameter) || {};
   if (p._honey) return reply_(p, true);
+  if (p.form === 'ai_problem') return aiProblem_(p);
   if (!p.name || !p.business || !p.website) return reply_(p, false);
   var ss = SpreadsheetApp.openById(SHEET_ID);
   var sh = ss.getSheetByName('Leads') || ss.insertSheet('Leads');
@@ -17,6 +21,23 @@ function doPost(e) {
   var mail = {
     to: NOTIFY,
     subject: 'Site check request: ' + (p.business || '') + ' (' + (p.industry || 'no type') + ', ' + (p.source || 'direct') + ')',
+    htmlBody: body + '<br><br><a href="' + ss.getUrl() + '">Open the leads sheet</a>'
+  };
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email || '')) mail.replyTo = p.email;
+  MailApp.sendEmail(mail);
+  return reply_(p, true);
+}
+
+function aiProblem_(p) {
+  if (!p.name || !p.business || !p.goal || !p.blocker) return reply_(p, false);
+  var ss = SpreadsheetApp.openById(SHEET_ID);
+  var sh = ss.getSheetByName('AI leads') || ss.insertSheet('AI leads');
+  if (sh.getLastRow() === 0) { sh.appendRow(AI_COLS); sh.setFrozenRows(1); }
+  sh.appendRow(AI_COLS.map(function (c) { return c === 'received' ? new Date() : String(p[c] || '').slice(0, 3000); }));
+  var body = AI_COLS.slice(1).map(function (c) { return '<b>' + c + '</b>: ' + esc_(p[c] || '').replace(/\n/g, '<br>'); }).join('<br>');
+  var mail = {
+    to: NOTIFY,
+    subject: 'AI problem: ' + (p.business || '') + ' (' + (p.problem_type || 'no type') + ', worth ' + (p.worth || 'not given') + ')',
     htmlBody: body + '<br><br><a href="' + ss.getUrl() + '">Open the leads sheet</a>'
   };
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email || '')) mail.replyTo = p.email;
