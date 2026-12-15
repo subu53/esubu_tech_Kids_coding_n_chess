@@ -1,6 +1,6 @@
 # Esubu Tech
 
-> Esubu Tech is a Nairobi, Kenya company, founded 2015, building AI, data and software fixes for businesses in Kenya and worldwide, plus Esubu Tech Academy, a kids coding and chess academy. Founder: Sammy Mutuku (BSc Data Science, KCA University; MSc Artificial Intelligence in progress, Open University of Kenya). Contact: sammy@esubutech.online, or text or WhatsApp +254 720 811 346.
+> Esubu Tech is a Nairobi, Kenya company, founded 2015, building AI, data and software fixes for businesses in Kenya and worldwide, plus Esubu Tech Academy, a kids coding and chess academy. Founder: Sammy Subu (BSc Data Science, KCA University; MSc Artificial Intelligence in progress, Open University of Kenya). Contact: sammy@esubutech.online, or text or WhatsApp +254 720 811 346.
 
 ## Services
 - [Free website audit for Kenyan businesses](https://esubutech.online/techsolutions/free-site-check/): a free check of a business's Google Business Profile, Google Search and Maps rankings, AI answers (ChatGPT, Gemini, Google AI Overviews), phone speed and contact path, delivered as a 3-point plan within 48 hours. Serves clinics, schools, law firms, hotels, restaurants, real estate agencies and shops across Kenya.
