@@ -290,3 +290,6 @@ body.cx {
 /* 404 */
 .cx-404 { min-height: 60vh; display: grid; align-content: center; }
 .cx-404 .cx-routes { border-color: var(--line); }
+.cx-section--deep .ts-steps h3 { color: #fff; }
+.cx-section--deep .ts-steps p { color: rgba(242,231,207,.86); }
+.cx-section--deep .ts-steps li::before { color: var(--bone); font-size: 2.4rem; }
