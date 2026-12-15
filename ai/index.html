@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/company.css?v=4">
+  <link rel="stylesheet" href="/assets/css/company.css?v=6">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHFDG299C1"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -69,7 +69,7 @@
         <li><a href="#how">How we work</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="/techsolutions/">Tech Solutions</a></li>
-        <li><a class="cx-btn" href="#share" data-cta="nav">Share your problem</a></li>
+        <li><a class="cx-btn" href="#share" data-cta="nav">Free first read</a></li>
       </ul>
     </div>
   </header>
@@ -79,8 +79,13 @@
     <section class="cx-hero" id="top">
       <div class="cx-wrap cx-hero-grid">
         <div>
-          <h1 class="cx-h1">Tell us the AI or data problem your team is stuck on.</h1>
-          <p class="cx-lead">We study it, tell you plainly whether AI is the right fix, then build what works. Remote, for B2B teams anywhere in the world.</p>
+          <ul class="ai-heard" aria-label="Sentences teams bring us">
+            <li>&ldquo;Our AI bill grows faster than our revenue.&rdquo;</li>
+            <li>&ldquo;Our chatbot gets our own products wrong.&rdquo;</li>
+            <li>&ldquo;Nobody trusts the numbers.&rdquo;</li>
+          </ul>
+          <h1 class="cx-h1">Say the sentence out loud. Tell us the AI or data problem your team is stuck on.</h1>
+          <p class="cx-lead">Within 48 hours you get a written first read, free, from the person who would build the fix. If AI is the wrong answer, the read says so. Remote, for B2B teams anywhere in the world.</p>
           <div class="cx-hero-actions">
             <a class="cx-btn cx-btn--line" href="#work">See how we think</a>
           </div>
@@ -101,27 +106,27 @@
         <div class="ai-probs">
           <article class="ai-prob">
             <q>Our AI bill grows faster than our revenue.</q>
-            <p>Every request goes to the strongest model, prompts keep growing, and nobody sees the cost per feature.</p>
+            <p>Every request goes to the strongest model, prompts keep growing, and nobody sees the cost per feature. Next month the bill is bigger.</p>
             <button type="button" data-problem="AI costs growing faster than revenue">This is us</button>
           </article>
           <article class="ai-prob">
             <q>Our chatbot gives wrong answers about our own products.</q>
-            <p>It sounds confident, misses half the catalogue, and your team spends the afternoon cleaning up after it.</p>
+            <p>It sounds confident, misses half the catalogue, and your team spends the afternoon cleaning up after it. Each wrong answer sends a buyer to a competitor.</p>
             <button type="button" data-problem="Chatbot or agent giving wrong answers">This is us</button>
           </article>
           <article class="ai-prob">
             <q>Our data sits in five tools and nobody trusts the numbers.</q>
-            <p>Every meeting opens with an argument about whose spreadsheet is right, and decisions wait.</p>
+            <p>Every meeting opens with an argument about whose spreadsheet is right, and decisions wait. The quarter keeps moving without them.</p>
             <button type="button" data-problem="Scattered data nobody trusts">This is us</button>
           </article>
           <article class="ai-prob">
             <q>The model worked in testing and fails with real users.</q>
-            <p>Real data is messier than the sample: typos, gaps and human errors nobody captured.</p>
+            <p>Real data is messier than the sample: typos, gaps and human errors nobody captured. Users stop trusting it before you find out why.</p>
             <button type="button" data-problem="Model fails on real-world data">This is us</button>
           </article>
           <article class="ai-prob">
             <q>Nobody knows why the model made this call.</q>
-            <p>Your managers won't act on a score they don't understand. Neither will your auditors or your customers.</p>
+            <p>Your managers won't act on a score they don't understand. Neither will your auditors or your customers. So the model sits unused while you pay to run it.</p>
             <button type="button" data-problem="Model decisions nobody understands">This is us</button>
           </article>
           <article class="ai-prob">
@@ -130,15 +135,7 @@
             <button type="button" data-problem="Something else">Tell us about it</button>
           </article>
         </div>
-        <div class="ai-mirror">
-          <h3 class="cx-h3">Three questions to ask your team this week</h3>
-          <ul>
-            <li>What did AI cost us per customer last month?</li>
-            <li>Which answers did someone correct by hand today?</li>
-            <li>Which decision waited because two reports disagreed?</li>
-          </ul>
-          <p>If nobody answers in under a minute, the problem is bigger than it looks. Bring the answers, or the silence, to the form below.</p>
-        </div>
+        <p class="ai-recap">Clicked one? The sentence you picked is the brief. Naming it was the hard part. Now hand it to someone who tells you the truth about it, in writing, free.</p>
       </div>
     </section>
 
@@ -174,6 +171,7 @@
         <p class="cx-sub">Every build starts with the same questions: what does the business lose today, what does the data say, and how will we know the fix worked?</p>
         <div class="ai-cases">
           <article class="ai-case">
+            <p class="ai-said">&ldquo;Every request goes to our most expensive model.&rdquo;</p>
             <h3 class="cx-h3">AI costs at scale</h3>
             <dl>
               <div><dt>The problem</dt><dd>AI features get expensive when every request goes to the strongest model, even the easy ones.</dd></div>
@@ -183,6 +181,7 @@
             <p class="more"><a class="cx-textlink" href="https://github.com/subu53/litellm-routing-lab" target="_blank" rel="noopener">See the code</a></p>
           </article>
           <article class="ai-case">
+            <p class="ai-said">&ldquo;Our team answers the same WhatsApp question all day.&rdquo;</p>
             <h3 class="cx-h3">Sales questions on WhatsApp</h3>
             <dl>
               <div><dt>The problem</dt><dd>A retailer's sales team answered the same product questions all day on WhatsApp, and leads went cold in the queue.</dd></div>
@@ -192,6 +191,7 @@
             <p class="more"><button type="button" class="cx-textlink" data-problem="An AI agent for sales or support">Ask for a walkthrough</button></p>
           </article>
           <article class="ai-case">
+            <p class="ai-said">&ldquo;Nobody acts on a score they don&rsquo;t understand.&rdquo;</p>
             <h3 class="cx-h3">Decisions people act on</h3>
             <dl>
               <div><dt>The problem</dt><dd>A screening score is useless to a clinician unless it comes with a reason.</dd></div>
@@ -210,8 +210,8 @@
           <img src="/sammy-subu.jpg" alt="Sammy Subu, founder of Esubu Tech" width="200" height="200" loading="lazy">
           <div>
             <h2 class="cx-h2">You talk to the person who builds it</h2>
-            <p>Sammy Subu leads every project. He holds a BSc in Data Science from KCA University and is doing an MSc in Artificial Intelligence at the Open University of Kenya, with a focus on responsible and explainable AI. He trained in applied data science at WorldQuant University, interned as a research consultant at WorldQuant BRAIN, and serves as an AMLD Africa brand ambassador.</p>
-            <p>Before data science he co-founded Soko Huru, a marketplace for over 2,500 Kenyan businesses. Running a business for six years taught him to judge every model by one test: does it make or save money for the people paying for it?</p>
+            <p>No salesperson sits between you and the work. Sammy Subu co-ran Soko Huru, a marketplace for over 2,500 Kenyan businesses, for six years. So he judges every model by one test: does it make or save money for the people paying for it?</p>
+            <p>He holds a BSc in Data Science from KCA University and is doing an MSc in Artificial Intelligence at the Open University of Kenya, focused on responsible and explainable AI. He trained in applied data science at WorldQuant University, interned as a research consultant at WorldQuant BRAIN, and serves as an AMLD Africa brand ambassador.</p>
             <a class="cx-btn cx-btn--line" href="https://www.linkedin.com/in/samsubu" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-in"/></svg> Sammy on LinkedIn</a>
           </div>
         </div>
@@ -227,7 +227,16 @@
     <section class="cx-section cx-section--deep on-deep" id="share">
       <div class="cx-wrap">
         <h2 class="cx-h2">What is your team stuck on?</h2>
-        <p class="cx-sub">Two questions about your problem, plus how to reach you. Everything else is optional. Within 48 hours you get a written first read: what we see, the likely cause, and one question back. If we see no fix, we tell you plainly.</p>
+        <p class="cx-sub">By now you have seen your team in one of those cards. You are not buying a model here. You are asking one question, is AI the fix, and getting a written answer within 48 hours, free, from the person who would build it. If the answer is no, you hear it too.</p>
+        <div class="ai-mirror ai-mirror--deep">
+          <h3 class="cx-h3">Three questions to ask your team this week</h3>
+          <ul>
+            <li>What did AI cost us per customer last month?</li>
+            <li>Which answers did someone correct by hand today?</li>
+            <li>Which decision waited because two reports disagreed?</li>
+          </ul>
+          <p>If nobody answers in under a minute, the problem is bigger than it looks. Bring the answers, or the silence, to the form below.</p>
+        </div>
         <div class="cx-formgrid">
           <div>
             <form class="cx-form" id="ai-form" novalidate toolname="share-ai-problem" tooldescription="Send Esubu Tech a description of an AI or data problem a team is stuck on. An engineer replies by email within 48 hours with a written first read. Use when someone wants help diagnosing or building an AI, machine learning or data solution.">
@@ -297,8 +306,8 @@
                 </div>
                 <div class="fld"><label for="p-wa">WhatsApp</label><input id="p-wa" name="whatsapp" type="tel" autocomplete="tel" placeholder="+1 555 010 0000"></div>
               </details>
-              <button type="submit" class="cx-btn" id="p-send">Send my problem</button>
-              <p class="cx-note">The first read is free. You pay only if you choose the diagnostic. We read every message ourselves, with no newsletter and no mailing list.</p>
+              <button type="submit" class="cx-btn" id="p-send">Get my free first read</button>
+              <p class="cx-note">Two questions about your problem, plus how to reach you. We read every message ourselves, with no newsletter and no mailing list.</p>
             </form>
             <div class="cx-done" id="ai-done" tabindex="-1">
               <h3 id="ai-done-h">Got it.</h3>
@@ -306,6 +315,12 @@
             </div>
           </div>
           <div class="cx-direct">
+            <h3>Before you send</h3>
+            <dl class="ai-objs">
+              <div><dt>&ldquo;I don&rsquo;t know the right words for it.&rdquo;</dt><dd>You don&rsquo;t need them. &ldquo;Something eats hours every week&rdquo; is enough to start.</dd></div>
+              <div><dt>&ldquo;Our data is a mess.&rdquo;</dt><dd>Messy data is where most real problems sit. Say so in the form.</dd></div>
+              <div><dt>&ldquo;Am I committing to anything?&rdquo;</dt><dd>No. The first read is free. You pay only if you choose the diagnostic.</dd></div>
+            </dl>
             <h3>Prefer to write directly?</h3>
             <a href="mailto:sammy@esubutech.online?subject=AI%20or%20data%20problem"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>sammy@esubutech.online</span></a>
             <a href="https://wa.me/254720811346" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp +254 720 811 346</span></a>
@@ -468,7 +483,7 @@
             '\n\nTried so far: ' + d.tried + '\nData: ' + d.data + '\nWorth: ' + d.worth + '\nTimeline: ' + d.timeline +
             '\nCountry: ' + d.country + '\nWhatsApp: ' + d.whatsapp + '\n\n' + d.name;
           location.href = 'mailto:sammy@esubutech.online?subject=' + encodeURIComponent('AI or data problem: ' + d.business) + '&body=' + encodeURIComponent(body);
-          btn.disabled = false; btn.textContent = 'Send my problem';
+          btn.disabled = false; btn.textContent = 'Get my free first read';
           return 'The form backend did not answer. An email draft to sammy@esubutech.online was opened instead.';
         });
       toAgent(sent);

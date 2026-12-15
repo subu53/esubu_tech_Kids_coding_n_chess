@@ -297,3 +297,13 @@ body.cx {
 .ai-mirror { margin-top: 3rem; padding: 1.6rem 1.8rem; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--pine); border-radius: var(--radius); max-width: 52em; }
 .ai-mirror ul { margin: .8rem 0 1rem; padding-left: 1.2rem; display: grid; gap: .4rem; font-weight: 650; font-stretch: 92%; }
 .ai-mirror p { margin: 0; color: var(--muted); }
+
+.ai-heard { list-style: none; margin: 0 0 1.4rem; padding: 0 0 0 1rem; border-left: 3px solid var(--ox); display: grid; gap: .25rem; }
+.ai-heard li { font-size: 1.05rem; font-weight: 650; font-stretch: 90%; color: var(--ox2); }
+.ai-recap { margin: 2.4rem 0 0; max-width: 40em; font-size: 1.2rem; font-weight: 650; font-stretch: 92%; line-height: 1.45; color: var(--ink); }
+.ai-said { margin: 0 0 .7rem; font-weight: 650; font-stretch: 90%; color: var(--ox2); }
+.ai-mirror--deep { margin: 0 0 2.4rem; }
+.ai-objs { margin: 0 0 1.8rem; display: grid; gap: 1rem; }
+.ai-objs dt { color: #fff; font-weight: 700; }
+.ai-objs dd { margin: .2rem 0 0; color: rgba(242,231,207,.86); }
+.ai-mirror, .ai-mirror .cx-h3 { color: var(--ink); }
