@@ -364,7 +364,7 @@ def head(title, desc, url, image, og_type, jsonld, css_v, extra_meta=""):
 def header(slug, wa_text):
     return f"""<header class="hd">
   <div class="wrap hd__in">
-    <a class="brand" href="/academy/" aria-label="Esubu Tech Academy home">&#9889;&nbsp;Esubu<span>Tech</span><small>Academy blog</small></a>
+    <a class="brand" href="/academy/" aria-label="Esubu Tech Academy home"><img src="/assets/brand/esubu-tech-academy-mark-96.webp" alt="" width="30" height="36">Esubu Tech<small>Academy blog</small></a>
     <div class="hd__act">
       <a class="hd__link" data-cta="whatsapp-header" target="_blank" rel="noopener" href="{esc(wa_link(wa_text))}"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
       <a class="btn btn--sm" data-cta="book-header" href="{signup(slug, '#book')}"><span class="long">Apply for a place</span><span class="short">Apply</span></a>
@@ -396,7 +396,7 @@ FOOTER = """<footer class="ft">
   <div class="wrap">
     <div class="ft__grid">
       <div>
-        <a class="brand" href="/">&#9889;&nbsp;Esubu<span>Tech</span></a>
+        <a class="brand" href="/academy/"><img src="/assets/brand/esubu-tech-academy-mark-96.webp" alt="" width="36" height="42" loading="lazy">Esubu Tech<small style="color:#B4C8BA;border-color:rgba(255,255,255,.2)">Academy</small></a>
         <p>Live online coding and chess classes for Kenyan children, ages 6 to 16.</p>
       </div>
       <div>
@@ -463,7 +463,7 @@ def post_page(p, by_slug, css_v):
                     "sameAs": [AUTHOR["linkedin"]]},
          "publisher": {"@type": "Organization", "name": "Esubu Tech Academy",
                        "url": SITE + "/academy/",
-                       "logo": {"@type": "ImageObject", "url": SITE + "/esubu-logo.jpg"}},
+                       "logo": {"@type": "ImageObject", "url": SITE + "/assets/brand/esubu-tech-academy-logo-480.png"}},
          "isPartOf": {"@id": BLOG_URL + "#blog"},
          "citation": [s["url"] for s in p["sources"]]},
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -677,7 +677,7 @@ body{{position:relative;background:#FBFCFA;font-family:B;
 .tick svg{{width:150px;height:150px;color:#A6362B}}
 </style></head><body><div class="m"></div><div class="cat">{cat}</div>
 <div class="t"><h1>{title}</h1></div><div class="motif">{motif}</div>
-<div class="bar"><b>&#9889;&nbsp;Esubu<span>Tech</span> Academy</b><span>esubutech.online/academy/blog</span></div></body></html>"""
+<div class="bar"><b><img src="{mark}" alt="" style="width:44px;height:52px;background:#fff;border-radius:8px;padding:4px;vertical-align:middle;margin-right:14px">Esubu Tech Academy</b><span>esubutech.online/academy/blog</span></div></body></html>"""
 
 MOTIFS = {
     "Chess": '<div class="sq"><i></i><i class="d"></i><i></i><i class="d"></i><i>♞︎</i><i class="d"></i><i></i><i class="d"></i><i></i></div>',
@@ -695,6 +695,7 @@ def draw_covers(posts):
     fdir = ROOT / "academy" / "fonts"
     font_b = base64.b64encode((fdir / "bricolage-grotesque-var.woff2").read_bytes()).decode()
     font_c = base64.b64encode((fdir / "caveat-600-latin.woff2").read_bytes()).decode()
+    mark = "data:image/png;base64," + base64.b64encode((ROOT / "assets" / "brand" / "esubu-tech-academy-mark-96.png").read_bytes()).decode()
     jobs = [(p["slug"], p.get("cover_line") or p["title"], p["category"]) for p in posts]
     jobs.append(("blog", "Straight answers for Kenyan parents", "Blog"))
     with sync_playwright() as pw:
@@ -705,7 +706,7 @@ def draw_covers(posts):
             right = 300 if cat in MOTIFS else 260
             size = 92 if len(title) <= 26 else 80 if len(title) <= 40 else 68
             catsize = 50 if len(cat) <= 7 else 42
-            page.set_content(COVER_HTML.format(font_b=font_b, font_c=font_c, title=esc(title), cat=esc(cat),
+            page.set_content(COVER_HTML.format(font_b=font_b, font_c=font_c, mark=mark, title=esc(title), cat=esc(cat),
                                                motif=motif, right=right, size=size, catsize=catsize))
             page.evaluate("document.fonts.ready.then(() => true)")
             page.wait_for_timeout(150)

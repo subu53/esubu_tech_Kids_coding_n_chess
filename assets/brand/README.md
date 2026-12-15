@@ -14,3 +14,6 @@ Palette (both brands): pine #1E7A4F, deep green #0F3D27, forest ink #11241A, oxb
 - `esubu-tech-phoenix-mark-96.webp` / `.png`: small phoenix mark for the nav and footer of the company pages (homepage and /ai/). It sits on light backgrounds only, since the green wings disappear on deep green.
 - `og-home.png`, `og-ai.png`: 1200x630 share images for the homepage and /ai/.
 - Company pages use `/assets/css/company.css` and the self-hosted Archivo font in `/assets/fonts/` (SIL Open Font License, see `Archivo-OFL.txt`). Academy pages keep `styles.css`.
+- `esubu-tech-academy-mark-96.webp` / `.png` and `esubu-tech-academy-logo-480.webp` / `.png`: transparent cut-outs of the Academy star logo, for light backgrounds. On the dark footer the mark sits on a white rounded tile.
+- `og-academy.png`, `og-tech.png`: share images for /academy/ and /techsolutions/.
+- Academy pages (/academy/, /method/, /fees/, /signup/) share `/academy/academy.css`, built from the signup page's exercise-book styles. The blog keeps `blog.css`; its header, footer and share images come from `tools/blog/build.py`.

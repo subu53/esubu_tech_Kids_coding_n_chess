@@ -13,11 +13,12 @@
   <meta property="og:title" content="The Esubu Method: test, build, review">
   <meta property="og:description" content="Why our children's coding and chess sessions run in three stages, and why nothing is copied from a tutorial.">
   <meta property="og:url" content="https://esubutech.online/academy/method/">
-  <meta property="og:image" content="https://esubutech.online/esubu-logo.jpg">
+  <meta property="og:image" content="https://esubutech.online/assets/brand/og-academy.png">
   <meta property="og:site_name" content="Esubu Tech Academy">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&amp;family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="../../styles.css?v=11" />
+  <meta name="theme-color" content="#11241A">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/academy/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/academy/academy.css?v=1">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHFDG299C1"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,529 +26,330 @@
     gtag('js', new Date());
     gtag('config', 'G-GHFDG299C1');
   </script>
-
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://esubutech.online/" },
-          { "@type": "ListItem", "position": 2, "name": "Academy", "item": "https://esubutech.online/academy/" },
-          { "@type": "ListItem", "position": 3, "name": "Method", "item": "https://esubutech.online/academy/method/" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://esubutech.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Academy",
+          "item": "https://esubutech.online/academy/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Method",
+          "item": "https://esubutech.online/academy/method/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://esubutech.online/#sammy-subu",
+      "name": "Sammy Subu",
+      "jobTitle": "Founder and Programmes Director",
+      "worksFor": {
+        "@id": "https://esubutech.online/academy/#organization"
       },
-      {
-        "@type": "Person",
-        "@id": "https://esubutech.online/#sammy-subu",
-        "name": "Sammy Subu",
-        "jobTitle": "Founder and Programmes Director",
-        "worksFor": { "@id": "https://esubutech.online/academy/#organization" },
-        "description": "Founder of Esubu Tech Academy, who designs the curriculum and teaches every session. BSc Data Science, KCA University; MSc Artificial Intelligence, Open University of Kenya (ongoing).",
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "KCA University" },
-          { "@type": "CollegeOrUniversity", "name": "Open University of Kenya" }
-        ],
-        "knowsAbout": [
-          "Scratch programming for children",
-          "Chess coaching for children",
-          "Data science",
-          "Artificial intelligence"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://esubutech.online/academy/method/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is the Esubu Method just tutoring?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. A tutor follows the school syllabus and helps with homework; we do not teach the syllabus. Sessions run in three stages — what the child already believes, something built from a blank screen, and the mistake reviewed out loud." }
-          },
-          {
-            "@type": "Question",
-            "name": "Why does the method need one-to-one sessions?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Because the first stage only works if the teacher can hear how one child reasons. In a room of twenty, a child who has guessed correctly sounds the same as a child who understands. One-to-one, the guessing is audible. Groups return as we add teachers." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does my child need to be good at maths to start?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. Children from age six start with blocks and the rules of chess. The arithmetic in a game is coordinates, counting and conditions, and it arrives because the game needs it, not as a separate lesson." }
-          },
-          {
-            "@type": "Question",
-            "name": "What if my child already codes?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The first session finds out what they actually understand rather than what they have copied. Many children who have followed tutorials can build a game but cannot explain why it breaks." }
+      "description": "Founder of Esubu Tech Academy, who designs the curriculum and teaches every session. BSc Data Science, KCA University; MSc Artificial Intelligence, Open University of Kenya (ongoing).",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "KCA University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Open University of Kenya"
+        }
+      ],
+      "knowsAbout": [
+        "Scratch programming for children",
+        "Chess coaching for children",
+        "Data science",
+        "Artificial intelligence"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://esubutech.online/academy/method/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the Esubu Method a form of tutoring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A tutor follows the school syllabus and helps with homework. We do not teach the syllabus. Sessions run in three stages: what the child already believes, something built from a blank screen, and the mistake reviewed out loud."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the method need one-to-one sessions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first stage works only when the teacher hears how one child reasons. In a room of twenty, a child who guessed right sounds the same as a child who understands. One-to-one, the guessing is audible. Groups return as we add teachers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does my child need to be good at maths to start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Children from age six start with blocks and the rules of chess. The arithmetic in a game is coordinates, counting and conditions, and it arrives because the game needs it, not as a separate lesson."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my child already codes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first session finds out what they understand, not what they copied. Many children who followed tutorials build a game and then struggle to explain why it breaks. We start from that gap."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
-
-  <style>
-    /* ---- section rhythm: alternating bands so the page reads as chapters, not a list ---- */
-    body.page-method .pm { padding: 4.75rem 0; }
-    body.page-method .pm--tight { padding: 3.5rem 0; }
-    body.page-method .pm--tint { background: var(--green-50); }
-    body.page-method .pm--ink { background: #0e2417; color: #dfece3; }
-    body.page-method .pm--ink h2, body.page-method .pm--ink h3 { color: #fff; }
-    body.page-method .pm--ink .pm-eyebrow { color: #8fd6a1; }
-    body.page-method .pm--ink p { color: #cfe3d6; }
-    body.page-method .pm--rule { border-top: 1px solid var(--gray-200); }
-
-    body.page-method .pm-eyebrow {
-      display: inline-block; font-family: 'Inter', sans-serif; font-size: .74rem;
-      font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
-      color: var(--green-700); margin-bottom: .9rem;
-    }
-    body.page-method .pm h2 {
-      font-family: 'Inter', sans-serif; font-weight: 800; letter-spacing: -.02em;
-      line-height: 1.12; font-size: clamp(1.65rem, 3.6vw, 2.5rem); margin: 0 0 1.1rem;
-    }
-    body.page-method .pm-lede { max-width: 64ch; font-size: 1.06rem; line-height: 1.75; }
-    body.page-method .pm-lede p + p { margin-top: 1rem; }
-
-    /* ---- hero proof strip ---- */
-    body.page-method .pm-proof { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.6rem; }
-    body.page-method .pm-proof span {
-      font-family: 'Inter', sans-serif; font-size: .8rem; font-weight: 600;
-      background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25);
-      color: #fff; padding: .42rem .8rem; border-radius: 999px;
-    }
-
-    /* ---- pull quote ---- */
-    body.page-method .pm-pull {
-      font-family: 'Inter', sans-serif; font-weight: 800; letter-spacing: -.02em;
-      font-size: clamp(1.25rem, 3.2vw, 1.9rem); line-height: 1.3;
-      border-left: 5px solid var(--green-600); padding-left: 1.4rem; margin: 2rem 0 0;
-      max-width: 42ch; color: var(--gray-900);
-    }
-
-    /* ---- 5-step process with connectors ---- */
-    body.page-method .pm-flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: .5rem; margin-top: 2.2rem; }
-    body.page-method .pm-flow-step {
-      flex: 1 1 150px; min-width: 0; position: relative;
-      background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-md);
-      padding: .9rem 1rem; box-shadow: var(--shadow-sm);
-    }
-    body.page-method .pm-flow-step::after {
-      content: '›'; position: absolute; right: -.62rem; top: 50%; transform: translateY(-50%);
-      color: var(--green-600); font-size: 1.3rem; font-weight: 700; z-index: 2;
-    }
-    body.page-method .pm-flow-step:last-child::after { content: none; }
-    body.page-method .pm-flow-step b { display: block; font-family: 'Inter', sans-serif; font-size: .92rem; color: var(--gray-900); }
-    body.page-method .pm-flow-step span { display: block; font-size: .8rem; line-height: 1.5; color: var(--gray-600); margin-top: .25rem; }
-    body.page-method .pm-flow-step.is-first { background: #fff; border-color: var(--green-600); box-shadow: 0 0 0 3px rgba(67,160,71,.12); }
-
-    /* ---- vertical timeline for the three stages ---- */
-    body.page-method .pm-timeline { position: relative; margin-top: 2.5rem; }
-    body.page-method .pm-timeline::before {
-      content: ''; position: absolute; left: 1.6rem; top: .5rem; bottom: .5rem; width: 3px;
-      background: linear-gradient(var(--green-700), var(--green-100)); border-radius: 3px;
-    }
-    body.page-method .pm-step { position: relative; padding: 0 0 2.4rem 4.9rem; }
-    body.page-method .pm-step:last-child { padding-bottom: 0; }
-    body.page-method .pm-step-num {
-      position: absolute; left: 0; top: -.2rem; width: 3.3rem; height: 3.3rem; border-radius: 50%;
-      background: var(--green-800); color: #fff; display: flex; align-items: center; justify-content: center;
-      font-family: 'Inter', sans-serif; font-weight: 800; font-size: 1.35rem;
-      box-shadow: 0 0 0 7px #fff;
-    }
-    body.page-method .pm-step h3 {
-      font-family: 'Inter', sans-serif; font-weight: 800; font-size: 1.28rem;
-      letter-spacing: -.01em; margin: .2rem 0 .7rem;
-    }
-    body.page-method .pm-step p { margin: 0 0 .75rem; line-height: 1.75; color: var(--gray-600); }
-    body.page-method .pm-step p:last-child { margin-bottom: 0; }
-    body.page-method .pm-step .pm-cite { font-size: .88rem; color: var(--gray-400); }
-
-    /* ---- three training cards on the dark band ---- */
-    body.page-method .pm-train { display: grid; gap: 1rem; grid-template-columns: 1fr; margin-top: 2rem; }
-    @media (min-width: 780px) { body.page-method .pm-train { grid-template-columns: repeat(3, 1fr); } }
-    body.page-method .pm-train-card {
-      background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.14);
-      border-radius: var(--radius-md); padding: 1.35rem 1.4rem;
-    }
-    body.page-method .pm-train-card b {
-      display: block; font-family: 'Inter', sans-serif; font-size: 1.02rem; color: #fff; margin-bottom: .45rem;
-    }
-    body.page-method .pm-train-card p { margin: 0; font-size: .92rem; line-height: 1.7; color: #bcd4c4; }
-
-    /* ---- evidence stats ---- */
-    body.page-method .pm-stats { display: grid; gap: 1rem; grid-template-columns: 1fr; margin: 2rem 0 1.6rem; }
-    @media (min-width: 700px) { body.page-method .pm-stats { grid-template-columns: repeat(3, 1fr); } }
-    body.page-method .pm-stat {
-      text-align: center; background: var(--white); border: 1px solid var(--gray-200);
-      border-radius: var(--radius-md); padding: 1.5rem 1rem; box-shadow: var(--shadow-sm);
-    }
-    body.page-method .pm-stat b {
-      display: block; font-family: 'Inter', sans-serif; font-weight: 800;
-      font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1; color: var(--green-800); letter-spacing: -.03em;
-    }
-    body.page-method .pm-stat span { display: block; margin-top: .55rem; font-size: .84rem; line-height: 1.45; color: var(--gray-600); }
-
-    /* ---- who teaches: portrait + credentials ---- */
-    body.page-method .pm-person { display: grid; gap: 1.75rem; align-items: center; margin-top: 2rem; }
-    @media (min-width: 820px) { body.page-method .pm-person { grid-template-columns: 210px 1fr; gap: 2.5rem; } }
-    body.page-method .pm-portrait {
-      width: 100%; max-width: 210px; border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-lg); display: block;
-    }
-    body.page-method .pm-person-name { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 1.3rem; margin: 0 0 .2rem; }
-    body.page-method .pm-person-role { font-size: .9rem; color: var(--gray-600); margin: 0 0 1rem; }
-    body.page-method .pm-creds { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1rem; }
-    body.page-method .pm-creds span {
-      font-size: .78rem; font-weight: 600; background: var(--white); border: 1px solid var(--gray-200);
-      color: var(--gray-900); padding: .32rem .7rem; border-radius: 999px;
-    }
-    body.page-method .pm-standard {
-      background: var(--white); border: 1px solid var(--gray-200); border-left: 4px solid var(--green-700);
-      border-radius: var(--radius-md); padding: 1.15rem 1.3rem; margin-top: 1.5rem; box-shadow: var(--shadow-sm);
-    }
-    body.page-method .pm-standard b { display: block; font-family: 'Inter', sans-serif; margin-bottom: .4rem; }
-    body.page-method .pm-standard p { margin: 0; font-size: .93rem; line-height: 1.7; color: var(--gray-600); }
-
-    /* ---- FAQ accordion ---- */
-    body.page-method .pm-faq { margin-top: 1.75rem; }
-    body.page-method .pm-faq details { border-bottom: 1px solid var(--gray-200); }
-    body.page-method .pm-faq details:first-child { border-top: 1px solid var(--gray-200); }
-    body.page-method .pm-faq summary {
-      cursor: pointer; list-style: none; padding: 1.15rem 2.2rem 1.15rem 0; position: relative;
-      font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.01rem; color: var(--gray-900);
-    }
-    body.page-method .pm-faq summary::-webkit-details-marker { display: none; }
-    body.page-method .pm-faq summary::after {
-      content: '+'; position: absolute; right: .2rem; top: 50%; transform: translateY(-50%);
-      color: var(--green-700); font-size: 1.4rem; font-weight: 400; line-height: 1;
-    }
-    body.page-method .pm-faq details[open] summary::after { content: '−'; }
-    body.page-method .pm-faq details p { margin: 0 0 1.2rem; font-size: .95rem; line-height: 1.75; color: var(--gray-600); max-width: 68ch; }
-
-    /* ---- closing CTA band ---- */
-    body.page-method .pm-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.9rem; }
-
-    @media (max-width: 640px) {
-      body.page-method .pm { padding: 3.2rem 0; }
-      body.page-method .pm-timeline::before { left: 1.15rem; }
-      body.page-method .pm-step { padding-left: 3.6rem; padding-bottom: 2rem; }
-      body.page-method .pm-step-num { width: 2.4rem; height: 2.4rem; font-size: 1rem; box-shadow: 0 0 0 5px #fff; }
-      body.page-method .pm-step h3 { font-size: 1.12rem; }
-      body.page-method .pm-flow-step { flex: 1 1 100%; }
-      body.page-method .pm-flow-step::after { content: none; }
-      body.page-method .pm-pull { border-left-width: 4px; padding-left: 1rem; }
-      body.page-method .pm-person { grid-template-columns: 1fr; }
-      body.page-method .pm-portrait { max-width: 150px; }
-    }
-  </style>
 </head>
-<body class="page-method">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tick" viewBox="0 0 24 24"><path d="M3.2 13.6c2.1 1.2 3.9 3.1 5.2 5.4C11 12.6 15.5 7.3 21.2 3.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.28-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-knight" viewBox="0 0 24 24"><path fill="currentColor" d="M7 20h11v1.8H6.2V20H7Zm1.2-1.6c.1-2.4 1.3-4 2.9-5.3-1.6.4-3 .3-4.1-.4-.9-.6-.8-1.6-.2-2.4l3.5-4.6c.2-1.1.6-2 1.4-2.6l.4 1.5c3.6.4 6.3 3.4 6.3 7.6v6.2H8.2Zm4-11.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g></symbol>
+</svg>
 
-  <header id="main-header">
-    <nav>
-      <div class="logo">
-        <a href="/" style="display: flex; align-items: center; gap: 0.4rem;">
-          <span class="logo-icon">⚡</span>
-          <span class="logo-text">Esubu<span class="logo-accent">Tech</span></span>
-        </a>
-      </div>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="/academy/" class="nav-link">Academy</a></li>
-        <li><a href="/academy/fees/" class="nav-link">Fees</a></li>
-        <li><a href="/academy/method/" class="nav-link active-link" style="background: rgba(255,255,255,0.18); font-weight:700;">Method</a></li>
-        <li><a href="/academy/blog/" class="nav-link">Blog</a></li>
-        <li><a href="/academy/signup/" class="nav-link">Enroll Now</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
-    <div class="mobile-menu" id="mobile-menu">
-      <ul class="mobile-nav-links" id="mobile-nav-links">
-        <li><a href="/academy/" onclick="closeMobile()">Academy</a></li>
+<header class="hd">
+<header class="hd">
+  <div class="wrap hd__in">
+    <a class="brand" href="/academy/" aria-label="Esubu Tech Academy home"><img src="/assets/brand/esubu-tech-academy-mark-96.webp" alt="" width="30" height="36">Esubu Tech<small>Academy</small></a>
+    <div class="hd__act">
+      <ul class="hd__nav" id="hd-nav">
+        <li><a href="/academy/#programs">Programmes</a></li>
+        <li><a href="/academy/method/" aria-current="page">Method</a></li>
         <li><a href="/academy/fees/">Fees</a></li>
-        <li><a href="/academy/method/">Method</a></li>
-        <li><a href="/academy/blog/">📝 Blog</a></li>
-        <li><a href="/academy/signup/">✉️ Enroll Now</a></li>
+        <li><a href="/academy/blog/">Blog</a></li>
+      </ul>
+      <button class="hd__menu" id="hd-menu" type="button" aria-expanded="false" aria-controls="hd-nav"><i aria-hidden="true"><b></b><b></b><b></b></i><span class="t">Menu</span></button>
+      <a class="hd__wa" data-wa="header" target="_blank" rel="noopener" href="https://wa.me/254720811346?text=Hello%20Sammy%2C%20I%27d%20like%20to%20ask%20about%20coding%20and%20chess%20classes.%20My%20child%27s%20age%3A%20"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+      <a class="btn btn--sm" href="/academy/signup/?from=method"><span class="long">Apply for a place</span><span class="short">Apply</span></a>
+    </div>
+  </div>
+</header>
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/academy/">Academy</a><span aria-hidden="true">/</span><span>Method</span></nav>
+          <h1>Test, build, review: how we teach coding and chess</h1>
+          <p class="hero__sub">Every session runs in three stages. <b>Test</b>: we find out what your child already believes before we teach anything. <b>Build</b>: they make something real from a blank screen, never from a tutorial. <b>Review</b>: they replay the mistake until they explain it themselves.</p>
+          <div class="hero__cta">
+            <a class="btn" href="/academy/signup/?from=method">Apply for a place</a>
+            <a class="btn btn--wa" data-wa="method-hero" target="_blank" rel="noopener" href="https://wa.me/254720811346?text=METHOD"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask a question</a>
+          </div>
+        </div>
+        <figure class="tt">
+          <figcaption class="tt__hd"><b>One session, three stages</b><span>About 90 minutes</span></figcaption>
+          <table>
+            <thead><tr><th scope="col"><span class="sr">Stage</span></th><th scope="col">What your child does</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Test</th><td>Predicts what a piece of code will do, explains the move they would make next</td></tr>
+              <tr><th scope="row">Build</th><td>Makes something small enough to finish and deep enough to break</td></tr>
+              <tr><th scope="row">Review</th><td>Replays the mistake and explains why they expected it to work</td></tr>
+            </tbody>
+          </table>
+          <p class="tt__note"><svg class="draw" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.2 13.6c2.1 1.2 3.9 3.1 5.2 5.4C11 12.6 15.5 7.3 21.2 3.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Nothing copied from a tutorial</span></p>
+        </figure>
+      </div>
+      <ul class="proof">
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>One child per session</li>
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>Same teacher, start to certificate</li>
+        <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>Groups return as we add teachers</li>
       </ul>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <!-- 1 · HERO -->
-    <section class="hero">
-      <div class="hero-content">
-        <div class="hero-badge">🧭 How we teach</div>
-        <h1>Test, build, review: how we teach coding and chess</h1>
-        <p class="pm-lede">
-          Every session runs in three stages. <strong>Test</strong> — we find out what your child already believes before we teach anything.
-          <strong>Build</strong> — they make something real from a blank screen, never from a tutorial.
-          <strong>Review</strong> — they replay the mistake until they can explain it themselves.
-        </p>
-        <div class="pm-proof">
-          <span>One child per session</span>
-          <span>Same teacher, start to certificate</span>
-          <span>Groups return as we add teachers</span>
-        </div>
-        <div class="hero-actions">
-          <a href="/academy/signup/" class="cta-btn"><i class="fas fa-pen-to-square"></i> Apply for a place</a>
-          <a href="https://wa.me/254720811346?text=METHOD" class="cta-btn-outline" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask a question</a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="floating-card card-1">1 · Test</div>
-        <div class="floating-card card-2">2 · Build</div>
-        <div class="floating-card card-3">3 · Review</div>
-      </div>
-    </section>
+  <section class="sec sec--white">
+    <div class="wrap">
+      <h2 class="h2">Most children's coding classes look like progress</h2>
+      <p class="lede">Hand a child a tutorial and they produce a working game by the afternoon. The screen fills, the parent is pleased, and everyone agrees it works. Then the tutorial goes away, and the ability goes with it.</p>
+      <p class="pull">A child who copied a game has learned to follow instructions. A child who built one has learned to recover when it breaks.</p>
+    </div>
+  </section>
 
-    <!-- 2 · THE PROBLEM -->
-    <section class="pm">
-      <div class="container">
-        <span class="pm-eyebrow">The problem</span>
-        <h2>Most children's coding classes look like progress</h2>
-        <div class="pm-lede">
-          <p>Hand a child a tutorial and they will produce a working game this afternoon. The screen fills, the parent is pleased, everyone agrees it is working. Then the tutorial is removed, and the ability goes with it.</p>
-        </div>
-        <p class="pm-pull">A child who copied a game has learned to follow instructions. A child who built one has learned to recover when it breaks.</p>
-      </div>
-    </section>
+  <section class="sec sec--board">
+    <div class="wrap">
+      <h2 class="h2">First we loosen the ground</h2>
+      <p class="lede">You cannot plant into hard soil. A child afraid of being wrong, or one who has decided they are "not a computer person", will not take in a concept, no matter how clearly it is explained.</p>
+      <p class="lede">So the first job is loosening: small wins, permission to break things, questions with no marks attached. Then we plant, and only then do we move in order, one idea resting on the one before it.</p>
+      <ol class="flow">
+        <li><b>Loosen</b><span>Willingness, confidence, permission to be wrong</span></li>
+        <li><b>Test</b><span>What does the child already believe?</span></li>
+        <li><b>Build</b><span>Something real, from a blank screen</span></li>
+        <li><b>Review</b><span>Explain the mistake out loud</span></li>
+        <li><b>Grow</b><span>The next idea, on top of the last</span></li>
+      </ol>
+    </div>
+  </section>
 
-    <!-- 3 · THE STRATEGY -->
-    <section class="pm pm--tint">
-      <div class="container">
-        <span class="pm-eyebrow">The strategy</span>
-        <h2>First we loosen the ground</h2>
-        <div class="pm-lede">
-          <p>You cannot plant into hard soil. A child who is afraid of being wrong — or who has already decided they are "not a computer person" — will not take in a concept however clearly it is explained.</p>
-          <p>So the first job is not teaching. It is <strong>loosening</strong>: small wins, permission to break things, questions with no marks attached. Then we plant, and only then do we move in order, one idea resting on the one before it.</p>
-        </div>
-
-        <div class="pm-flow">
-          <div class="pm-flow-step is-first"><b>Loosen</b><span>Willingness, confidence, permission to be wrong</span></div>
-          <div class="pm-flow-step"><b>Test</b><span>What does the child already believe?</span></div>
-          <div class="pm-flow-step"><b>Build</b><span>Something real, from a blank screen</span></div>
-          <div class="pm-flow-step"><b>Review</b><span>Explain the mistake out loud</span></div>
-          <div class="pm-flow-step"><b>Grow</b><span>The next idea, on top of the last</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 · THE THREE STAGES -->
-    <section class="pm">
-      <div class="container">
-        <span class="pm-eyebrow">The method</span>
-        <h2>Once the ground is loose: three stages</h2>
-
-        <div class="pm-timeline">
-          <div class="pm-step">
-            <div class="pm-step-num">1</div>
-            <h3>Test — before we teach anything</h3>
-            <p>We ask your child to predict what a piece of code will do, explain a game they have just played, and describe the move they would make next. Then we watch where they guess instead of reason. About ten minutes, and the most useful ten minutes of the term.</p>
-            <p>A wrong belief is harder to fix than a missing one. A child who thinks a variable is a kind of button will build on that for weeks. Better to find it in the first session, while it is one sentence to correct.</p>
-          </div>
-
-          <div class="pm-step">
-            <div class="pm-step-num">2</div>
-            <h3>Build — from a blank screen</h3>
-            <p>Your child makes something small enough to finish in a session and deep enough to break: a character that moves, a score that changes, a rule that stops the game. No tutorial, no copy-and-paste, no template with the answer in it.</p>
-            <p>Seymour Papert's <em>constructionism</em> holds that children build knowledge by making something shareable and then thinking about what they made — not by being told. MIT's Scratch team turned that into a spiral of <em>imagine, create, play, share, reflect</em>. The finished game is not the reward for the learning; it <em>is</em> the learning.</p>
-            <p class="pm-cite">See <a href="https://web.media.mit.edu/~mres/papers/Learning-Leading.pdf" target="_blank" rel="noopener">Resnick, <em>Sowing the Seeds for a More Creative Society</em></a> and <a href="https://scratch.mit.edu/about" target="_blank" rel="noopener">Scratch's creative learning approach</a>.</p>
-          </div>
-
-          <div class="pm-step">
-            <div class="pm-step-num">3</div>
-            <h3>Review — the mistake, out loud</h3>
-            <p>When the game breaks, we stop. Your child replays what they did, finds the moment it turned, and explains why they thought that would work. The teacher's question is not "what is the answer" but "what did you expect to happen?"</p>
-            <p>In chess it is the same move every time: we replay the loss and find where the game turned. A child who can say <em>I thought my knight was defending that square</em> has learned something no explanation could have installed.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5 · WHAT WE ARE TRAINING (dark band) -->
-    <section class="pm pm--ink">
-      <div class="container">
-        <span class="pm-eyebrow">What we are training</span>
-        <h2>Little minds, handled carefully</h2>
-        <div class="pm-lede">
-          <p>A seven-year-old is not a small adult. Sessions are short, mistakes are expected, and nothing is ranked in front of other children — a child who feels embarrassed stops thinking and starts guessing.</p>
-        </div>
-
-        <div class="pm-train">
-          <div class="pm-train-card">
-            <b>Deep thinking</b>
-            <p>Staying with one problem long enough to see its shape. A chess puzzle can take ten minutes; a bug in a game can take longer.</p>
-          </div>
-          <div class="pm-train-card">
-            <b>Critical thinking</b>
-            <p>Asking "is that actually true?" before acting — of their own code, their own move, and eventually their own homework.</p>
-          </div>
-          <div class="pm-train-card">
-            <b>Logical thinking</b>
-            <p>If this, then that. Order, conditions and consequence, practised until the reasoning is something they can show you.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6 · THE EVIDENCE -->
-    <section class="pm">
-      <div class="container">
-        <span class="pm-eyebrow">The evidence</span>
-        <h2>What the research actually says</h2>
-        <div class="pm-stats">
-          <div class="pm-stat"><b>24</b><span>studies reviewed, covering 5,221 children</span></div>
-          <div class="pm-stat"><b>100</b><span>English schools in a randomised trial, 4,009 pupils</span></div>
-          <div class="pm-stat"><b>0</b><span>measurable effect on maths, reading or science</span></div>
-        </div>
-        <div class="pm-lede">
-          <p>Chess is the most studied "thinking game" for children, and the result is narrower than the marketing. The apparent benefits shrank as the studies got stricter, and the randomised trial found no effect on school marks at all. <strong>Chess makes children better at chess.</strong></p>
-          <p>Coding builds the habit of testing your own work, and the evidence that it lifts general reasoning by itself is thinner than most providers imply. So we do not rely on a transfer that may not happen: we teach the reasoning explicitly, and let the game be the practice ground.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7 · WHO TEACHES -->
-    <section class="pm pm--tint">
-      <div class="container">
-        <span class="pm-eyebrow">Who teaches</span>
-        <h2>Who is actually in the room with your child</h2>
-
-        <div class="pm-person">
-          <img class="pm-portrait" src="/sammy-subu.jpg" alt="Sammy Subu, founder of Esubu Tech Academy" width="210" height="210" loading="lazy">
+  <section class="sec">
+    <div class="wrap">
+      <h2 class="h2">Once the ground is loose: three stages</h2>
+      <ol class="stages">
+        <li>
           <div>
-            <p class="pm-person-name">Sammy Subu</p>
-            <p class="pm-person-role">Founder and programmes director</p>
-            <div class="pm-creds">
-              <span>BSc Data Science · KCA University</span>
-              <span>MSc Artificial Intelligence · OU Kenya (ongoing)</span>
-              <span>Co-founder, Soko Huru</span>
-            </div>
-            <p style="line-height:1.75;">I teach every session myself right now — no rota, no assistant. I designed this curriculum and I teach every class.</p>
+            <h3>Test, before we teach anything</h3>
+            <p>We ask your child to predict what a piece of code will do, explain a game they have played, and describe the move they would make next. Then we watch where they guess instead of reason. About ten minutes, and the most useful ten minutes of the term.</p>
+            <p>A wrong belief is harder to fix than a missing one. A child who thinks a variable is a kind of button will build on the idea for weeks. Better to find it in the first session, while it is one sentence to correct.</p>
           </div>
-        </div>
-
-        <div class="pm-standard">
-          <b>Every teacher who joins</b>
-          <p>A bachelor's degree is the floor, with a strong preference for BSc. A teacher from an education background must also hold a specialisation in science or mathematics — being good with children is not enough for this curriculum.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8 · WHAT TO EXPECT -->
-    <section class="pm pm--rule">
-      <div class="container">
-        <span class="pm-eyebrow">What to expect</span>
-        <h2>What this looks like over a term</h2>
-        <div class="pm-lede">
-          <p>The first two sessions look slow. By week four your child has a game they built from nothing; by week eight they can tell you why it broke. The full fee structure is on <a href="/academy/fees/">the fees page</a>.</p>
-          <p><strong>What we don't publish.</strong> The sequence itself — the order ideas arrive in, and which ones we hold back until later — is the part that took longest to get right. It changes what a child can do, and you will see it in the work rather than on a page.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9 · FAQ -->
-    <section class="pm pm--rule">
-      <div class="container">
-        <span class="pm-eyebrow">Questions</span>
-        <h2>What parents ask about the teaching</h2>
-
-        <div class="pm-faq">
-          <details open>
-            <summary>Is this just tutoring?</summary>
-            <p>No. A tutor follows the school syllabus and helps with homework; we do not teach the syllabus. Sessions run in three stages — what the child already believes, something built from a blank screen, and the mistake reviewed out loud.</p>
-          </details>
-          <details>
-            <summary>Why does the method need one-to-one sessions?</summary>
-            <p>Because the first stage only works if the teacher can hear how one child reasons. In a room of twenty, a child who has guessed correctly sounds the same as a child who understands. One-to-one, the guessing is audible. Groups return as we add teachers.</p>
-          </details>
-          <details>
-            <summary>Does my child need to be good at maths to start?</summary>
-            <p>No. Children from age six start with blocks and the rules of chess. The arithmetic in a game is coordinates, counting and conditions, and it arrives because the game needs it, not as a separate lesson.</p>
-          </details>
-          <details>
-            <summary>What if my child already codes?</summary>
-            <p>The first session finds out what they actually understand rather than what they have copied. Many children who have followed tutorials can build a game but cannot explain why it breaks. That gap is where we start.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10 · CLOSING CTA -->
-    <section class="pm pm--ink">
-      <div class="container">
-        <h2>See the method in a session</h2>
-        <div class="pm-lede">
-          <p>Tell me your child's age and what they already do, and I will say honestly where they would start — including if they are not ready yet.</p>
-        </div>
-        <div class="pm-cta">
-          <a href="/academy/signup/" class="cta-btn"><i class="fas fa-pen-to-square"></i> Apply for a place</a>
-          <a href="https://wa.me/254720811346?text=METHOD" class="cta-btn-outline" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask about the method</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="footer-logo">⚡ Esubu<span>Tech</span></div>
-          <p>Three wings. One mission: empowering Kenya through technology.</p>
-          <div class="footer-social">
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" aria-label="Twitter/X"><i class="fab fa-twitter"></i></a>
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </li>
+        <li>
+          <div>
+            <h3>Build, from a blank screen</h3>
+            <p>Your child makes something small enough to finish in a session and deep enough to break: a character who moves, a score which changes, a rule to stop the game. No tutorial, no copy-and-paste, no template with the answer inside.</p>
+            <p>Seymour Papert's constructionism holds children build knowledge by making something they share and then thinking about what they made. MIT's Scratch team turned the idea into a creative learning spiral, from first idea to making, sharing and reflecting. The finished game is the learning itself.</p>
+            <p class="cite">See <a href="https://web.media.mit.edu/~mres/papers/Learning-Leading.pdf" target="_blank" rel="noopener">Resnick, Sowing the Seeds for a More Creative Society</a> and <a href="https://scratch.mit.edu/about" target="_blank" rel="noopener">Scratch's creative learning approach</a>.</p>
           </div>
+        </li>
+        <li>
+          <div>
+            <h3>Review, the mistake out loud</h3>
+            <p>When the game breaks, we stop. Your child replays what they did, finds the moment it turned, and explains why they expected it to work. The teacher's question is "what did you expect to happen?", never "what is the answer?"</p>
+            <p>In chess the move is the same every time: we replay the loss and find where the game turned. A child who says <span class="pen">I thought my knight was defending the square</span> has learned something no explanation would have installed.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec sec--ink">
+    <div class="wrap">
+      <h2 class="h2">Little minds, handled carefully</h2>
+      <p class="lede">A seven-year-old is not a small adult. Sessions are short, mistakes are expected, and nothing is ranked in front of other children. A child who feels embarrassed stops thinking and starts guessing.</p>
+      <ul class="ev">
+        <li><b>Deep</b><p>Staying with one problem long enough to see its shape. A chess puzzle takes ten minutes. A bug in a game takes longer.</p></li>
+        <li><b>Critical</b><p>Asking "is this true?" before acting, of their own code, their own move, and in time their own homework.</p></li>
+        <li><b>Logical</b><p>If this, then the next thing. Order, conditions and consequence, practised until the reasoning is something they show you.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--white">
+    <div class="wrap">
+      <h2 class="h2">What the research says</h2>
+      <ul class="ev">
+        <li><b>24</b><p>studies reviewed, covering 5,221 children</p></li>
+        <li><b>100</b><p>English schools in a randomised trial, 4,009 pupils</p></li>
+        <li><b>0</b><p>measurable effect on maths, reading or science in the trial</p></li>
+      </ul>
+      <p class="lede">Chess is the most studied "thinking game" for children, and the result is narrower than the marketing. The benefits shrank as the studies got stricter, and the randomised trial found no effect on school marks. <span class="hl">Chess makes children better at chess.</span></p>
+      <p class="lede">Coding builds the habit of testing your own work. The evidence for coding lifting general reasoning on its own is thinner than most providers imply. So we teach the reasoning on purpose, and let the game be the practice ground. <a href="/academy/blog/does-chess-make-kids-smarter/">Read the full review on the blog</a>.</p>
+    </div>
+  </section>
+
+  <section class="sec sec--board">
+    <div class="wrap teach">
+      <img class="teach__photo" src="/sammy-subu.jpg" alt="Sammy Subu, founder of Esubu Tech Academy" width="120" height="120" loading="lazy">
+      <div>
+        <h2 class="h2">Who is in the room with your child</h2>
+        <p class="lede">Sammy Subu, founder and programmes director. I designed this curriculum and I teach every class myself right now. No rota, no assistant.</p>
+        <ul class="creds">
+          <li>BSc Data Science, KCA University</li>
+          <li>MSc Artificial Intelligence, Open University of Kenya (ongoing)</li>
+          <li>Co-founder, Soko Huru</li>
+        </ul>
+        <div class="note" style="background:#fff">
+          <h3>Every teacher who joins</h3>
+          <p>A bachelor's degree is the floor, with a strong preference for a BSc. A teacher from an education background also holds a specialisation in science or mathematics. Being good with children is not enough for this curriculum.</p>
         </div>
-        <div class="footer-col">
-          <h4>🎓 Academy</h4>
-          <ul>
-            <li><a href="/academy/">Home</a></li>
-            <li><a href="/academy/method/">Method</a></li>
-            <li><a href="/academy/fees/">Fees</a></li>
-            <li><a href="/academy/blog/">Blog</a></li>
-            <li><a href="/academy/signup/">Enroll Now</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>💼 Tech Solutions</h4>
-          <ul>
-            <li><a href="/techsolutions/free-site-check/?ref=footer">Free Website Audit</a></li>
-            <li><a href="/techsolutions#tech-home">Overview</a></li>
-            <li><a href="/techsolutions#erp-products">ERP Systems</a></li>
-            <li><a href="/techsolutions#tech-consulting">Consulting</a></li>
-            <li><a href="/techsolutions#tech-contact">Get Demo</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>🤖 AI &amp; Data Science</h4>
-          <ul>
-            <li><a href="/ai/#top">Overview</a></li>
-            <li><a href="/ai/#problems">Services</a></li>
-            <li><a href="/ai/#how">Process</a></li>
-            <li><a href="/ai/#share">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Contact</h4>
-          <ul>
-            <li><i class="fab fa-whatsapp"></i> +254 720 811 346</li>
-            <li><i class="fas fa-envelope"></i> esubumedia@gmail.com</li>
-            <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2025 Esubu Tech. All rights reserved. | <a href="https://esubutech.online">esubutech.online</a></p>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <script src="../../script.js"></script>
+  <section class="sec">
+    <div class="wrap">
+      <h2 class="h2">What this looks like over a term</h2>
+      <p class="lede">The first two sessions look slow. By week four your child has a game they built from nothing. By week eight they tell you why it broke. The full fee structure is on <a href="/academy/fees/">the fees page</a>.</p>
+      <p class="lede"><b>What we don't publish.</b> The sequence itself, the order ideas arrive in and which ones we hold back until later, took longest to get right. You see it in your child's work, not on a page.</p>
+      <h2 class="h2" style="margin-top:3.5rem" id="faq">What parents ask about the teaching</h2>
+      <div class="faq">
+        <details open><summary>Is the Esubu Method a form of tutoring?</summary><div class="faq__a"><p>No. A tutor follows the school syllabus and helps with homework. We do not teach the syllabus. Sessions run in three stages: what the child already believes, something built from a blank screen, and the mistake reviewed out loud.</p></div></details>
+        <details><summary>Why does the method need one-to-one sessions?</summary><div class="faq__a"><p>The first stage works only when the teacher hears how one child reasons. In a room of twenty, a child who guessed right sounds the same as a child who understands. One-to-one, the guessing is audible. Groups return as we add teachers.</p></div></details>
+        <details><summary>Does my child need to be good at maths to start?</summary><div class="faq__a"><p>No. Children from age six start with blocks and the rules of chess. The arithmetic in a game is coordinates, counting and conditions, and it arrives because the game needs it, not as a separate lesson.</p></div></details>
+        <details><summary>What if my child already codes?</summary><div class="faq__a"><p>The first session finds out what they understand, not what they copied. Many children who followed tutorials build a game and then struggle to explain why it breaks. We start from that gap.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band__in">
+      <div>
+        <h2 class="h2">See the method in a session</h2>
+        <p>Tell me your child's age and what they do now, and I tell you honestly where they would start, including if they are not ready yet.</p>
+      </div>
+      <div class="sec__cta" style="margin-top:0">
+        <a class="btn btn--hl" href="/academy/signup/?from=method">Apply for a place</a>
+        <a class="btn btn--wa" data-wa="method-band" target="_blank" rel="noopener" href="https://wa.me/254720811346?text=METHOD"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask about the method</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__grid">
+      <div>
+        <a class="brand" href="/academy/"><img src="/assets/brand/esubu-tech-academy-mark-96.webp" alt="" width="36" height="42" loading="lazy">Esubu Tech<small style="color:#B4C8BA;border-color:rgba(255,255,255,.2)">Academy</small></a>
+        <p>Live online coding and chess classes for Kenyan children, ages 6 to 16.</p>
+      </div>
+      <div>
+        <h4>Academy</h4>
+        <ul>
+          <li><a href="/academy/">Academy home</a></li>
+          <li><a href="/academy/#programs">Programmes</a></li>
+          <li><a href="/academy/#schedule">Schedule</a></li>
+          <li><a href="/academy/method/">Method</a></li>
+          <li><a href="/academy/fees/">Fees</a></li>
+          <li><a href="/academy/blog/">Blog</a></li>
+          <li><a href="/academy/signup/">Apply for a place</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Esubu Tech</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/techsolutions/">Tech Solutions</a></li>
+          <li><a href="/ai/">AI &amp; Data Science</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a data-wa="footer" target="_blank" rel="noopener" href="https://wa.me/254720811346">WhatsApp +254 720 811 346</a></li>
+          <li><a href="mailto:esubumedia@gmail.com">esubumedia@gmail.com</a></li>
+          <li>Nairobi, Kenya</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft__bot">
+      <p style="margin:0;max-width:none">&copy; 2026 Esubu Tech, run by Esubu Media, registered in Kenya. <a href="https://esubutech.online">esubutech.online</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/academy/academy.js?v=1"></script>
 <!-- © 2025 Esubu Tech · esubutech.online · proof-of-origin ESB-2F7C91A4 · page:/academy/method/ -->
 </body>
 </html>

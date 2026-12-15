@@ -5,6 +5,20 @@ Last updated: 15 December 2026.
 
 ---
 
+## 15 Dec 2026 (later): Academy and Tech Solutions redesign
+
+**What changed**
+- Logos: the lightning emoji is gone from every Academy and Tech page. Academy pages, blog posts, blog share images and signup use the Academy star mark (new transparent cut-outs in `assets/brand/`). Tech Solutions, free site check and 404 use the phoenix.
+- /academy/, /academy/method/ and /academy/fees/ rebuilt on `/academy/academy.css`, the exercise-book system the signup page and blog already used (Bricolage Grotesque, Caveat for red-pen notes, ruled paper, chessboard squares, yellow highlighter). Inter, Nunito, Font Awesome and `styles.css` no longer load on these pages. All prices, schedules, sources, schema and fingerprint phrases kept. Copy cleaned of em dashes and banned words. The "Call us" card and the dead social links (href="#") were removed.
+- /academy/signup/ now links the shared `academy.css` (same rules as before, moved out of the page). Only the logo and og:image changed.
+- Blog: `tools/blog/build.py` header, footer, schema logo and cover bar now carry the Academy mark. Rebuilt all 34 posts and share images with `--covers`.
+- /techsolutions/ rebuilt on `company.css` with a "We're stuck on" router, the six systems with demo presets, consulting, reasons, process and a WhatsApp demo form (same message format as before). Removed an unattributed testimonial, the unsourced 60% / 28% / 3.1M / 7.4M statistics, and the client name in "Smart Legal ERP" (now "Law firm system").
+- 404 rebuilt on `company.css` with links to all four sections.
+- Sitemap lastmod updated for the Academy and Tech pages.
+
+**Still open**
+- /healthyliving/ (supplements page) still has the old lightning header. /techsolutions/invoice_data_generation/ keeps its own design.
+
 ## 15 Dec 2026: homepage and /ai/ redesign
 
 **What changed**
