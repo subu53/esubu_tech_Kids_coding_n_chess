@@ -59,7 +59,7 @@ function handleHeaderScroll() {
   if (!header) return;
   header.style.boxShadow = window.scrollY > 10
     ? '0 4px 20px rgba(0,0,0,0.2)'
-    : '0 2px 16px rgba(46,125,50,0.25)';
+    : '0 2px 16px rgba(15,61,39,0.22)';
 }
 
 /* ── Fade-in animation on scroll ──────────────────────────── */

@@ -1,9 +1,23 @@
 # SEO work log — Esubu Tech Academy
 
 For any tool or person picking this up. Records **what changed, why, and what is still open**.
-Last updated: 30 November 2026.
+Last updated: 15 December 2026.
 
 ---
+
+## 15 Dec 2026: homepage and /ai/ redesign
+
+**What changed**
+- Homepage rebuilt as the company front door: problem-led hero ("Tell us where your business is stuck") with a "We're stuck on" router to /ai/, /techsolutions/, the free site check and the contact form. The Academy now has its own entrance block with the academy logo, instead of equal billing with B2B work.
+- One founding date everywhere: 2015 (removed "15+ years" and "online since 2008"). Removed the unsourced 7.4M SME / under-30% figures, the 1.3M community stat and the two quotes credited to Esubu Tech itself.
+- Phoenix logo on both pages (was the lightning emoji, and the academy star in the homepage hero). Brand palette only: removed #111/#08140D near-blacks, #1A6B45 and the old Material green #2E7D32 header shadow (script.js, so every page benefits).
+- Both pages now load `/assets/css/company.css` and one self-hosted variable font (Archivo, 92 KB woff2, preloaded) instead of Google Fonts Inter + Nunito, Font Awesome and the 4,300-line `styles.css`. Icons are an inline SVG sprite. Fewer render-blocking requests should help LCP.
+- /ai/: hero "We're stuck on" box carries the visitor's sentence into the form. Form shows 6 fields, the other 7 fold under "Add more detail (optional)". Payload keys sent to the Apps Script endpoint are unchanged. All three case cards now have a next step. Removed gradients, all-caps labels, arrow icons and emoji.
+- Homepage contact form gained a "What is stuck?" message field (WhatsApp hand-off as before) and now uses sammy@esubutech.online.
+- Title, meta description, Open Graph (new og-home.png / og-ai.png), Organization schema (phoenix logo, foundingDate 2015, founder sameAs LinkedIn) updated. Sitemap lastmod for / and /ai/ set to 2026-12-15. llms.txt summary updated.
+
+**Still open**
+- Other pages (techsolutions, free-site-check, 404) still use the lightning-emoji header and © 2025 footers.
 
 ## How this site is built (read before editing)
 
